@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""境外 RSS 抓取器（在 GitHub Actions 的海外 runner 上运行）。
+读 feeds.yaml → 抓取 → 关键词过滤 → 写 out/feeds.json。
+仅用标准库，无需 pip install。
+用法: python3 fetch.py [--all] [--hours 96] [--per-feed 20]
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import email.utils
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import urllib.request
+import urllib.error
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/122.0 Safari/537.36")
+
+TOPICS = ["China", "Taiwan", "Iran", "tariff", "Ukraine", "Russia", "Middle East",
+          "semiconductor", "chip", "trade", "sanction", "Hormuz", "quantum", "battery",
+          "robot", "lithography", "rare earth", "AI", "Fed", "rate", "oil", "gold",
+          "台湾", "中美", "关税", "芯片", "半导体", "伊朗", "乌克兰", "俄罗斯", "台海",
+          "量子", "电池", "机器人", "光刻", "稀土", "新能源", "算力"]
+
+
+def load_feeds(path):
+    """极简 YAML 解析：只认 `- {name: ..., url: ..., side: X, tier: Y}` 行。"""
+    feeds = []
+    for ln in open(path, encoding="utf-8"):
+        ln = ln.strip()
+        if not ln.startswith("- {"):
+            continue
+        body = ln[3:].rstrip("}")
+        item = {}
+        for part in re.split(r",\s*(?=\w+\s*:)", body):
+            if ":" not in part:
+                continue
+            k, v = part.split(":", 1)
+            item[k.strip()] = v.strip().strip('"').strip("'")
+        if item.get("name") and item.get("url"):
+            feeds.append(item)
+    return feeds
+
+
+def fetch(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw = r.read()
+    for enc in ("utf-8", "gbk", "latin-1"):
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return raw.decode("utf-8", "ignore")
+
+
+def strip_tags(s):
+    s = re.sub(r"<!\[CDATA\[|\]\]>", "", s or "")
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+def parse(xml):
+    out = []
+    for block in re.findall(r"<item[\s>].*?</item>", xml, flags=re.S):
+        g = lambda t: strip_tags((re.search(rf"<{t}[^>]*>(.*?)</{t}>", block, flags=re.S) or [None, ""])[1])
+        out.append({"title": g("title"), "link": g("link") or g("guid"),
+                    "desc": g("description")[:400], "pub": g("pubDate")})
+    if not out:  # Atom
+        for block in re.findall(r"<entry[\s>].*?</entry>", xml, flags=re.S):
+            t = strip_tags((re.search(r"<title[^>]*>(.*?)</title>", block, re.S) or [None, ""])[1])
+            lk = re.search(r'<link[^>]*href="([^"]+)"', block)
+            sm = re.search(r"<(summary|content)[^>]*>(.*?)</\1>", block, re.S)
+            up = re.search(r"<(updated|published)>(.*?)</\1>", block)
+            out.append({"title": t, "link": lk.group(1) if lk else "",
+                        "desc": strip_tags(sm.group(2))[:400] if sm else "",
+                        "pub": up.group(2) if up else ""})
+    return [i for i in out if i["title"] and i["link"]]
+
+
+def parse_time(s):
+    if not s:
+        return None
+    try:
+        return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc)
+    except Exception:
+        pass
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S"):
+        try:
+            return dt.datetime.strptime(s, fmt).replace(tzinfo=dt.timezone.utc)
+        except Exception:
+            continue
+    return None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--feeds", default=os.path.join(HERE, "feeds.yaml"))
+    ap.add_argument("--out", default=os.path.join(HERE, "out", "feeds.json"))
+    ap.add_argument("--all", action="store_true", help="不过滤关键词")
+    ap.add_argument("--hours", type=int, default=96)
+    ap.add_argument("--per-feed", type=int, default=20)
+    a = ap.parse_args()
+
+    feeds = load_feeds(a.feeds)
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=a.hours)
+    items, stats, seen = [], [], set()
+
+    for f in feeds:
+        try:
+            xml = fetch(f["url"])
+            parsed = parse(xml)
+        except Exception as e:
+            stats.append({"source": f["name"], "ok": False, "err": str(e)[:80], "got": 0, "kept": 0})
+            continue
+        kept = 0
+        for it in parsed:
+            if kept >= a.per_feed:
+                break
+            ts = parse_time(it["pub"])
+            if ts and ts < cutoff:
+                continue
+            blob = (it["title"] + " " + it["desc"]).lower()
+            if not a.all and not any(t.lower() in blob for t in TOPICS):
+                continue
+            h = hashlib.sha1(it["link"].encode()).hexdigest()[:16]
+            if h in seen:
+                continue
+            seen.add(h)
+            items.append({"source": f["name"], "side": f.get("side", "C"), "tier": f.get("tier", "P3"),
+                          "title": it["title"], "link": it["link"], "desc": it["desc"],
+                          "published": ts.isoformat() if ts else ""})
+            kept += 1
+        stats.append({"source": f["name"], "ok": True, "err": "", "got": len(parsed), "kept": kept})
+
+    os.makedirs(os.path.dirname(a.out), exist_ok=True)
+    payload = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+               "feeds": len(feeds), "items": len(items), "stats": stats, "data": items}
+    with open(a.out, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=1)
+    ok = sum(1 for s in stats if s["ok"])
+    print(f"feeds={len(feeds)} ok={ok} failed={len(feeds)-ok} items={len(items)} -> {a.out}")
+    for s in stats:
+        if not s["ok"]:
+            print(f"  FAIL {s['source']}: {s['err']}")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

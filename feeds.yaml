@@ -1,0 +1,51 @@
+# 信源清单：GitHub Actions（境外 runner）负责抓取，玉衡/日垣只读结果
+# side: B=对立/竞争视角  C=第三方独立
+feeds:
+  # ===== 已在境内可直连（保底）=====
+  - {name: TASS英文,        url: "https://tass.com/rss/v2.xml",                                    side: B, tier: P1}
+  - {name: 俄卫星中文,      url: "https://sputniknews.cn/export/rss2/archive/index.xml",           side: B, tier: P1}
+  - {name: Haaretz,         url: "https://www.haaretz.com/srv/haaretz-latest-headlines",           side: B, tier: P3}
+  - {name: JerusalemPost,   url: "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",               side: B, tier: P3}
+  - {name: DefenseNews,     url: "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", side: B, tier: P2}
+  - {name: DigiTimes,       url: "https://www.digitimes.com/rss/daily.xml",                        side: B, tier: P2}
+  - {name: France24,        url: "https://www.france24.com/en/rss",                                side: C, tier: P1}
+  - {name: 韩联社英文,      url: "https://en.yna.co.kr/RSS/news.xml",                              side: C, tier: P1}
+  - {name: NPR国际,         url: "https://feeds.npr.org/1001/rss.xml",                             side: C, tier: P3}
+  - {name: CBSNews,         url: "https://www.cbsnews.com/latest/rss/main",                        side: C, tier: P3}
+  - {name: Fortune,         url: "https://fortune.com/feed/",                                      side: C, tier: P2}
+  - {name: EE Times,        url: "https://www.eetimes.com/feed/",                                  side: C, tier: P2}
+  - {name: SemiEngineering, url: "https://semiengineering.com/feed/",                              side: C, tier: P2}
+  - {name: TechCrunch,      url: "https://techcrunch.com/feed/",                                   side: C, tier: P3}
+  - {name: ArsTechnica,     url: "https://feeds.arstechnica.com/arstechnica/index",                side: C, tier: P3}
+  - {name: IEEE Spectrum,   url: "https://spectrum.ieee.org/feeds/feed.rss",                       side: C, tier: P2}
+  - {name: phys.org,        url: "https://phys.org/rss-feed/",                                     side: C, tier: P2}
+  - {name: ScienceDaily,    url: "https://www.sciencedaily.com/rss/top/science.xml",               side: C, tier: P3}
+
+  # ===== 境内不可达，靠 Actions 境外 runner 抓 =====
+  - {name: Reuters-World,   url: "https://feeds.reuters.com/reuters/worldNews",                    side: C, tier: P1}
+  - {name: Reuters-Business,url: "https://feeds.reuters.com/reuters/businessNews",                 side: C, tier: P1}
+  - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
+  - {name: FT-Home,         url: "https://www.ft.com/rss/home",                                    side: C, tier: P1}
+  - {name: WSJ-World,       url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml",                    side: C, tier: P1}
+  - {name: NikkeiAsia,      url: "https://asia.nikkei.com/rss/feed/nar",                           side: B, tier: P1}
+  - {name: SCMP-Business,   url: "https://www.scmp.com/rss/92/feed",                               side: C, tier: P2}
+  - {name: SCMP-Tech,       url: "https://www.scmp.com/rss/36/feed",                               side: C, tier: P2}
+  - {name: 联合早报-中国,    url: "https://www.zaobao.com.sg/rss/realtime/china",                   side: C, tier: P2}
+  - {name: 联合早报-财经,    url: "https://www.zaobao.com.sg/rss/realtime/singapore",               side: C, tier: P2}
+  - {name: StraitsTimes-Biz,url: "https://www.straitstimes.com/news/business/rss.xml",             side: C, tier: P2}
+  - {name: CNA-Asia,        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", side: C, tier: P2}
+  - {name: JapanTimes,      url: "https://www.japantimes.co.jp/feed/",                             side: C, tier: P2}
+  - {name: AlJazeera,       url: "https://www.aljazeera.com/xml/rss/all.xml",                      side: C, tier: P2}
+  - {name: PressTV,         url: "https://www.presstv.ir/rss.aspx",                                side: B, tier: P2}
+  - {name: IRNA-EN,         url: "https://en.irna.ir/rss",                                         side: B, tier: P3}
+  - {name: ArabNews,        url: "https://www.arabnews.com/rss.xml",                               side: C, tier: P2}
+  - {name: GulfNews,        url: "https://gulfnews.com/rss",                                       side: C, tier: P2}
+  - {name: Zawya,           url: "https://www.zawya.com/en/rss",                                   side: C, tier: P2}
+  - {name: KhaleejTimes,    url: "https://www.khaleejtimes.com/rss",                               side: C, tier: P3}
+  - {name: TheDiplomat,     url: "https://thediplomat.com/feed/",                                  side: C, tier: P2}
+  - {name: AlMonitor,       url: "https://www.al-monitor.com/rss",                                 side: C, tier: P2}
+  - {name: MiddleEastEye,   url: "https://www.middleeasteye.net/rss",                              side: C, tier: P2}
+  - {name: LeMonde-EN,      url: "https://www.lemonde.fr/en/rss/une.xml",                          side: C, tier: P2}
+  - {name: Euronews-Biz,    url: "https://www.euronews.com/rss?level=theme&name=business",         side: C, tier: P3}
+  - {name: EFE-EN,          url: "https://efe.com/en/feed/",                                       side: C, tier: P3}
+  - {name: EconomicTimes,   url: "https://economictimes.indiatimes.com/rssfeedstopstories.cms",    side: C, tier: P2}
