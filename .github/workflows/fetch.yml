@@ -1,0 +1,39 @@
+name: fetch-feeds
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"     # 每 2 小时（UTC）
+  workflow_dispatch:           # 支持手动触发
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-feeds
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest        # 海外 runner，可直连被墙媒体
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch RSS
+        run: python3 fetch.py --hours 96 --per-feed 20
+
+      - name: Commit result
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add out/feeds.json
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore: update feeds.json [skip ci]"
+            git push
+          fi
