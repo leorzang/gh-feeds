@@ -53,8 +53,8 @@ feeds:
   - {name: BIS, url: "https://news.google.com/rss/search?q=(site:bis.org)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: IEA, url: "https://news.google.com/rss/search?q=site:iea.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: OPEC, url: "https://news.google.com/rss/search?q=(OPEC+OR+%22opec.org%22)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
-  - {name: PBOC, url: "https://news.google.com/rss/search?q=(PBOC+OR+%22People%27s+Bank+of+China%22+OR+%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 96, nofilter: true}
-  - {name: Customs, url: "https://news.google.com/rss/search?q=(%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2+OR+%22China+customs%22)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: PBOC, url: "https://news.google.com/rss/search?q=(PBOC+OR+%22People%27s+Bank+of+China%22)+AND+(yuan+OR+liquidity+OR+%22monetary+policy%22+OR+%E4%BA%BA%E6%B0%91%E5%B8%81)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: Customs, url: "https://news.google.com/rss/search?q=(%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2+OR+%22China+customs%22)+AND+(%E8%BF%9B%E5%87%BA%E5%8F%A3+OR+%E5%A4%96%E8%B4%B8+OR+exports+OR+tariff)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   # ===== 中国官方 HTML 列表页（2026-11-29 新增·parse_html）=====
   - {name: 财政部-财政新闻, url: "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/", side: C, tier: P0, type: html, link_pat: "/t2026", base: "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/", nofilter: true, hours: 168}
   - {name: 发改委-新闻发布, url: "https://www.ndrc.gov.cn/xwdt/xwfb/", side: C, tier: P0, type: html, link_pat: "/t2026", base: "https://www.ndrc.gov.cn/xwdt/xwfb/", nofilter: true, hours: 168}
