@@ -25,7 +25,7 @@ feeds:
   # ===== 汇率/外汇专项（2026-11-29 新增：72源里无 FX 专项，人民币报道靠关键词漏抓）=====
   - {name: Reuters-FX,      url: "https://news.google.com/rss/search?q=site:reuters.com+(yuan+OR+PBOC+OR+%22People%27s+Bank+of+China%22)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-FX,    url: "https://news.google.com/rss/search?q=site:bloomberg.com+(yuan+OR+PBOC+OR+renminbi)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
-  - {name: FT-FX,           url: "https://news.google.com/rss/search?q=site:ft.com+(yuan+OR+renminbi+OR+PBOC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
+  - {name: FT-FX,           url: "https://news.google.com/rss/search?q=site:ft.com+(yuan+OR+renminbi+OR+PBOC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, nofilter: true}
   - {name: Investing-Forex, url: "https://www.investing.com/rss/news_1.rss",                       side: C, tier: P3}
   # ===== 科研/教育/政府专项（2026-11-29 新增：国内直连403/404，经中继抓）=====
   - {name: Stanford-News, url: "https://news.google.com/rss/search?q=site:news.stanford.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
@@ -55,7 +55,7 @@ feeds:
   - {name: CNA-Asia,        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", side: C, tier: P2}
   - {name: JapanTimes,      url: "https://www.japantimes.co.jp/feed/",                             side: C, tier: P2}
   - {name: AlJazeera,       url: "https://www.aljazeera.com/xml/rss/all.xml",                      side: C, tier: P2}
-  - {name: PressTV,         url: "https://news.google.com/rss/search?q=site:presstv.ir+when:2d&hl=en-US&gl=US&ceid=US:en",                                side: B, tier: P2, hours: 168, nofilter: true}
+  - {name: PressTV,         url: "https://news.google.com/rss/search?q=presstv+when:7d&hl=en-US&gl=US&ceid=US:en",                                side: B, tier: P2, hours: 168, nofilter: true}
   - {name: IRNA-EN,         url: "https://en.irna.ir/rss",                                         side: B, tier: P3}
   - {name: ArabNews,        url: "https://news.google.com/rss/search?q=site:arabnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",                               side: C, tier: P2}
   - {name: GulfNews,        url: "https://news.google.com/rss/search?q=site:gulfnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",                                       side: C, tier: P2}
@@ -63,7 +63,7 @@ feeds:
   - {name: KhaleejTimes,    url: "https://news.google.com/rss/search?q=site:khaleejtimes.com+when:2d&hl=en-US&gl=US&ceid=US:en",                               side: C, tier: P3}
   - {name: TheDiplomat,     url: "https://thediplomat.com/feed/",                                  side: C, tier: P2}
   - {name: AlMonitor,       url: "https://www.al-monitor.com/rss",                                 side: C, tier: P2}
-  - {name: MiddleEastEye,   url: "https://www.middleeasteye.net/rss",                              side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: MiddleEastEye,   url: "https://news.google.com/rss/search?q=site:middleeasteye.net+when:7d&hl=en-US&gl=US&ceid=US:en",                              side: C, tier: P2, hours: 168, nofilter: true}
   - {name: LeMonde-EN,      url: "https://www.lemonde.fr/en/rss/une.xml",                          side: C, tier: P2}
   - {name: Euronews-Biz,    url: "https://www.euronews.com/rss?level=theme&name=business",         side: C, tier: P3}
   - {name: EFE-EN,          url: "https://news.google.com/rss/search?q=site:efe.com+when:2d&hl=en-US&gl=US&ceid=US:en",                                       side: C, tier: P3}
@@ -96,7 +96,7 @@ feeds:
 
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
   - {name: HackerNews,       url: "https://news.ycombinator.com/rss",                              side: C, tier: P3}
-  - {name: ChemistryWorld,   url: "https://www.chemistryworld.com/rss",                            side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: ChemistryWorld,   url: "https://news.google.com/rss/search?q=site:chemistryworld.com+when:7d&hl=en-US&gl=US&ceid=US:en",                            side: C, tier: P2, hours: 168, nofilter: true}
   - {name: SciAmerican,      url: "https://news.google.com/rss/search?q=site:scientificamerican.com+when:7d&hl=en-US&gl=US&ceid=US:en",  side: C, tier: P2}
   - {name: EurekAlert,       url: "https://news.google.com/rss/search?q=site:eurekalert.org+when:7d&hl=en-US&gl=US&ceid=US:en",          side: C, tier: P2}
   - {name: CEN-ACS,          url: "https://news.google.com/rss/search?q=site:cen.acs.org+when:7d&hl=en-US&gl=US&ceid=US:en",             side: C, tier: P2}
