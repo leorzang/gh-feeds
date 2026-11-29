@@ -41,6 +41,41 @@ feeds:
   - {name: Treasury, url: "https://news.google.com/rss/search?q=(site:treasury.gov+OR+OFAC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: METI-EN, url: "https://news.google.com/rss/search?q=site:meti.go.jp+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Congress, url: "https://news.google.com/rss/search?q=site:congress.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
+  # ===== 智库/央行/国际组织/中国官方（2026-11-29 新增）=====
+  - {name: CSIS, url: "https://news.google.com/rss/search?q=site:csis.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: Brookings, url: "https://news.google.com/rss/search?q=site:brookings.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: PIIE, url: "https://news.google.com/rss/search?q=site:piie.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: ChathamHouse, url: "https://news.google.com/rss/search?q=site:chathamhouse.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: Carnegie, url: "https://news.google.com/rss/search?q=site:carnegieendowment.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: CFR, url: "https://news.google.com/rss/search?q=site:cfr.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: ECB, url: "https://news.google.com/rss/search?q=site:ecb.europa.eu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: IMF, url: "https://news.google.com/rss/search?q=site:imf.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: BIS, url: "https://news.google.com/rss/search?q=(site:bis.org)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: IEA, url: "https://news.google.com/rss/search?q=site:iea.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: OPEC, url: "https://news.google.com/rss/search?q=(OPEC+OR+%22opec.org%22)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: PBOC, url: "https://news.google.com/rss/search?q=(PBOC+OR+%22People%27s+Bank+of+China%22+OR+%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 96, nofilter: true}
+  - {name: Customs, url: "https://news.google.com/rss/search?q=(%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2+OR+%22China+customs%22)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  # ===== 中国官方 HTML 列表页（2026-11-29 新增·parse_html）=====
+  - {name: 财政部-财政新闻, url: "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/", side: C, tier: P0, type: html, link_pat: "/t2026", base: "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/", nofilter: true, hours: 168}
+  - {name: 发改委-新闻发布, url: "https://www.ndrc.gov.cn/xwdt/xwfb/", side: C, tier: P0, type: html, link_pat: "/t2026", base: "https://www.ndrc.gov.cn/xwdt/xwfb/", nofilter: true, hours: 168}
+  - {name: 工信部-要闻, url: "https://www.miit.gov.cn/", side: C, tier: P0, type: html, link_pat: "/art/2026/art_", base: "https://www.miit.gov.cn", nofilter: true, hours: 168}
+  - {name: 中国军网-要闻, url: "http://www.81.cn/yw_208727/index.html", side: C, tier: P1, type: html, link_pat: "/yw_208727/", base: "http://www.81.cn", nofilter: true, hours: 168}
+  # ===== 中国官方（JS壳/反爬 → gnews）=====
+  - {name: 商务部, url: "https://news.google.com/rss/search?q=(site:mofcom.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: 证监会, url: "https://news.google.com/rss/search?q=(site:csrc.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: 国防部, url: "https://news.google.com/rss/search?q=(site:mod.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  # ===== 军事补充（直连 RSS 实测）=====
+  - {name: DefenseOne, url: "https://www.defenseone.com/rss/all/", side: C, tier: P1, nofilter: true}
+  - {name: DefenseScoop, url: "https://defensescoop.com/feed/", side: C, tier: P2, nofilter: true}
+  - {name: AirSpaceForces, url: "https://www.airandspaceforces.com/feed/", side: C, tier: P2, nofilter: true}
+  - {name: TheWarZone, url: "https://www.thedrive.com/the-war-zone/feed", side: C, tier: P2, nofilter: true}
+  # ===== 军事补充（国内不通 → gnews）=====
+  - {name: BreakingDefense, url: "https://news.google.com/rss/search?q=site:breakingdefense.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: WarOnTheRocks, url: "https://news.google.com/rss/search?q=site:warontherocks.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: USNINews, url: "https://news.google.com/rss/search?q=site:news.usni.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: RUSI, url: "https://news.google.com/rss/search?q=site:rusi.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: IISS, url: "https://news.google.com/rss/search?q=site:iiss.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: CSBA, url: "https://news.google.com/rss/search?q=site:csbaonline.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
   - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
