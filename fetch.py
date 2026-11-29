@@ -131,7 +131,8 @@ def main():
             if ts and ts < cutoff:
                 continue
             blob = (it["title"] + " " + it["desc"]).lower()
-            if not a.all and not any(t.lower() in blob for t in TOPICS):
+            # nofilter: 权威/低量源（政府机构、期刊、通讯社专栏）不做主题过滤，避免被 TOPICS 误杀
+            if not a.all and not f.get("nofilter") and not any(t.lower() in blob for t in TOPICS):
                 continue
             h = hashlib.sha1(it["link"].encode()).hexdigest()[:16]
             if h in seen:
