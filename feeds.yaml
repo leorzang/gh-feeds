@@ -94,7 +94,7 @@ feeds:
   - {name: Census, url: "https://news.google.com/rss/search?q=site:census.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: OECD, url: "https://news.google.com/rss/search?q=site:oecd.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: UNCTAD, url: "https://news.google.com/rss/search?q=site:unctad.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
-  - {name: FAO, url: "https://news.google.com/rss/search?q=site:fao.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: FAO, url: "https://news.google.com/rss/search?q=site:fao.org+AND+(%22food+price%22+OR+cereal+OR+harvest+OR+hunger)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: UNSC, url: "https://news.google.com/rss/search?q=(site:un.org+AND+%22Security+Council%22)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 96, nofilter: true}
   - {name: CME, url: "https://news.google.com/rss/search?q=site:cmegroup.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: ZeroHedge, url: "https://news.google.com/rss/search?q=site:zerohedge.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3, hours: 96, nofilter: true}
