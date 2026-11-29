@@ -76,6 +76,32 @@ feeds:
   - {name: RUSI, url: "https://news.google.com/rss/search?q=site:rusi.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: IISS, url: "https://news.google.com/rss/search?q=site:iiss.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: CSBA, url: "https://news.google.com/rss/search?q=site:csbaonline.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  # ===== 欧美经济数据/欧美股（2026-11-29 新增·直连 RSS 实测）=====
+  - {name: SEC-Press, url: "https://www.sec.gov/news/pressreleases.rss", side: C, tier: P0, nofilter: true}
+  - {name: BEA, url: "https://apps.bea.gov/rss/rss.xml", side: C, tier: P0, nofilter: true, hours: 168}
+  - {name: CNBC-Markets, url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", side: C, tier: P2, nofilter: true}
+  - {name: MarketWatch, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", side: C, tier: P2, nofilter: true}
+  - {name: SeekingAlpha, url: "https://seekingalpha.com/market_currents.xml", side: C, tier: P3, nofilter: true}
+  - {name: Nasdaq, url: "https://www.nasdaq.com/feed/rssoutbound?category=Markets", side: C, tier: P2, nofilter: true}
+  - {name: Benzinga, url: "https://www.benzinga.com/feed", side: C, tier: P3, nofilter: true}
+  - {name: Barrons, url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml", side: C, tier: P2, nofilter: true}
+  # ===== 联合国（直连实测）=====
+  - {name: UN-News, url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", side: C, tier: P1, nofilter: true}
+  - {name: WHO, url: "https://www.who.int/rss-feeds/news-english.xml", side: C, tier: P1, nofilter: true, hours: 168}
+  - {name: IAEA, url: "https://www.iaea.org/feeds/news", side: C, tier: P0, nofilter: true, hours: 168}
+  # ===== 经济数据/欧美股/联合国（国内不通 → gnews）=====
+  - {name: BLS, url: "https://news.google.com/rss/search?q=site:bls.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: Census, url: "https://news.google.com/rss/search?q=site:census.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: OECD, url: "https://news.google.com/rss/search?q=site:oecd.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: UNCTAD, url: "https://news.google.com/rss/search?q=site:unctad.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: FAO, url: "https://news.google.com/rss/search?q=site:fao.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: UNSC, url: "https://news.google.com/rss/search?q=(site:un.org+AND+%22Security+Council%22)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 96, nofilter: true}
+  - {name: CME, url: "https://news.google.com/rss/search?q=site:cmegroup.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: ZeroHedge, url: "https://news.google.com/rss/search?q=site:zerohedge.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3, hours: 96, nofilter: true}
+  - {name: YahooFinance, url: "https://news.google.com/rss/search?q=site:finance.yahoo.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3, hours: 96, nofilter: true}
+  - {name: Euronext, url: "https://news.google.com/rss/search?q=site:euronext.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3, hours: 168, nofilter: true}
+  - {name: UNHCR, url: "https://news.google.com/rss/search?q=site:unhcr.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: WFP, url: "https://news.google.com/rss/search?q=site:wfp.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
   - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
