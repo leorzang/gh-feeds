@@ -84,10 +84,10 @@ feeds:
   - {name: SeekingAlpha, url: "https://seekingalpha.com/market_currents.xml", side: C, tier: P3, nofilter: true}
   - {name: Nasdaq, url: "https://www.nasdaq.com/feed/rssoutbound?category=Markets", side: C, tier: P2, nofilter: true}
   - {name: Benzinga, url: "https://www.benzinga.com/feed", side: C, tier: P3, nofilter: true}
-  - {name: Barrons, url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml", side: C, tier: P2, nofilter: true}
+  - {name: Barrons, url: "https://news.google.com/rss/search?q=site:barrons.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 96, nofilter: true}
   # ===== 联合国（直连实测）=====
-  - {name: UN-News, url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", side: C, tier: P1, nofilter: true}
-  - {name: WHO, url: "https://www.who.int/rss-feeds/news-english.xml", side: C, tier: P1, nofilter: true, hours: 168}
+  - {name: UN-News, url: "https://news.google.com/rss/search?q=site:news.un.org+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 96, nofilter: true}
+  - {name: WHO, url: "https://news.google.com/rss/search?q=site:who.int+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: IAEA, url: "https://www.iaea.org/feeds/news", side: C, tier: P0, nofilter: true, hours: 168}
   # ===== 经济数据/欧美股/联合国（国内不通 → gnews）=====
   - {name: BLS, url: "https://news.google.com/rss/search?q=site:bls.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
