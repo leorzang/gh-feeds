@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T10:45:17.203072+00:00",
+ "generated_at": "2026-11-29T10:50:48.152166+00:00",
  "feeds": 90,
- "items": 925,
+ "items": 924,
  "stats": [
   {
    "source": "TASS英文",
    "ok": true,
    "err": "",
-   "got": 68,
+   "got": 71,
    "kept": 20
   },
   {
@@ -141,13 +141,13 @@
    "ok": true,
    "err": "",
    "got": 53,
-   "kept": 19
+   "kept": 18
   },
   {
    "source": "FT-FX",
    "ok": true,
    "err": "",
-   "got": 100,
+   "got": 54,
    "kept": 1
   },
   {
@@ -176,7 +176,7 @@
    "ok": true,
    "err": "",
    "got": 99,
-   "kept": 19
+   "kept": 8
   },
   {
    "source": "ORNL-News",
@@ -189,22 +189,22 @@
    "source": "MaxPlanck",
    "ok": true,
    "err": "",
-   "got": 46,
+   "got": 48,
    "kept": 7
   },
   {
    "source": "RIKEN",
    "ok": true,
    "err": "",
-   "got": 20,
+   "got": 21,
    "kept": 6
   },
   {
    "source": "CERN",
    "ok": true,
    "err": "",
-   "got": 60,
-   "kept": 2
+   "got": 100,
+   "kept": 6
   },
   {
    "source": "DARPA",
@@ -217,8 +217,8 @@
    "source": "CMU-News",
    "ok": true,
    "err": "",
-   "got": 37,
-   "kept": 0
+   "got": 100,
+   "kept": 3
   },
   {
    "source": "THE",
@@ -245,14 +245,14 @@
    "source": "METI-EN",
    "ok": true,
    "err": "",
-   "got": 6,
-   "kept": 2
+   "got": 5,
+   "kept": 1
   },
   {
    "source": "Congress",
    "ok": true,
    "err": "",
-   "got": 100,
+   "got": 59,
    "kept": 3
   },
   {
@@ -273,7 +273,7 @@
    "source": "Bloomberg-Markets",
    "ok": true,
    "err": "",
-   "got": 14,
+   "got": 15,
    "kept": 9
   },
   {
@@ -386,7 +386,7 @@
    "ok": true,
    "err": "",
    "got": 36,
-   "kept": 18
+   "kept": 17
   },
   {
    "source": "KhaleejTimes",
@@ -434,7 +434,7 @@
    "source": "EFE-EN",
    "ok": true,
    "err": "",
-   "got": 10,
+   "got": 11,
    "kept": 3
   },
   {
@@ -442,7 +442,7 @@
    "ok": true,
    "err": "",
    "got": 52,
-   "kept": 17
+   "kept": 15
   },
   {
    "source": "NYT-World",
@@ -469,7 +469,7 @@
    "source": "FocusTaiwan",
    "ok": true,
    "err": "",
-   "got": 46,
+   "got": 45,
    "kept": 20
   },
   {
@@ -609,7 +609,7 @@
    "source": "SciAmerican",
    "ok": true,
    "err": "",
-   "got": 53,
+   "got": 52,
    "kept": 3
   },
   {
@@ -617,13 +617,13 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 10
+   "kept": 18
   },
   {
    "source": "CEN-ACS",
    "ok": true,
    "err": "",
-   "got": 67,
+   "got": 73,
    "kept": 2
   },
   {
@@ -635,6 +635,33 @@
   }
  ],
  "data": [
+  {
+   "source": "TASS英文",
+   "side": "B",
+   "tier": "P1",
+   "title": "Ministries create response teams for presidential Direct Line — Kremlin",
+   "link": "https://tass.com/politics/2226603",
+   "desc": "The Direct Line with the Russian President helps to create a system enabling to solve questions of citizens, the Kremlin Spokesman Dmitry Peskov noted",
+   "published": "2026-11-29T10:48:00+00:00"
+  },
+  {
+   "source": "TASS英文",
+   "side": "B",
+   "tier": "P1",
+   "title": "GigaChat helps keep organizers from \"drowning\" in questions for Direct Line — Kremlin",
+   "link": "https://tass.com/politics/2226599",
+   "desc": "Many pressing questions are coming to the Direct Line, the Kremlin Spokesman Dmitry Peskov said",
+   "published": "2026-11-29T10:44:56+00:00"
+  },
+  {
+   "source": "TASS英文",
+   "side": "B",
+   "tier": "P1",
+   "title": "Kremlin aide questions sobriety of German Foreign Minister over statement on confrontation",
+   "link": "https://tass.com/politics/2226597",
+   "desc": "\"Hearing such remarks from a foreign minister is, to say the least, unusual,\" Ushakov said",
+   "published": "2026-11-29T10:42:02+00:00"
+  },
   {
    "source": "TASS英文",
    "side": "B",
@@ -787,33 +814,6 @@
    "link": "https://tass.com/world/2226505",
    "desc": "During contacts, both sides have reaffirmed their mutual interest in continuing working-level consultations on regional security in developing their dialogue, Taalatbek Masadykov said",
    "published": "2026-11-29T03:37:00+00:00"
-  },
-  {
-   "source": "TASS英文",
-   "side": "B",
-   "tier": "P1",
-   "title": "Iran could use Starlink to attack US facilities in Middle East — WP",
-   "link": "https://tass.com/world/2226503",
-   "desc": "According to the newspaper, Iran may have used Starlink to strike targets including a US military facility in Kuwait",
-   "published": "2026-11-29T03:07:01+00:00"
-  },
-  {
-   "source": "TASS英文",
-   "side": "B",
-   "tier": "P1",
-   "title": "Russian air defenses take down 19 more Moscow-bound drones",
-   "link": "https://tass.com/politics/2226499",
-   "desc": "First responders are working at the crash site",
-   "published": "2026-11-29T02:18:01+00:00"
-  },
-  {
-   "source": "TASS英文",
-   "side": "B",
-   "tier": "P1",
-   "title": "USAID used taxpayers’ money to bribe thousands of journalists — Musk",
-   "link": "https://tass.com/world/2226497",
-   "desc": "Russian Presidential Special Representative for Investment and Economic Cooperation with Foreign Countries Kirill Dmitriev said USAID engaged in a systematic effort to suppress free speech",
-   "published": "2026-11-29T02:15:01+00:00"
   },
   {
    "source": "俄卫星中文",
@@ -2985,15 +2985,6 @@
    "published": "2026-11-27T06:21:00+00:00"
   },
   {
-   "source": "Bloomberg-FX",
-   "side": "C",
-   "tier": "P1",
-   "title": "Tsai Hung-Tu - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3pCREdTMHo2Q0p5NjFnSXZDcUJQWGdNVGpfbWJFOXN2WG5kTEZ6NHIyZndvWTY4SzlMTHlueF8zSXM5bC02UXZnc2tWdE1OSWRPX3lwSWJxc3hBNWdUTUpwTU9EQ3IxMzJ2Uw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3pCREdTMHo2Q0p5NjFnSXZDcUJQWGdNVGpfbWJFOXN2WG5kTEZ6NHIyZndvWTY4SzlMTHlueF8zSXM5bC02UXZnc2tWdE1OSWRPX3lwSWJxc3hBNWdUTUpwTU9EQ3IxMzJ2Uw?oc=5\" target=\"_blank\">Tsai Hung-Tu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-   "published": "2026-11-27T22:02:48+00:00"
-  },
-  {
    "source": "FT-FX",
    "side": "C",
    "tier": "P1",
@@ -3069,172 +3060,73 @@
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "DOLO-PAIN PAIN RELIEF- menthol, methyl salicylate gel - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ254eUV6MmE2bzlrZ1JBeF9FdWlqUENRTDVqRG9pbWVockcwS3RfZWRrUHN4LVpWQUJ6Z1lwOUxpOWNzd3JHVE04ZUZtb1RQWmExdkpKaHMzQVZvcklEUEVSTng0TVJKS1RHa21WcUpFb3dmMjhGRHJMZXFxSmVTSm8yQU1LYmt0X21QZ0V2dGJLNWc3aUJBWFhoT0d4WFhwN2xn?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ254eUV6MmE2bzlrZ1JBeF9FdWlqUENRTDVqRG9pbWVockcwS3RfZWRrUHN4LVpWQUJ6Z1lwOUxpOWNzd3JHVE04ZUZtb1RQWmExdkpKaHMzQVZvcklEUEVSTng0TVJKS1RHa21WcUpFb3dmMjhGRHJMZXFxSmVTSm8yQU1LYmt0X21QZ0V2dGJLNWc3aUJBWFhoT0d4WFhwN2xn?oc=5\" target=\"_blank\">DOLO-PAIN PAIN RELIEF- menthol, methyl salicylate gel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institu",
-   "published": "2026-11-27T03:40:36+00:00"
+   "title": "Omic risk scores are associated with COPD-related traits across three cohorts - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVmJEM3NuM3NOUGVoMkxrN3lrRFd1MWRmOG1xZWt3UDhoVTZNY1BoWlJvX2hiTUNtOEszOVczeW9QQ1Y1aU9zUUtPbTFZcnJfWm1qN0pwMXA4M1VkVUtBdXk5VHRqSXFhUTBUOXl2V0p0RDNxci11TXlJNlBWWktzMnN6TnF2dUNHSlhuc3IzTXF5NGFsTHlmZTZ0VHg1dy04blktRUVyYzNyaFoxOVdDVTlQdjBFcTc3MzhnQUhHemN6QlFKajI2SmRZUVVxM2N5NzhDZGV2Wk11eGk5WHlkVGpuRy1FNjc5SE5DWjlQSVpQU3lCM0t6UlN3azJPXzhoTndkYUxVRUY3bFBUNnVPZHlYVEhTdmFnTmQ5ZUFIV2xqZVRIWGNDZk93?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVmJEM3NuM3NOUGVoMkxrN3lrRFd1MWRmOG1xZWt3UDhoVTZNY1BoWlJvX2hiTUNtOEszOVczeW9QQ1Y1aU9zUUtPbTFZcnJfWm1qN0pwMXA4M1VkVUtBdXk5VHRqSXFhUTBUOXl2V0p0RDNxci11TXlJNlBWWktzMnN6TnF2dUNHSlhuc3IzTXF5NGFsTHlmZTZ0VHg1dy04blktRUVyYzNyaFoxOVdDVTlQdjBFcTc3MzhnQUhHemN6QlFKajI2SmRZUVVxM2N5NzhDZGV2Wk11eGk5WHlkVGpuRy1FNjc5SE5DWjlQSVpQU3lCM0t6UlN3azJPXzhoTndkYU",
+   "published": "2026-11-29T10:31:43+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "SMLPQDN LIDOCAINE PATCHES- lidocaine 5% patch - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVm9WcGc1Z1NlYzNadll6LTdWUWFYZGJabXhwVEp4RDk2bUlHWWtfMzlmUjlKTHNpUWNsdkVmUnJrRERmNl95TlFFN05KWG5RZ05OUV8xcEtPOE0tY1kzcERoUUFaYTg2SmRzZk12U1VzNTRtQmlMNGQyWE1TSDFHQ3ZDMFp3a1JHaWh6QkJxbUhDY0JyOHJua1Y2ekwtZw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPVm9WcGc1Z1NlYzNadll6LTdWUWFYZGJabXhwVEp4RDk2bUlHWWtfMzlmUjlKTHNpUWNsdkVmUnJrRERmNl95TlFFN05KWG5RZ05OUV8xcEtPOE0tY1kzcERoUUFaYTg2SmRzZk12U1VzNTRtQmlMNGQyWE1TSDFHQ3ZDMFp3a1JHaWh6QkJxbUhDY0JyOHJua1Y2ekwtZw?oc=5\" target=\"_blank\">SMLPQDN LIDOCAINE PATCHES- lidocaine 5% patch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health ",
-   "published": "2026-11-27T06:08:45+00:00"
+   "title": "Crosstalk Between Glucocorticoid Receptor and Mineralocorticoid Receptor Regulates Herpes Simplex Virus 1 Reactivation from Latency - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNERCdTN5WFU5SkwySTYyeVo1YnZpWkdjTGxpc3gzdWZpRVg4OTJBYmV6cklLbEM0b0szVVlsYmlDSko4ZjVwODZqQjBpWWs1Sm02cGloX09LM3pWQmVEQ1ZNYUp0Q1dCZDB5TlFLV05tWnNubVRjNWdFQzFPb0s3Z2d2TERhUE0ySzE3LWpvVW4wMXE5LVpJeGg5RDBkN1kzTDEwcnhXazd0b08zTGRqOG5UVGJrX05LcGlZNzNPSGFUZ0tQTVhsRTVBOGh0WXpXSVZ3cW1Xc1hsX05MSWVPNE9NWVZSRkV0YktWZi1WblpfVE1nMWZQbkdiMTBmMlFrdzRBQzV4NEdFNGdCTjk5OTV6ZVUwYi1ZclJIaGRDZ0pnZmJZWTdjLVh4ZEt6MHFCNGc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgJBVV95cUxNNERCdTN5WFU5SkwySTYyeVo1YnZpWkdjTGxpc3gzdWZpRVg4OTJBYmV6cklLbEM0b0szVVlsYmlDSko4ZjVwODZqQjBpWWs1Sm02cGloX09LM3pWQmVEQ1ZNYUp0Q1dCZDB5TlFLV05tWnNubVRjNWdFQzFPb0s3Z2d2TERhUE0ySzE3LWpvVW4wMXE5LVpJeGg5RDBkN1kzTDEwcnhXazd0b08zTGRqOG5UVGJrX05LcGlZNzNPSGFUZ0tQTVhsRTVBOGh0WXpXSVZ3cW1Xc1hsX05MSWVPNE9NWVZSRkV0YktWZi1WblpfVE1nMWZQbkdiMTBmMlFrdzRBQz",
+   "published": "2026-11-29T10:13:44+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "Protecting the Civil Rights and Health Information Privacy Rights of People Living with HIV/AIDS - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OR2ZzZlZBb1NfRUVKQXFGanV1ZnZhQkRvdE5uVldXUXlrdTl1ZzNNcTNUOE5Hd0UteDM2cXMwTnhTcDhHdGJvZlR3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OR2ZzZlZBb1NfRUVKQXFGanV1ZnZhQkRvdE5uVldXUXlrdTl1ZzNNcTNUOE5Hd0UteDM2cXMwTnhTcDhHdGJvZlR3?oc=5\" target=\"_blank\">Protecting the Civil Rights and Health Information Privacy Rights of People Living with HIV/AIDS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
-   "published": "2026-11-27T18:02:56+00:00"
+   "title": "Early-life human lymphopoiesis generates a distinct B-cell lineage - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQYVY4U0YtT24xQW9nQmJuZzFiYTNZOXR2LUdrdlNDMGh3dkhFQWFPVjMxRlRpQ1FTdFpEc2VYYmo1eGpsUGZPd3l6d3FUMjlaYnNYSktQLTFtalBlbHhvWTFiREl2YzdJbDVGS1hmNkhXNFRIWExqSEIyUmZBVTY5MTdWemJqNEJsMWhPdTdoUng5U2MtU0FnZlR1TkxfRHNmWU9ZV3R6WmhPRzNsU3JNX0ZoY3ZjdGJfbVBsekwwZWVhZjdZVG9aSFdJQzlXTmVEWV9jSGtGQlA2NmlKZG5RU1o2Yno2WldsRVd2UlBsWXlCUmFxY1gwN0ZyYTdlYWFHdUtVV0NHRmQ2cXFBRWtBRHBmVTZuUGg0TkNWX1otdXpyOHNHVFhTeFp6bjNSOEEwSnVn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxQYVY4U0YtT24xQW9nQmJuZzFiYTNZOXR2LUdrdlNDMGh3dkhFQWFPVjMxRlRpQ1FTdFpEc2VYYmo1eGpsUGZPd3l6d3FUMjlaYnNYSktQLTFtalBlbHhvWTFiREl2YzdJbDVGS1hmNkhXNFRIWExqSEIyUmZBVTY5MTdWemJqNEJsMWhPdTdoUng5U2MtU0FnZlR1TkxfRHNmWU9ZV3R6WmhPRzNsU3JNX0ZoY3ZjdGJfbVBsekwwZWVhZjdZVG9aSFdJQzlXTmVEWV9jSGtGQlA2NmlKZG5RU1o2Yno2WldsRVd2UlBsWXlCUmFxY1gwN0ZyYTdlYWFHdUtVV0",
+   "published": "2026-11-28T17:42:59+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "GUAIFENESIN tablet - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc1owdXhTZDdDT2Vta04xUWxGdHp1RjR5dTNWTGQ5WnVYcGhoWVhWak5NdzRwZUY4eWJXSTNNak5LMnBWYThmdFpuWFd5bHp3Tlc5WDdmOHIxMW9jNGRObXRoWVR0aFJQOFRBR2NLWlJOY1RPbVQwTVdlRDZOeXFHQ0U1THF3XzRnUVZhZFRkQUlMdlcxSk9JQ2R3dWRLYU5MQWtB?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOc1owdXhTZDdDT2Vta04xUWxGdHp1RjR5dTNWTGQ5WnVYcGhoWVhWak5NdzRwZUY4eWJXSTNNak5LMnBWYThmdFpuWFd5bHp3Tlc5WDdmOHIxMW9jNGRObXRoWVR0aFJQOFRBR2NLWlJOY1RPbVQwTVdlRDZOeXFHQ0U1THF3XzRnUVZhZFRkQUlMdlcxSk9JQ2R3dWRLYU5MQWtB?oc=5\" target=\"_blank\">GUAIFENESIN tablet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
-   "published": "2026-11-26T02:09:06+00:00"
+   "title": "Preconception paternal PFAS exposure in mice reprograms the placental epigenome - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOaHhsSXltMVFNZHBZY2drVTZPNWhIX1duamU2RXc0QU01THNUbEdiS2Vab2FMaUtZRkJteHE3VHAwV0dyOG1DcTlHakpwYkM3OW1aQjc5ZlNMZ0ctVFQ5dW5XMG1JeGZvd1RidkhiZm9iZlBkamtUai1pM0JnQnN5MkxnOUZQcS1lbEJKQ1lOaWtpQXM3cDZTSk4xQ1hOU2xjSVJrYmR0dGt1c0JQUEZWNzBGODNKRE5ZSWM3Tld2QU04UkczQlBCcmhJOU9MbEdyU0JqbjJ4REx0d3REd3BUYW1SSnQ4aEk4dThqNk9qODJRSFNzUE92QVVpdk9WZlZaNWRUazVybjQ5MEhhTWtFQzA2UGhhR3BmR2pvdEdDc1FId09TOXhtTl9zcW5IaTFJUkRR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxOaHhsSXltMVFNZHBZY2drVTZPNWhIX1duamU2RXc0QU01THNUbEdiS2Vab2FMaUtZRkJteHE3VHAwV0dyOG1DcTlHakpwYkM3OW1aQjc5ZlNMZ0ctVFQ5dW5XMG1JeGZvd1RidkhiZm9iZlBkamtUai1pM0JnQnN5MkxnOUZQcS1lbEJKQ1lOaWtpQXM3cDZTSk4xQ1hOU2xjSVJrYmR0dGt1c0JQUEZWNzBGODNKRE5ZSWM3Tld2QU04UkczQlBCcmhJOU9MbEdyU0JqbjJ4REx0d3REd3BUYW1SSnQ4aEk4dThqNk9qODJRSFNzUE92QVVpdk9WZlZaNWRUaz",
+   "published": "2026-11-28T17:46:28+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "DAILY MINERAL FACE SUNSCREEN- zinc oxide cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczhHeW5TaWl6M05JZWNOZWNFcTZ2LUoyNXhZVFp6aXRmZVZoZWJSdVU4STBSUU85c19NaXo4c2JzWS1sQ3lnVFUza3RQWWp3OEt6S2ZqX09TdDVmVXl0bFVxOVJFY3hMLWh6bXlqSXVUeTFfTk1Tbk4yUWhyM2p5M3pDUFR3TzJtMHZhTzg5dHJBN2RJWncxcXl3YngxX0paT3lIMjduRWExdWlzZUJFUw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQczhHeW5TaWl6M05JZWNOZWNFcTZ2LUoyNXhZVFp6aXRmZVZoZWJSdVU4STBSUU85c19NaXo4c2JzWS1sQ3lnVFUza3RQWWp3OEt6S2ZqX09TdDVmVXl0bFVxOVJFY3hMLWh6bXlqSXVUeTFfTk1Tbk4yUWhyM2p5M3pDUFR3TzJtMHZhTzg5dHJBN2RJWncxcXl3YngxX0paT3lIMjduRWExdWlzZUJFUw?oc=5\" target=\"_blank\">DAILY MINERAL FACE SUNSCREEN- zinc oxide cream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Natio",
-   "published": "2026-11-27T10:23:35+00:00"
+   "title": "Epigenetic profiling reveals M1 macrophages as the primary drivers of trained immunity in HSV-1 latently infected mice - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNcnB5dW5xWlhJOE1VVXA3YTZTME1GN3NqS214cDJtbmtHZHEzcWVZaW1GSUxtNnVpOFJfS1RQMnVIZ3Y2SllORl9Wa3JVZHYtMmJxcUVTZnB4MlM2cWd5Nms1TGlzZlE4VnZZZnF3andNTnB6Wk5VUUc1Yk9kbGJVMWtRWXFjQ1BQSjVDd1d5MjZoaEw4ZTlFLUVmdW1fOFFBVS12aTJsNXhlWldvWHZHNnkxdkNTYkJfeG9oZWZwSXFGN1h0dnpRODRicnpuZ3hnRE9pQVZibEgwQi1CRk1ZQTRmaDN3ZmdsVjBvVng2TGtBOGxFQkRmOHZXaGpnTlVUUUtPVmdyNTZaMl9YQ1ZDbDBOc2FFQXFqZ0g4WXlZaFNWbzFMY055LVBkTUQ2RkxxQWc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgJBVV95cUxNcnB5dW5xWlhJOE1VVXA3YTZTME1GN3NqS214cDJtbmtHZHEzcWVZaW1GSUxtNnVpOFJfS1RQMnVIZ3Y2SllORl9Wa3JVZHYtMmJxcUVTZnB4MlM2cWd5Nms1TGlzZlE4VnZZZnF3andNTnB6Wk5VUUc1Yk9kbGJVMWtRWXFjQ1BQSjVDd1d5MjZoaEw4ZTlFLUVmdW1fOFFBVS12aTJsNXhlWldvWHZHNnkxdkNTYkJfeG9oZWZwSXFGN1h0dnpRODRicnpuZ3hnRE9pQVZibEgwQi1CRk1ZQTRmaDN3ZmdsVjBvVng2TGtBOGxFQkRmOHZXaGpnTlVUUUtPVm",
+   "published": "2026-11-29T10:13:01+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "TEA TREE OIL ANTIFUNGAL CREAM- zinc undecylenate, undecylenic acid cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHJnazlrZGp1WFpkZTQ5SkRUUFliYUFzZ0VZTy1mczV1TjFBWDJMNktLNkl1NERqWnRwWFpzcENXZkVjb1ZLYW1Qd1pOWVM1TWx4aGJBSk5wZU5abjl3ZmpIZFZBNURtQlg5MlZZMmc1X1V6REVveWlScGV4anp3bVpoUEZrVG1jUEFlYnp1bU5uQXBndUhfdTRZdUpzQXdpbWQ4?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHJnazlrZGp1WFpkZTQ5SkRUUFliYUFzZ0VZTy1mczV1TjFBWDJMNktLNkl1NERqWnRwWFpzcENXZkVjb1ZLYW1Qd1pOWVM1TWx4aGJBSk5wZU5abjl3ZmpIZFZBNURtQlg5MlZZMmc1X1V6REVveWlScGV4anp3bVpoUEZrVG1jUEFlYnp1bU5uQXBndUhfdTRZdUpzQXdpbWQ4?oc=5\" target=\"_blank\">TEA TREE OIL ANTIFUNGAL CREAM- zinc undecylenate, undecylenic acid cream</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-   "published": "2026-11-28T03:46:07+00:00"
+   "title": "5045 - Gene ResultFURIN furin, paired basic amino acid cleaving enzyme [ (human)] - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04cG1jZEJGZDhGV01PbldhRVh4MHJsRlNvend0UEkwdFhvSWMwMWI2ajV2eDdnMUV4dDZlWV9BWVUtTWItUTdQYWQ5MVFnOU0?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE04cG1jZEJGZDhGV01PbldhRVh4MHJsRlNvend0UEkwdFhvSWMwMWI2ajV2eDdnMUV4dDZlWV9BWVUtTWItUTdQYWQ5MVFnOU0?oc=5\" target=\"_blank\">5045 - Gene ResultFURIN furin, paired basic amino acid cleaving enzyme [ (human)]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
+   "published": "2026-11-26T08:00:00+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "ATHLETES FOOT ANTIFUNGAL CREAM- miconazole nitrate cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbnpoQnRkTzNiYVpLckxTNE5RbDlYckluelNTQ3puNU9Za0NNVGQwTUFIRXBHYW9nSWZHd1dFU3FQZENhY2huYnhYRzZ2Nk02RUZrdk1xUGRoUTl6X3RyREU3Zk9sdk5HOUl2UjVJbmNMTEs4UE51MXZOdlk1VTdqSW5lVnhJWFJTTEY1Snl0VHQxU3p2bFBRZU5BWFVDZkZSSjVr?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbnpoQnRkTzNiYVpLckxTNE5RbDlYckluelNTQ3puNU9Za0NNVGQwTUFIRXBHYW9nSWZHd1dFU3FQZENhY2huYnhYRzZ2Nk02RUZrdk1xUGRoUTl6X3RyREU3Zk9sdk5HOUl2UjVJbmNMTEs4UE51MXZOdlk1VTdqSW5lVnhJWFJTTEY1Snl0VHQxU3p2bFBRZU5BWFVDZkZSSjVr?oc=5\" target=\"_blank\">ATHLETES FOOT ANTIFUNGAL CREAM- miconazole nitrate cream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Inst",
-   "published": "2026-11-28T03:50:36+00:00"
+   "title": "Retrotransposon Control and Function in Adult Stem Cells: From Local Homeostasis to Systemic Diseases - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMUtScTNvNjJ5ZG9UV08zelpRR0tfTVJucTVxY2hFNC1TMEkwYWtMRllvMEotSUZERVd6SlFEN0RCMGt6UTNUc3d6NGtSdmVBRV9LY1RqOTB4enVQZzRMMzRXa3ZwS2VYTkVIQmVOcUNCSmN0NGU1WV9xcmd3cnhnYXFoRlUzLWNwa01adnM1c1RueW84Z1ZlbzZ3cTN5ZmdKTW5BV3NwblNLWlk4Vkt0eUEyX2JaRUxRVzRCRVd4aFJaT3FoM0Jzc1p5MEZBTDVWdWtkSXI0bU4taTl2ZS1mRHVyb1lMbmU3Q25JMEEzVzlXNzdfY3pJM1ljSXJfdkRNOFk3MzZDZkhnd252c1o1LTMxR2Uxdm9vUmVZM3hIZUxJQ2tpX0ZKczI2Q01PTWdXQVE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgJBVV95cUxOMUtScTNvNjJ5ZG9UV08zelpRR0tfTVJucTVxY2hFNC1TMEkwYWtMRllvMEotSUZERVd6SlFEN0RCMGt6UTNUc3d6NGtSdmVBRV9LY1RqOTB4enVQZzRMMzRXa3ZwS2VYTkVIQmVOcUNCSmN0NGU1WV9xcmd3cnhnYXFoRlUzLWNwa01adnM1c1RueW84Z1ZlbzZ3cTN5ZmdKTW5BV3NwblNLWlk4Vkt0eUEyX2JaRUxRVzRCRVd4aFJaT3FoM0Jzc1p5MEZBTDVWdWtkSXI0bU4taTl2ZS1mRHVyb1lMbmU3Q25JMEEzVzlXNzdfY3pJM1ljSXJfdkRNOFk3Mz",
+   "published": "2026-11-29T03:03:39+00:00"
   },
   {
    "source": "NIH-News",
    "side": "C",
    "tier": "P2",
-   "title": "JOCK ITCH ANTIFUNGAL CREAM- miconazole nitrate cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHhDNUM1b2RTdjNGMWQ4OVBCNW9qOWg2M19oZU1fS0Q0R1ZxWVlkOGtBcGJpSnlWM2xjVnJITXZiWWN4eHN6RExlaWdXR0prbmZ3QlZUZTVuVnJCS1JmZDdyRURxcmNUZlcySmFvN29RVDdIY0xObXZiaDd1S3VjLVp4MTZ5cUgzTkJLWGNlQlhPVlhnTFJGSVVWaU96b0t6TTB3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHhDNUM1b2RTdjNGMWQ4OVBCNW9qOWg2M19oZU1fS0Q0R1ZxWVlkOGtBcGJpSnlWM2xjVnJITXZiWWN4eHN6RExlaWdXR0prbmZ3QlZUZTVuVnJCS1JmZDdyRURxcmNUZlcySmFvN29RVDdIY0xObXZiaDd1S3VjLVp4MTZ5cUgzTkJLWGNlQlhPVlhnTFJGSVVWaU96b0t6TTB3?oc=5\" target=\"_blank\">JOCK ITCH ANTIFUNGAL CREAM- miconazole nitrate cream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institut",
-   "published": "2026-11-28T05:17:38+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "PURALTA DAILY DEFENSE SHEER MINERAL SUNSCREEN SPF30- zinc oxide cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFpBMXNKMlc5VV9nS0ZzMEdBa3cycl9PM1REblQ0QzBnbEpCUkxheV9aTm94MExieUFoN080LUNzUkgtMnRkdFZlbkV1eEhza2tlRUJ3ZTZhU2lXSGltOEt5TFk1MVh2Uk1EZE5uRUxfX2lnSU9hQUgyaFFqVzdLaVNaV1R0NTdDMEMxcGJ5UXB2Mm5nc3g5aDgtcUhLdjUwUU1r?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFpBMXNKMlc5VV9nS0ZzMEdBa3cycl9PM1REblQ0QzBnbEpCUkxheV9aTm94MExieUFoN080LUNzUkgtMnRkdFZlbkV1eEhza2tlRUJ3ZTZhU2lXSGltOEt5TFk1MVh2Uk1EZE5uRUxfX2lnSU9hQUgyaFFqVzdLaVNaV1R0NTdDMEMxcGJ5UXB2Mm5nc3g5aDgtcUhLdjUwUU1r?oc=5\" target=\"_blank\">PURALTA DAILY DEFENSE SHEER MINERAL SUNSCREEN SPF30- zinc oxide cream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
-   "published": "2026-11-26T02:21:21+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "LAKERAIN BEEF TALLOW AND ZINCSUN BALM- octinoxate, zinc oxide cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZW9Jd1VXN0NmekExc1VnZ1JnVnRHYWMtSld1T0ZXeGZuRXRMSzZHNnFLTDdrUF9DbTJqOXl0QW9JUW1HdGUxd28xazNaQjVmd0p4cmYzTFRDRHFPTXQ5LVFpaFFMOGNpQjhLYWJMYUc4cW10UG9KVnkyaURBazhJS3dIX21wRU00Vk5OWlBQZG9SbFUyX2ZQQQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNZW9Jd1VXN0NmekExc1VnZ1JnVnRHYWMtSld1T0ZXeGZuRXRMSzZHNnFLTDdrUF9DbTJqOXl0QW9JUW1HdGUxd28xazNaQjVmd0p4cmYzTFRDRHFPTXQ5LVFpaFFMOGNpQjhLYWJMYUc4cW10UG9KVnkyaURBazhJS3dIX21wRU00Vk5OWlBQZG9SbFUyX2ZQQQ?oc=5\" target=\"_blank\">LAKERAIN BEEF TALLOW AND ZINCSUN BALM- octinoxate, zinc oxide cream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institu",
-   "published": "2026-11-29T02:01:00+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "KYVIRRO LIDOCAINE PATCHES- lidocaine 4% patch - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNGFSUUlLN3A3ZU9GNjFjenFWc1FoRGtMVGs1VnQ3bmZIbUVEVmwxaXpHN1JVM3FOSkVETU9mWGxUMV9PQVlOcXRCejlGOXhDMmtfMFNKVTFsV1BKb3NSdW40YWNZS182MTRhaVNVRjdkLWFVSGRGbnVYd1E4enFYMi1wM21WNUpHUmNtbHBEZHEzdXpKUlZ6bA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQNGFSUUlLN3A3ZU9GNjFjenFWc1FoRGtMVGs1VnQ3bmZIbUVEVmwxaXpHN1JVM3FOSkVETU9mWGxUMV9PQVlOcXRCejlGOXhDMmtfMFNKVTFsV1BKb3NSdW40YWNZS182MTRhaVNVRjdkLWFVSGRGbnVYd1E4enFYMi1wM21WNUpHUmNtbHBEZHEzdXpKUlZ6bA?oc=5\" target=\"_blank\">KYVIRRO LIDOCAINE PATCHES- lidocaine 4% patch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | ",
-   "published": "2026-11-28T04:40:36+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "Training and Career Development: Health Services and Systems - Panel 2 (T29-Z) - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UENwSVB5N2Q1enZVMS1VRkYtQl9rUmJ6NnFUZ3Yyckpqd19SOTgzSExHcmdUZWozNzRzRUhwbXpjMGFwYTljSldfWGFJQWpJM3pIMDdrM2NsdU1GUHJ3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UENwSVB5N2Q1enZVMS1VRkYtQl9rUmJ6NnFUZ3Yyckpqd19SOTgzSExHcmdUZWozNzRzRUhwbXpjMGFwYTljSldfWGFJQWpJM3pIMDdrM2NsdU1GUHJ3?oc=5\" target=\"_blank\">Training and Career Development: Health Services and Systems - Panel 2 (T29-Z)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
-   "published": "2026-11-26T09:21:54+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "BROUDIXIO LIDOCAINE PATCHES- lidocaine 4% patch - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEhBakRhZEsyb0dOcGxnbFJqZ0tzNDhhanpGN2tzVHdMTFZTaG9fNEw1T09qMWJJakhWTWhZZ0JDdlpQR01vMDJJY2p6WnV6VFhnN2hyUmItd1I0T3VCZDJmY3BxaXJ1Q1FMM3Y5elBZLVpwNW5qY2JPZXFkd1RCc2dhMVpDMHFfRS1WMjNacW1Gc2hjU3Z2Qw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEhBakRhZEsyb0dOcGxnbFJqZ0tzNDhhanpGN2tzVHdMTFZTaG9fNEw1T09qMWJJakhWTWhZZ0JDdlpQR01vMDJJY2p6WnV6VFhnN2hyUmItd1I0T3VCZDJmY3BxaXJ1Q1FMM3Y5elBZLVpwNW5qY2JPZXFkd1RCc2dhMVpDMHFfRS1WMjNacW1Gc2hjU3Z2Qw?oc=5\" target=\"_blank\">BROUDIXIO LIDOCAINE PATCHES- lidocaine 4% patch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) ",
-   "published": "2026-11-26T07:30:30+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "LAKERAIN BEEF TALLOW AND ZINCSUN BALM- octinoxate, zinc oxide cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0JDU1U3dTVadDNpbmlWMjZBVkpmdmxEcDFGZGdjRXphQ2o4N1NrN3pWYTZEMm5yWUZObHk4M2RWbUZKZkJCQVVwd0E4Vmpjc2pkQjZkdk5oQm5ocG8tR3dGdVJEdWQ2ZTN5Tlp4VkJ0czBCWU53b19vdkJEOXNFeGZHLUUxSFBXOEJidlRWWEI2VElxZXlLOHZVT29OV01pNm5fQnAzSXJrVXV3LXE4SQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0JDU1U3dTVadDNpbmlWMjZBVkpmdmxEcDFGZGdjRXphQ2o4N1NrN3pWYTZEMm5yWUZObHk4M2RWbUZKZkJCQVVwd0E4Vmpjc2pkQjZkdk5oQm5ocG8tR3dGdVJEdWQ2ZTN5Tlp4VkJ0czBCWU53b19vdkJEOXNFeGZHLUUxSFBXOEJidlRWWEI2VElxZXlLOHZVT29OV01pNm5fQnAzSXJrVXV3LXE4SQ?oc=5\" target=\"_blank\">LAKERAIN BEEF TALLOW AND ZINCSUN BALM- octinoxate, zinc oxide cream</a>&nbsp;&nbsp;<font ",
-   "published": "2026-11-28T15:01:39+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "Training and Career Development: Healthcare, Health Promotion & Implementation (T31) - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81NkVsZTB3Vi1XZUIwNGRleFgyRWhNcEtBdUZfMUtpaXVnUTlucmNBRUhrV2RCYXRqR0ctV3plWmVDRVhCTGxTT0tUWUx6dzN3NnVyS1MtUGZDUlE3enpB?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE81NkVsZTB3Vi1XZUIwNGRleFgyRWhNcEtBdUZfMUtpaXVnUTlucmNBRUhrV2RCYXRqR0ctV3plWmVDRVhCTGxTT0tUWUx6dzN3NnVyS1MtUGZDUlE3enpB?oc=5\" target=\"_blank\">Training and Career Development: Healthcare, Health Promotion & Implementation (T31)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
-   "published": "2026-11-26T09:21:53+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "ANTIFUNGAL- miconazole nitrate cream - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUtyUjhld2Zhd2JqWW9LcFZmT0p0VUpReU44cjh3V2JJTS01T2ZERjJGUWZUUUREelV2OTdlZVlOYVBNc3haZ3pKdFJaY3lsN0dURERhTlFQVUJQNThkQXZTc3NEaUlJWVo3TF9LeGdrcUdBeWN2akdIZEVhUU9wbmYyYjJBY2pQWC0wNTNOWjJwQ1NrV0xDZQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUtyUjhld2Zhd2JqWW9LcFZmT0p0VUpReU44cjh3V2JJTS01T2ZERjJGUWZUUUREelV2OTdlZVlOYVBNc3haZ3pKdFJaY3lsN0dURERhTlFQVUJQNThkQXZTc3NEaUlJWVo3TF9LeGdrcUdBeWN2akdIZEVhUU9wbmYyYjJBY2pQWC0wNTNOWjJwQ1NrV0xDZQ?oc=5\" target=\"_blank\">ANTIFUNGAL- miconazole nitrate cream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</f",
-   "published": "2026-11-28T00:44:38+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "VERDIBLISS HEMOPRHOID RELIEF OINTMENTS- lidocaine, phenylephrine hcl ointment - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZC1aUHBUam5wSFZGX3VDQ092dm04MDlHVGxrOFdBaGZlZUxCb0JKdExQbHg2VmxyRG10akRmX0hiWHZib3VGZktfMW1nWHJDWDZkUlk3Tjg3VUZvTW0yNUdlU0RpS1FSdm4xbWJ4d3Q0Tk5uTWZYdU9MT240WjJFZTJJRWZUUHRpV3Y3TzEwNmpWZWdIZ3BVcDg3YzJWVzZKeVh6Znp6SVFlWWdSVXl2WQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPZC1aUHBUam5wSFZGX3VDQ092dm04MDlHVGxrOFdBaGZlZUxCb0JKdExQbHg2VmxyRG10akRmX0hiWHZib3VGZktfMW1nWHJDWDZkUlk3Tjg3VUZvTW0yNUdlU0RpS1FSdm4xbWJ4d3Q0Tk5uTWZYdU9MT240WjJFZTJJRWZUUHRpV3Y3TzEwNmpWZWdIZ3BVcDg3YzJWVzZKeVh6Znp6SVFlWWdSVXl2WQ?oc=5\" target=\"_blank\">VERDIBLISS HEMOPRHOID RELIEF OINTMENTS- lidocaine, phenylephrine hcl ointment</a>&nbsp;&n",
-   "published": "2026-11-28T18:19:44+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "Intramural Clinical Training - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0V19ZOUQyQ0FwSmplR1YxMnpVVXc4MUgwc3dGMHhuZFBmYzJQTXdBdk5HWVF6SzNsVF9JYzRpTFlYckJleUNkRGxqQ0Z3R21HN0Vhd1hLeDkzejZORzVYOTZ0Z0VUSFJpSWc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA0V19ZOUQyQ0FwSmplR1YxMnpVVXc4MUgwc3dGMHhuZFBmYzJQTXdBdk5HWVF6SzNsVF9JYzRpTFlYckJleUNkRGxqQ0Z3R21HN0Vhd1hLeDkzejZORzVYOTZ0Z0VUSFJpSWc?oc=5\" target=\"_blank\">Intramural Clinical Training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
-   "published": "2026-11-25T18:55:33+00:00"
-  },
-  {
-   "source": "NIH-News",
-   "side": "C",
-   "tier": "P2",
-   "title": "Covid: Vaccines for Moderately to Severely Immunocompromised People - National Institutes of Health (NIH) | (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mTVBpRFJkeTI4eWpYV1IyZDJnVURqUl9LN25LdEJfOFl6YThtRHNxd2RTZGZoY2hmYnZSM0VTMWN4ZWpqOHNyOWlR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mTVBpRFJkeTI4eWpYV1IyZDJnVURqUl9LN25LdEJfOFl6YThtRHNxd2RTZGZoY2hmYnZSM0VTMWN4ZWpqOHNyOWlR?oc=5\" target=\"_blank\">Covid: Vaccines for Moderately to Severely Immunocompromised People</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Institutes of Health (NIH) | (.gov)</font>",
-   "published": "2026-11-26T23:46:08+00:00"
+   "title": "Age-dependent convergence of kidney stone incidence rates between male and female populations - National Institutes of Health (NIH) | (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdHIxeUhTLTNMV09LN09PUjVGVGRnMVVUMnk1YUhiN1ZjNTZMNW9KcTRXTnp4ZVRsOVhFbUJwb2p6STR0QS1wbjFVeWFnUTY2cExheVczS0dKYTV5ck83N1ZJaExNLVU4Vzg4QVQxZlE1Tl8waXB0QUFWMU5McHFKc3FFd3lpcU81YXRQT1FKNzdSVFRZUk1odHZmaGs0RklTOUp1M2RhQU5rbncxTkhYZ1dvVTZEZkt1azEwODRpUjY5YWg1Y3dFV0hEcm5LU084RTZTMy05MzFSR3hUNHVzd2VvTjNucFV0U2pyLWxMeWEtVHlTNHJIZnk2b1lLTGJqOVoyc3NFbTNMci1xTlVuYXdZYWpZekNGc25sbThDcWN6LW9ORklGTk1B?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdHIxeUhTLTNMV09LN09PUjVGVGRnMVVUMnk1YUhiN1ZjNTZMNW9KcTRXTnp4ZVRsOVhFbUJwb2p6STR0QS1wbjFVeWFnUTY2cExheVczS0dKYTV5ck83N1ZJaExNLVU4Vzg4QVQxZlE1Tl8waXB0QUFWMU5McHFKc3FFd3lpcU81YXRQT1FKNzdSVFRZUk1odHZmaGs0RklTOUp1M2RhQU5rbncxTkhYZ1dvVTZEZkt1azEwODRpUjY5YWg1Y3dFV0hEcm5LU084RTZTMy05MzFSR3hUNHVzd2VvTjNucFV0U2pyLWxMeWEtVHlTNHJIZnk2b1lLTGJqOVoyc3",
+   "published": "2026-11-29T02:07:36+00:00"
   },
   {
    "source": "ORNL-News",
@@ -3243,7 +3135,7 @@
    "title": "Postdoctoral Research Associate - AI for Quantum Computing - Oak Ridge National Lab (.gov)",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjB4cmhzTHZTZUYyaTlDM3NTbno5RHVkN3c2Y1hwakJpWVBpTzZaOTlCMG44N0NtNUk2R1hyeVo3cDllaktGQWtnQ0kzOHQ4X0hETmhycEJiR2pMbG9vcTNpaVk1R2xzME1ob0NwRFlQZDU2Q2lTcENjd2p0cHVDZjN3TXpEWmt6WUlGVzFNUmNBMk9GR3VwT2d0Y0M3WDVzX1l4cjEzMnNuald0UzBWaWNiOA?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjB4cmhzTHZTZUYyaTlDM3NTbno5RHVkN3c2Y1hwakJpWVBpTzZaOTlCMG44N0NtNUk2R1hyeVo3cDllaktGQWtnQ0kzOHQ4X0hETmhycEJiR2pMbG9vcTNpaVk1R2xzME1ob0NwRFlQZDU2Q2lTcENjd2p0cHVDZjN3TXpEWmt6WUlGVzFNUmNBMk9GR3VwT2d0Y0M3WDVzX1l4cjEzMnNuald0UzBWaWNiOA?oc=5\" target=\"_blank\">Postdoctoral Research Associate - AI for Quantum Computing</a>&nbsp;&nbsp;<font color",
-   "published": "2026-11-29T07:28:03+00:00"
+   "published": "2026-11-28T15:16:05+00:00"
   },
   {
    "source": "ORNL-News",
@@ -3408,6 +3300,69 @@
    "published": "2026-11-25T14:28:09+00:00"
   },
   {
+   "source": "CERN",
+   "side": "C",
+   "tier": "P2",
+   "title": "Folie 1 - Home | CERN",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXU1S0tQSWRRa2hvVlZHT3dsRHhjQ0EycV9paDhoS3RUREdIVjAzRGp5cDB1bndjZ2oyQkpRWG9CUTkybkV3RjhzZnVJNk9hVTAzcUtTTkQwb0o1ajN0Qlh2QnhmajQzdmljeHh0Z2pPb0wzeTh2Y2dtY3Jacnh2a2xJdlpMaGZud1dYT1NMYngtdzFUZExmNXFXLVltZ1REREthQ29oNW5UNWdQZ1NIX1dEbkc4czBidGg4R05hTQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXU1S0tQSWRRa2hvVlZHT3dsRHhjQ0EycV9paDhoS3RUREdIVjAzRGp5cDB1bndjZ2oyQkpRWG9CUTkybkV3RjhzZnVJNk9hVTAzcUtTTkQwb0o1ajN0Qlh2QnhmajQzdmljeHh0Z2pPb0wzeTh2Y2dtY3Jacnh2a2xJdlpMaGZud1dYT1NMYngtdzFUZExmNXFXLVltZ1REREthQ29oNW5UNWdQZ1NIX1dEbkc4czBidGg4R05hTQ?oc=5\" target=\"_blank\">Folie 1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Home | CERN</font>",
+   "published": "2026-11-26T17:10:25+00:00"
+  },
+  {
+   "source": "CERN",
+   "side": "C",
+   "tier": "P2",
+   "title": "Generalized chiral U(1)B-L: Toward a less constrained Z′ and dark matter - Home | CERN",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm5zWUczMDVfZVdZQjlkaDNiNXlqR3lyYW9ITTNrZWVqTjNUUThFV3hGdFBzRHZqR0lnWUhkb0VhRGd6NUE3M0xtTk5xVHNpZ3J0ME4teG1vZ1doVGFlaWx4TEFYRWdFTThnVWlqQXg5NVA4VlIyMEZlRHZJYzAtcF9ZSncxZi1ZLVZTQ3FOaHZ1NVhaRGpN?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm5zWUczMDVfZVdZQjlkaDNiNXlqR3lyYW9ITTNrZWVqTjNUUThFV3hGdFBzRHZqR0lnWUhkb0VhRGd6NUE3M0xtTk5xVHNpZ3J0ME4teG1vZ1doVGFlaWx4TEFYRWdFTThnVWlqQXg5NVA4VlIyMEZlRHZJYzAtcF9ZSncxZi1ZLVZTQ3FOaHZ1NVhaRGpN?oc=5\" target=\"_blank\">Generalized chiral U(1)B-L: Toward a less constrained Z′ and dark matter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Home | CERN</",
+   "published": "2026-11-25T20:13:49+00:00"
+  },
+  {
+   "source": "CERN",
+   "side": "C",
+   "tier": "P2",
+   "title": "Accelerated Inside-Out Muon Tracking at the CMS HLT for the HL-LHC Upgrade - CERN Document Server",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4MFhWTF9vdEZYSnowS05GRHNUZHVKa3FGV2VOekdRSzkzazNTVndLSmY5T3dfVG9WUHN5ZGtjd0hGSnloWTRXX1Jn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4MFhWTF9vdEZYSnowS05GRHNUZHVKa3FGV2VOekdRSzkzazNTVndLSmY5T3dfVG9WUHN5ZGtjd0hGSnloWTRXX1Jn?oc=5\" target=\"_blank\">Accelerated Inside-Out Muon Tracking at the CMS HLT for the HL-LHC Upgrade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CERN Document Server</font>",
+   "published": "2026-11-26T00:23:23+00:00"
+  },
+  {
+   "source": "CERN",
+   "side": "C",
+   "tier": "P2",
+   "title": "Quantum Simulation of Neutrino-Nucleus Interactions with Ultracold Atoms - Home | CERN",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGwtMmVhWUFETHd0OTVpZXo0Z3hNU3J5NWZSTGxoTUNpc1dUQnpoWkVFZndxX3A4Ykh4Mkg5NXQtOFk5dzdTTGlZTEdKY0FOR2tYRmNSSHR5dG5qMEVxeGh6OVp2OW9QbU5QT0R1ZzlsbVhscGlYRkxsMktlZUhwMXNIcUl3YlBiaFNCRUVFazhpSGRnU3BtbnZXRTQteFU3d1NDNWZR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGwtMmVhWUFETHd0OTVpZXo0Z3hNU3J5NWZSTGxoTUNpc1dUQnpoWkVFZndxX3A4Ykh4Mkg5NXQtOFk5dzdTTGlZTEdKY0FOR2tYRmNSSHR5dG5qMEVxeGh6OVp2OW9QbU5QT0R1ZzlsbVhscGlYRkxsMktlZUhwMXNIcUl3YlBiaFNCRUVFazhpSGRnU3BtbnZXRTQteFU3d1NDNWZR?oc=5\" target=\"_blank\">Quantum Simulation of Neutrino-Nucleus Interactions with Ultracold Atoms</a>&nbsp;&nbsp;<font color=\"#6",
+   "published": "2026-11-26T11:36:31+00:00"
+  },
+  {
+   "source": "CMU-News",
+   "side": "C",
+   "tier": "P3",
+   "title": "CUFFLINKS 6-G GOLD TONE - Carnegie Mellon University",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFlVbThHOGJkRkJiVFlma0t6S3FvSjVkUXkwd29hRkNkX1ltUlAxVWpfVDFoeWljNklqSFdhWUQ3SXk0S180bU1wVkptY2pUanltNU5LTW42blNuVXotb2tNVXhjNzFWQ0Vkbl93c0JGZjdzQjhmbHMxYWZXMG5vWVJPanM4TkpmRHl6MFk0WFNHRkkxWTBuRlpQN0VTNVhnNkVzbUxHc05kR1cxeW0xd0MxMHdLcWExWU41VDlXS0h6Yi14?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFlVbThHOGJkRkJiVFlma0t6S3FvSjVkUXkwd29hRkNkX1ltUlAxVWpfVDFoeWljNklqSFdhWUQ3SXk0S180bU1wVkptY2pUanltNU5LTW42blNuVXotb2tNVXhjNzFWQ0Vkbl93c0JGZjdzQjhmbHMxYWZXMG5vWVJPanM4TkpmRHl6MFk0WFNHRkkxWTBuRlpQN0VTNVhnNkVzbUxHc05kR1cxeW0xd0MxMHdLcWExWU41VDlXS0h6Yi14?oc=5\" target=\"_blank\">CUFFLINKS 6-G GOLD TONE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ca",
+   "published": "2026-11-25T19:34:13+00:00"
+  },
+  {
+   "source": "CMU-News",
+   "side": "C",
+   "tier": "P3",
+   "title": "Carnegie Mellon Qatar launches Al-Rawi Arabic Reading Challenge in collaboration with Al Faisal Global Foundation - Carnegie Mellon University in Qatar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2FZVjhvUmdINzlZa1ZKNWN4YmpzQ1NlNHNYVE44OWFqa0syZTBOTkx6bFBvZFFGbTE1WVQtSnlFZEx4UzhkQ0N2bWEwS0N1RDhUQ1dqdDVYb2JHTmNuaWd2QW9NUVhVdUpKMmxrajhMTmxzbmtfbTNkTWRERGF4MFJybjdJdw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2FZVjhvUmdINzlZa1ZKNWN4YmpzQ1NlNHNYVE44OWFqa0syZTBOTkx6bFBvZFFGbTE1WVQtSnlFZEx4UzhkQ0N2bWEwS0N1RDhUQ1dqdDVYb2JHTmNuaWd2QW9NUVhVdUpKMmxrajhMTmxzbmtfbTNkTWRERGF4MFJybjdJdw?oc=5\" target=\"_blank\">Carnegie Mellon Qatar launches Al-Rawi Arabic Reading Challenge in collaboration with Al Faisal Global Foundation</a>&nbsp;&nbsp;<font color=\"#6f",
+   "published": "2026-11-25T15:38:16+00:00"
+  },
+  {
+   "source": "CMU-News",
+   "side": "C",
+   "tier": "P3",
+   "title": "Robotics Research & Embodied AI | Mohammadreza Mousaei - CMU School of Computer Science",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDejF1dVBvTkd5ZktrNzFNMjYtMlNzZndjVW5jQjFWNjc0MzZ1NE5NcFVMNmd2djdzbS1jbF9JbE5PQUZZNnViUjdUX2JMZEY3b3RMM2Z3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDejF1dVBvTkd5ZktrNzFNMjYtMlNzZndjVW5jQjFWNjc0MzZ1NE5NcFVMNmd2djdzbS1jbF9JbE5PQUZZNnViUjdUX2JMZEY3b3RMM2Z3?oc=5\" target=\"_blank\">Robotics Research & Embodied AI | Mohammadreza Mousaei</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CMU School of Computer Science</font>",
+   "published": "2026-11-25T23:46:22+00:00"
+  },
+  {
    "source": "THE",
    "side": "C",
    "tier": "P3",
@@ -3456,19 +3411,19 @@
    "source": "THE",
    "side": "C",
    "tier": "P3",
-   "title": "Spain’s next government must retain EU research ties, rector says - Times Higher Education",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3p0ZDRuZmpWMTM0VTh0Rml6anFsZ1R6Q2R2WHhQVEpDNTJtQ19ldGthcFZURHl2Q2hobEZjSF9CUG1jVl8zb25iM01ZdGVqbXVjbkltX2NfaDF5UWVqdkkzSTdDcHlhaVBNb1JiS2ZzTW9VRHpPRXRwcmJiUVBIa2NTRUlwUFdETDdGa0tydXNDamJQSEZveV90d1JvOTRjNUxOaUp5M0c?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3p0ZDRuZmpWMTM0VTh0Rml6anFsZ1R6Q2R2WHhQVEpDNTJtQ19ldGthcFZURHl2Q2hobEZjSF9CUG1jVl8zb25iM01ZdGVqbXVjbkltX2NfaDF5UWVqdkkzSTdDcHlhaVBNb1JiS2ZzTW9VRHpPRXRwcmJiUVBIa2NTRUlwUFdETDdGa0tydXNDamJQSEZveV90d1JvOTRjNUxOaUp5M0c?oc=5\" target=\"_blank\">Spain’s next government must retain EU research ties, rector says</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-   "published": "2026-11-28T00:12:10+00:00"
+   "title": "Jobs with MOHAMMED VI POLYTECHNIC UNIVERSITY | THEunijobs - Times Higher Education",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dndFJDYndUWnBfRnNWeGd3M1FHZFNmM21ZRmRfSmxEa1RQU19kUUtxZ0xZNE5iWFNPai04U1FkS2g0ZFpUTno0OFFjanFISEVHbm1mQXZqVjlSbVNua05zTWdHb0dxMUdhbDB6UVBmRVNsZ2U5MmRVeWNDUTFDYVJhM0RvcXRRVjE1WDlMMmdRTWN3MENpWDhFSGx0RlRFS3VNaWY2RzZ2a0V2d3lpRlcxU1N5Rm1icmhzSWJsV1MyYjA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dndFJDYndUWnBfRnNWeGd3M1FHZFNmM21ZRmRfSmxEa1RQU19kUUtxZ0xZNE5iWFNPai04U1FkS2g0ZFpUTno0OFFjanFISEVHbm1mQXZqVjlSbVNua05zTWdHb0dxMUdhbDB6UVBmRVNsZ2U5MmRVeWNDUTFDYVJhM0RvcXRRVjE1WDlMMmdRTWN3MENpWDhFSGx0RlRFS3VNaWY2RzZ2a0V2d3lpRlcxU1N5Rm1icmhzSWJsV1MyYjA?oc=5\" target=\"_blank\">Jobs with MOHAMMED VI POLYTECHNIC UNIVERSITY | THEunijobs</a>&nb",
+   "published": "2026-11-26T17:15:02+00:00"
   },
   {
    "source": "THE",
    "side": "C",
    "tier": "P3",
-   "title": "Jobs with MOHAMMED VI POLYTECHNIC UNIVERSITY | THEunijobs - Times Higher Education",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dndFJDYndUWnBfRnNWeGd3M1FHZFNmM21ZRmRfSmxEa1RQU19kUUtxZ0xZNE5iWFNPai04U1FkS2g0ZFpUTno0OFFjanFISEVHbm1mQXZqVjlSbVNua05zTWdHb0dxMUdhbDB6UVBmRVNsZ2U5MmRVeWNDUTFDYVJhM0RvcXRRVjE1WDlMMmdRTWN3MENpWDhFSGx0RlRFS3VNaWY2RzZ2a0V2d3lpRlcxU1N5Rm1icmhzSWJsV1MyYjA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dndFJDYndUWnBfRnNWeGd3M1FHZFNmM21ZRmRfSmxEa1RQU19kUUtxZ0xZNE5iWFNPai04U1FkS2g0ZFpUTno0OFFjanFISEVHbm1mQXZqVjlSbVNua05zTWdHb0dxMUdhbDB6UVBmRVNsZ2U5MmRVeWNDUTFDYVJhM0RvcXRRVjE1WDlMMmdRTWN3MENpWDhFSGx0RlRFS3VNaWY2RzZ2a0V2d3lpRlcxU1N5Rm1icmhzSWJsV1MyYjA?oc=5\" target=\"_blank\">Jobs with MOHAMMED VI POLYTECHNIC UNIVERSITY | THEunijobs</a>&nb",
-   "published": "2026-11-26T17:15:02+00:00"
+   "title": "Spain’s next government must retain EU research ties, rector says - Times Higher Education",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3p0ZDRuZmpWMTM0VTh0Rml6anFsZ1R6Q2R2WHhQVEpDNTJtQ19ldGthcFZURHl2Q2hobEZjSF9CUG1jVl8zb25iM01ZdGVqbXVjbkltX2NfaDF5UWVqdkkzSTdDcHlhaVBNb1JiS2ZzTW9VRHpPRXRwcmJiUVBIa2NTRUlwUFdETDdGa0tydXNDamJQSEZveV90d1JvOTRjNUxOaUp5M0c?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3p0ZDRuZmpWMTM0VTh0Rml6anFsZ1R6Q2R2WHhQVEpDNTJtQ19ldGthcFZURHl2Q2hobEZjSF9CUG1jVl8zb25iM01ZdGVqbXVjbkltX2NfaDF5UWVqdkkzSTdDcHlhaVBNb1JiS2ZzTW9VRHpPRXRwcmJiUVBIa2NTRUlwUFdETDdGa0tydXNDamJQSEZveV90d1JvOTRjNUxOaUp5M0c?oc=5\" target=\"_blank\">Spain’s next government must retain EU research ties, rector says</a>&nbsp;&nbsp;<font color=\"#6f6f6",
+   "published": "2026-11-28T00:12:10+00:00"
   },
   {
    "source": "THE",
@@ -3516,24 +3471,6 @@
    "published": "2026-11-27T08:13:56+00:00"
   },
   {
-   "source": "METI-EN",
-   "side": "C",
-   "tier": "P1",
-   "title": "Decision to Impose a Definitive Anti-Dumping Duty on Bisphenol A Originating in the Republic of Korea and the Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu/METI Ministry of Economy, Trade and Industry - 経済産業省",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kMGRybE85R0cwQkRCVzU4dGpqUWRQbmpUbDBYT3lrdmgtVW96YkJxWVdIMHlLZ05ZX2NNaWNCR1U5RDFNTTMzUnZtR3k0aTJlVHpjMk1WbVQxbVhHNjdtWThWSUc1UXZpTGNOTkRR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9kMGRybE85R0cwQkRCVzU4dGpqUWRQbmpUbDBYT3lrdmgtVW96YkJxWVdIMHlLZ05ZX2NNaWNCR1U5RDFNTTMzUnZtR3k0aTJlVHpjMk1WbVQxbVhHNjdtWThWSUc1UXZpTGNOTkRR?oc=5\" target=\"_blank\">Decision to Impose a Definitive Anti-Dumping Duty on Bisphenol A Originating in the Republic of Korea and the Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu/METI M",
-   "published": "2026-11-27T08:13:56+00:00"
-  },
-  {
-   "source": "Congress",
-   "side": "C",
-   "tier": "P1",
-   "title": "Text - H.R.10444 - 119th Congress (2025-2026): Stop Corporate Takeovers of Physicians Act of 2026 - Congress.gov",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZRlNiZVp3RUtKMTN0bk5pU0t6Q2ZmME0wZ09OZ2tUQWMtQXlPbXJIY3hRdHJuWU5lT1dJZmdjdERUTDBiZGhXc1VXUnRPOUQ0TVJxNHNjTFdKUU9vbnBMS3RnZ1BFN3pIb1V0WF9hZkNmQTd0?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZRlNiZVp3RUtKMTN0bk5pU0t6Q2ZmME0wZ09OZ2tUQWMtQXlPbXJIY3hRdHJuWU5lT1dJZmdjdERUTDBiZGhXc1VXUnRPOUQ0TVJxNHNjTFdKUU9vbnBMS3RnZ1BFN3pIb1V0WF9hZkNmQTd0?oc=5\" target=\"_blank\">Text - H.R.10444 - 119th Congress (2025-2026): Stop Corporate Takeovers of Physicians Act of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Congress.gov</font>",
-   "published": "2026-11-27T20:05:50+00:00"
-  },
-  {
    "source": "Congress",
    "side": "C",
    "tier": "P1",
@@ -3550,6 +3487,15 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zUTIwODJMbVhEcjFOczVmeF9xRGJDMjA3X3R2SEVWdGM5X3V2UzNVS3JRR1RGaGJ5akJXRDZab1RUVllUQUZtODRPWk5RT0x2d3NxQkY3MGFlSmNjdFQ1bWhxMi12Mk4zckVwRkt5YUFpQVlY?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1zUTIwODJMbVhEcjFOczVmeF9xRGJDMjA3X3R2SEVWdGM5X3V2UzNVS3JRR1RGaGJ5akJXRDZab1RUVllUQUZtODRPWk5RT0x2d3NxQkY3MGFlSmNjdFQ1bWhxMi12Mk4zckVwRkt5YUFpQVlY?oc=5\" target=\"_blank\">Text - S.5028 - 119th Congress (2025-2026): Ratepayer Protection Act</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Congress.gov</font>",
    "published": "2026-11-27T05:39:50+00:00"
+  },
+  {
+   "source": "Congress",
+   "side": "C",
+   "tier": "P1",
+   "title": "Text - S.4154 - 119th Congress (2025-2026): Research and Oversight of AI in Courts Act of 2026 - Congress.gov",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hcFBheWVJQXpxYU5RYXZ6S1BLU2hvZHJMd1RKcjlpZkVZNHFfN0JiemVLa29TZDQ2UVpDT29Sbk9yZXFXX3VCa1pzVjRKLTUyWU96NEkzaDQ3ZDF6N211bXprbDdaQTVSVmdYT0FkZk5YaERt?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5hcFBheWVJQXpxYU5RYXZ6S1BLU2hvZHJMd1RKcjlpZkVZNHFfN0JiemVLa29TZDQ2UVpDT29Sbk9yZXFXX3VCa1pzVjRKLTUyWU96NEkzaDQ3ZDF6N211bXprbDdaQTVSVmdYT0FkZk5YaERt?oc=5\" target=\"_blank\">Text - S.4154 - 119th Congress (2025-2026): Research and Oversight of AI in Courts Act of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Congress.gov</font>",
+   "published": "2026-11-25T18:45:22+00:00"
   },
   {
    "source": "Reuters-World",
@@ -4230,6 +4176,15 @@
    "source": "SCMP-Business",
    "side": "C",
    "tier": "P2",
+   "title": "China’s corporate scions are concentrated in Hong Kong and Shenzhen: report",
+   "link": "https://www.scmp.com/business/companies/article/3376188/chinas-corporate-scions-are-concentrated-hong-kong-and-shenzhen-report",
+   "desc": "Hong Kong and Shenzhen are the most popular bases for China’s next generation of corporate leaders, according to a new report on the vast succession wave that is about to hit the country’s private sector. The report by AXA and Hurun China, released on Sunday, lists 150 corporate scions working inside family businesses in China and helping to create new value for those companies. Hong Kong and Shen",
+   "published": "2026-11-29T10:48:43+00:00"
+  },
+  {
+   "source": "SCMP-Business",
+   "side": "C",
+   "tier": "P2",
    "title": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
    "link": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last",
    "desc": "Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter capital control measures from Beijing. Assets managed by the city’s financial sector surged 20 per cent to HK$42.2 trillion (US$5.4 trillion) in 2025, according to the Securities and",
@@ -4396,15 +4351,6 @@
    "link": "https://www.scmp.com/business/markets/article/3375931/hong-kongs-home-prices-fall-october-rents-hit-record-high",
    "desc": "Hong Kong’s home prices declined in October, ending two consecutive months of gains, as renewed market volatility and competition from primary home sales weighed on sentiment. Rents, meanwhile, climbed to a record high for a 12th straight month. The private home price index dipped 0.59 per cent month on month in October, according to data released by the Rating and Valuation Department on Thursday",
    "published": "2026-11-26T11:00:16+00:00"
-  },
-  {
-   "source": "SCMP-Business",
-   "side": "C",
-   "tier": "P2",
-   "title": "Hong Kong Maritime Week 2026 showcases the SAR’s status as maritime capital city",
-   "link": "https://www.scmp.com/presented/business/article/3375865/hong-kong-maritime-week-2026-showcases-sars-status-maritime-capital-city",
-   "desc": "[The content of this article has been produced by our advertising partner.] Several thousand industry leaders of the global maritime sector, joined by government dignitaries from Hong Kong, the Chinese Mainland and overseas, gathered at Hong Kong Convention and Exhibition Centre to attend the 10th edition of Hong Kong Maritime Week (HKMW) Opening Ceremony on 16 November. Over HKMW’s 10-year lifesp",
-   "published": "2026-11-26T10:28:43+00:00"
   },
   {
    "source": "SCMP-Tech",
@@ -5400,15 +5346,6 @@
    "source": "ArabNews",
    "side": "C",
    "tier": "P2",
-   "title": "Somali pirates hijack UAE ship from Yemen: security officials - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQjAwa3lxbTF0Zk0wVXZ2NW13cFVHcnF1dzN0TERjdTZXbjRRanNnZk5ZY09IZVhtbVVLLVlwZk5lRWFmMWRXY0hmN2p0OW5RU0dNYWx6Tm5GX0o0R1lqM29rSThVcTVWNzR3WlpoWHlXNVNKZW5QR0ZsSVNNZHJGWDZhSjFyOVc3c1ZYWWxxZnNqbWdyblpkb2s5cVgtNTZBTUJOdmVlRC0?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQjAwa3lxbTF0Zk0wVXZ2NW13cFVHcnF1dzN0TERjdTZXbjRRanNnZk5ZY09IZVhtbVVLLVlwZk5lRWFmMWRXY0hmN2p0OW5RU0dNYWx6Tm5GX0o0R1lqM29rSThVcTVWNzR3WlpoWHlXNVNKZW5QR0ZsSVNNZHJGWDZhSjFyOVc3c1ZYWWxxZnNqbWdyblpkb2s5cVgtNTZBTUJOdmVlRC0?oc=5\" target=\"_blank\">Somali pirates hijack UAE ship from Yemen: security officials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">A",
-   "published": "2026-11-28T08:06:29+00:00"
-  },
-  {
-   "source": "ArabNews",
-   "side": "C",
-   "tier": "P2",
    "title": "Iran used Starlink in attacks on US forces, Washington Post reports - Arab News",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd25MR1hFbDZLS1NzYTNWWWo1WERMODZhRlhHZ3NURlQ3bjh6YUZVeS0ydHN6MC1NMDJrMUtsVk90NnJZMmVlNERaVml0SFdWRXNQZnE3Q1M4bEdwemFETWR3X0tLVnFBWGJ1LU5WblZMSVJsd0cyOHYwSnNrUVhIbEdUY2hOLURzY3doMkxuVjlJbkhkazZmU2FDUWJKeUpHcHF4S1FqN3Z3aUlzcnNhSg?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOd25MR1hFbDZLS1NzYTNWWWo1WERMODZhRlhHZ3NURlQ3bjh6YUZVeS0ydHN6MC1NMDJrMUtsVk90NnJZMmVlNERaVml0SFdWRXNQZnE3Q1M4bEdwemFETWR3X0tLVnFBWGJ1LU5WblZMSVJsd0cyOHYwSnNrUVhIbEdUY2hOLURzY3doMkxuVjlJbkhkazZmU2FDUWJKeUpHcHF4S1FqN3Z3aUlzcnNhSg?oc=5\" target=\"_blank\">Iran used Starlink in attacks on US forces, Washington Post reports</a>&nbsp;&nbsp;<font ",
@@ -5541,6 +5478,15 @@
    "published": "2026-11-28T14:19:31+00:00"
   },
   {
+   "source": "ArabNews",
+   "side": "C",
+   "tier": "P2",
+   "title": "Saudi Arabia, Pakistan and Turkiye vow to bolster Kingdom’s security against Houthi attacks - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON19uQlB0elZxdElMUFFFbkE4bnFTNGpGRXB6djJwN0JsMHZPdmF6UzJEZzhGR0JmYWtXd0V3VmloLTZSQ3FSb2E1TkFhaW1KRUx1ZHphcWNLWk1ZWFppS3M2XzFhSXVMRlpLV1RpdFBfM1UwY25HdXVhZjNGZUtSLTRwZjdZMTRQRDVWSC1YT3Y1QVdURUF2a0FudmtUbkliSTVYaW83ZHhoLVZHSTVoa0RZdVdwZ3ZQRF9FSHMxSTdZV2d6WjdUc21sSW9oUWVt?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxON19uQlB0elZxdElMUFFFbkE4bnFTNGpGRXB6djJwN0JsMHZPdmF6UzJEZzhGR0JmYWtXd0V3VmloLTZSQ3FSb2E1TkFhaW1KRUx1ZHphcWNLWk1ZWFppS3M2XzFhSXVMRlpLV1RpdFBfM1UwY25HdXVhZjNGZUtSLTRwZjdZMTRQRDVWSC1YT3Y1QVdURUF2a0FudmtUbkliSTVYaW83ZHhoLVZHSTVoa0RZdVdwZ3ZQRF9FSHMxSTdZV2d6WjdUc21sSW9oUWVt?oc=5\" target=\"_blank\">Saudi Arabia, Pakistan and Turkiye vow to bolst",
+   "published": "2026-11-27T17:59:28+00:00"
+  },
+  {
    "source": "GulfNews",
    "side": "C",
    "tier": "P2",
@@ -5557,6 +5503,15 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDdEd3p4NVRFckhPNmFqV1JZSnU4VUVQWDY3S1pZeS1GNlFBNXhMaXZRbEpJR0hSTVFLeldQbXBRY2lGQWdPRjdUcXk0NEhMcmhfcExrWnBYT2h4V2c4N0lqRUFpdnVvS2ZnejkyMnhydkdFcFV2a2NpOEJzMEQ0WkJyQ0VlVzh2czhDTEFXNWVfUHg2UzU2Q3ZfZHg1NGhvY2tjai15OFMxbHIyWC0xX3hKaWRpVEluNjdsSEh1bEptM1lUQ21EWVBmOEcyM0RLSkt5X2R2LWJjRFV2R0Uw0gHyAUFVX3lxTE45SnRud3dZNVUtanF6aVU0Yl9JdmdJVWdIdFVxQmRkdHMwY1EtLXBDcDBCUzk4bjlZX2V1akNFejdiRlhDMVJORXV6emdKM3NSUnJrTGtrd0RiVllCSUM2b3hDODlhWERtMDNMTFhPUjdJZUY5ZXNJSHZ3ZFh3M0QzbXB0dE1IQU00QXItd3BYLXZjWFVtYXRxXzJ0X2szUmpMUmpuZU40MklvOElvMV9ZMkYyLWRBMFZ0a1FTSjZxUC1kYzF2VllKM0pYcnZxWlRZWmliZy01eENpQlNfZ0Y5cm42MVlERTA1WXlDTXZ0Q0xB?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDdEd3p4NVRFckhPNmFqV1JZSnU4VUVQWDY3S1pZeS1GNlFBNXhMaXZRbEpJR0hSTVFLeldQbXBRY2lGQWdPRjdUcXk0NEhMcmhfcExrWnBYT2h4V2c4N0lqRUFpdnVvS2ZnejkyMnhydkdFcFV2a2NpOEJzMEQ0WkJyQ0VlVzh2czhDTEFXNWVfUHg2UzU2Q3ZfZHg1NGhvY2tjai15OFMxbHIyWC0xX3hKaWRpVEluNjdsSEh1bEptM1lUQ21EWVBmOEcyM0RLSkt5X2R2LWJjRFV2R0Uw0gHyAUFVX3lxTE45SnRud3dZNVUtanF6aVU0Yl9JdmdJVWdIdF",
    "published": "2026-11-29T01:59:33+00:00"
+  },
+  {
+   "source": "GulfNews",
+   "side": "C",
+   "tier": "P2",
+   "title": "Black Friday shopping: US shoppers face higher prices as Iran war hits economy - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0JpdEhOblNzTlpfekl2NGJ0SllJaS1sSGRFbmI4UHRJYnFpcnNkWHFfdzhyWk0zNHJRRllucVhyMjhCc1B6QjZ3Uk5YN29DcjNVazl2ZlFKRGdDZ2xBd3AtMGNoT3N1VVR6S0ZmYndNTW9hQU9CWlp5N2tmLVUzSWEwLTZZY1QyTXpqczFZM29KZzRiNzUxbUVySEkyS05udlE2OUlxLUc2SVFHSC1Oa1lxbTM5UVRzZ2ZEeXZIcll3WlXSAdYBQVVfeXFMT092U0gzTEw1cjBVcENIYXp0OHh2NUJPQ1hjeEV0aFcxenF4YzNwaGQwdDE3am5XclZCUW40YzhNUkQteVpjRTl0RjhmMmdpRW1XVWsxeTNlQzljMTBlOWR6VG9oZWFRYVFnbkpaNmpYMTRSbFhPaExzOU0tTUIwV1dEeERWNF9PWmt6cXRYaGkwQTJPTjBVM2txblRUbmQtTWdvWlhsWnlwMnVJX21GalgyVEc4dnFWRV9aYjR5cGhFRmhfNTk2MDNQbndLdVNSRUx1UkgwQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0JpdEhOblNzTlpfekl2NGJ0SllJaS1sSGRFbmI4UHRJYnFpcnNkWHFfdzhyWk0zNHJRRllucVhyMjhCc1B6QjZ3Uk5YN29DcjNVazl2ZlFKRGdDZ2xBd3AtMGNoT3N1VVR6S0ZmYndNTW9hQU9CWlp5N2tmLVUzSWEwLTZZY1QyTXpqczFZM29KZzRiNzUxbUVySEkyS05udlE2OUlxLUc2SVFHSC1Oa1lxbTM5UVRzZ2ZEeXZIcll3WlXSAdYBQVVfeXFMT092U0gzTEw1cjBVcENIYXp0OHh2NUJPQ1hjeEV0aFcxenF4YzNwaGQwdDE3am5XclZCUW40Yz",
+   "published": "2026-11-29T03:51:49+00:00"
   },
   {
    "source": "GulfNews",
@@ -5580,10 +5535,10 @@
    "source": "GulfNews",
    "side": "C",
    "tier": "P2",
-   "title": "Black Friday shopping: US shoppers face higher prices as Iran war hits economy - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0JpdEhOblNzTlpfekl2NGJ0SllJaS1sSGRFbmI4UHRJYnFpcnNkWHFfdzhyWk0zNHJRRllucVhyMjhCc1B6QjZ3Uk5YN29DcjNVazl2ZlFKRGdDZ2xBd3AtMGNoT3N1VVR6S0ZmYndNTW9hQU9CWlp5N2tmLVUzSWEwLTZZY1QyTXpqczFZM29KZzRiNzUxbUVySEkyS05udlE2OUlxLUc2SVFHSC1Oa1lxbTM5UVRzZ2ZEeXZIcll3WlXSAdYBQVVfeXFMT092U0gzTEw1cjBVcENIYXp0OHh2NUJPQ1hjeEV0aFcxenF4YzNwaGQwdDE3am5XclZCUW40YzhNUkQteVpjRTl0RjhmMmdpRW1XVWsxeTNlQzljMTBlOWR6VG9oZWFRYVFnbkpaNmpYMTRSbFhPaExzOU0tTUIwV1dEeERWNF9PWmt6cXRYaGkwQTJPTjBVM2txblRUbmQtTWdvWlhsWnlwMnVJX21GalgyVEc4dnFWRV9aYjR5cGhFRmhfNTk2MDNQbndLdVNSRUx1UkgwQQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0JpdEhOblNzTlpfekl2NGJ0SllJaS1sSGRFbmI4UHRJYnFpcnNkWHFfdzhyWk0zNHJRRllucVhyMjhCc1B6QjZ3Uk5YN29DcjNVazl2ZlFKRGdDZ2xBd3AtMGNoT3N1VVR6S0ZmYndNTW9hQU9CWlp5N2tmLVUzSWEwLTZZY1QyTXpqczFZM29KZzRiNzUxbUVySEkyS05udlE2OUlxLUc2SVFHSC1Oa1lxbTM5UVRzZ2ZEeXZIcll3WlXSAdYBQVVfeXFMT092U0gzTEw1cjBVcENIYXp0OHh2NUJPQ1hjeEV0aFcxenF4YzNwaGQwdDE3am5XclZCUW40Yz",
-   "published": "2026-11-29T03:51:49+00:00"
+   "title": "Canada prosecutors seek 25-year jail term for suicide poison seller - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2NwMUxOYzUyVm5ISHVVdzFtX2YtU3Vwak01X09VT3AwWTF2MElnSGRZa3J6MEZlMGtGOWlGTnhMRVNLLUwzSXl1SzhPWk01N3lrc3ZWU1VyeE5XZFZxc0lHb0EzUHZMOHNmSlBhYW5aUmpjWER5OHZrUTZNbmRfaVdXM25SVzhEYmkyOHFvc3JGOUdrY1VjMVJqWFZIOUthd21LMG4zeG5WaGk3R09Vbzh2WGtrd9IByAFBVV95cUxOc1BlYnQ1SkZMZWU5WXlGSnpjX0ZsbG1BZjRaYXFYZzdWNElCMnlOcUk4S1RCMlhyQnJQVkFoblRsSW80akRMRmJpS2ZfbmxRVGhTdmJhN2VFY1dDWTNtdEhqWTVDVjBzZW1mMXBMa2tDeWVkRUthX0FaWXp1ajA4cDR4UFhRQXNyQTgtQ2FyLTZOXzM0UENhWjZ3eUtVWHFOU2twcHlONnd3bDN0RmtCWDA5akhwSEtWd2FpaGctV25HSi1QZlpWQg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2NwMUxOYzUyVm5ISHVVdzFtX2YtU3Vwak01X09VT3AwWTF2MElnSGRZa3J6MEZlMGtGOWlGTnhMRVNLLUwzSXl1SzhPWk01N3lrc3ZWU1VyeE5XZFZxc0lHb0EzUHZMOHNmSlBhYW5aUmpjWER5OHZrUTZNbmRfaVdXM25SVzhEYmkyOHFvc3JGOUdrY1VjMVJqWFZIOUthd21LMG4zeG5WaGk3R09Vbzh2WGtrd9IByAFBVV95cUxOc1BlYnQ1SkZMZWU5WXlGSnpjX0ZsbG1BZjRaYXFYZzdWNElCMnlOcUk4S1RCMlhyQnJQVkFoblRsSW80akRMRmJpS2",
+   "published": "2026-11-28T08:30:32+00:00"
   },
   {
    "source": "GulfNews",
@@ -5593,15 +5548,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnNMN3lTTERQbWNLZmR6LVA5YmhMelYwY2xiVldQT29LcHpLYm1IV250YUVFVkVRMXFGSGRwMnowMk1oSk1uS3RHRzd2ZXVUcE8yUGZWN1E5Yk9jUE5Sbkt6akttMEZXMXUxUkdRTTNCT3h6OTJjZW44UG9DTWV2dlI1bzRyQm5zR3F6enlESW5meUZ4djJyOE1QZTB3ZjdVb2FvN2hhVGRRQdIBugFBVV95cUxOd2xNbl9Iajd4OWJoZWtQUXhETkdLb3hZRW9xUkZQemdxTVJTbFZKNmsxM0xRVzhlUmJEVTc0WEhCSV8tYWhTY0dhSzhBcGhDd1VvSHlrUjVfNVJENmxEZGRsM1FYX3E0RjBSMGc3dWlZaEJfaXBROE9yNzFqdUYyT2xMUWlxdWdKd0pxalhMTmtmWHJzbkMyVV9PY0ZHQ21YcmxkSkJBRUwxWW5KVjVmUFYxV1BHUGdXdFE?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnNMN3lTTERQbWNLZmR6LVA5YmhMelYwY2xiVldQT29LcHpLYm1IV250YUVFVkVRMXFGSGRwMnowMk1oSk1uS3RHRzd2ZXVUcE8yUGZWN1E5Yk9jUE5Sbkt6akttMEZXMXUxUkdRTTNCT3h6OTJjZW44UG9DTWV2dlI1bzRyQm5zR3F6enlESW5meUZ4djJyOE1QZTB3ZjdVb2FvN2hhVGRRQdIBugFBVV95cUxOd2xNbl9Iajd4OWJoZWtQUXhETkdLb3hZRW9xUkZQemdxTVJTbFZKNmsxM0xRVzhlUmJEVTc0WEhCSV8tYWhTY0dhSzhBcGhDd1VvSHlrUj",
    "published": "2026-11-28T15:10:21+00:00"
-  },
-  {
-   "source": "GulfNews",
-   "side": "C",
-   "tier": "P2",
-   "title": "Canada prosecutors seek 25-year jail term for suicide poison seller - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2NwMUxOYzUyVm5ISHVVdzFtX2YtU3Vwak01X09VT3AwWTF2MElnSGRZa3J6MEZlMGtGOWlGTnhMRVNLLUwzSXl1SzhPWk01N3lrc3ZWU1VyeE5XZFZxc0lHb0EzUHZMOHNmSlBhYW5aUmpjWER5OHZrUTZNbmRfaVdXM25SVzhEYmkyOHFvc3JGOUdrY1VjMVJqWFZIOUthd21LMG4zeG5WaGk3R09Vbzh2WGtrd9IByAFBVV95cUxOc1BlYnQ1SkZMZWU5WXlGSnpjX0ZsbG1BZjRaYXFYZzdWNElCMnlOcUk4S1RCMlhyQnJQVkFoblRsSW80akRMRmJpS2ZfbmxRVGhTdmJhN2VFY1dDWTNtdEhqWTVDVjBzZW1mMXBMa2tDeWVkRUthX0FaWXp1ajA4cDR4UFhRQXNyQTgtQ2FyLTZOXzM0UENhWjZ3eUtVWHFOU2twcHlONnd3bDN0RmtCWDA5akhwSEtWd2FpaGctV25HSi1QZlpWQg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2NwMUxOYzUyVm5ISHVVdzFtX2YtU3Vwak01X09VT3AwWTF2MElnSGRZa3J6MEZlMGtGOWlGTnhMRVNLLUwzSXl1SzhPWk01N3lrc3ZWU1VyeE5XZFZxc0lHb0EzUHZMOHNmSlBhYW5aUmpjWER5OHZrUTZNbmRfaVdXM25SVzhEYmkyOHFvc3JGOUdrY1VjMVJqWFZIOUthd21LMG4zeG5WaGk3R09Vbzh2WGtrd9IByAFBVV95cUxOc1BlYnQ1SkZMZWU5WXlGSnpjX0ZsbG1BZjRaYXFYZzdWNElCMnlOcUk4S1RCMlhyQnJQVkFoblRsSW80akRMRmJpS2",
-   "published": "2026-11-28T08:30:32+00:00"
   },
   {
    "source": "GulfNews",
@@ -5652,19 +5598,19 @@
    "source": "GulfNews",
    "side": "C",
    "tier": "P2",
-   "title": "UAE residents' update: Regional tensions, Mecca pact and Hormuz standoff - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdllFVHJWdXR1OWJYc19tSi1BSDJUTWY4c210MGh5TFlSSDkyY2JtVWVoQjRLaVRvcl9uOVNNWjhmZ2FBTnZ3NXJ4a0h1aUk1SnV5eVRyS2hmMjJGWFdQd2NmcEMyMVFNaXN1UnVUQnZnaDZUQnhYMHN2Zm5oVDN2UmxPb1hFM3AzdXVZOWl4LUZNTk9VVURkUDRldERLQUVOMmhKa0ZVSFRxd9IBugFBVV95cUxPdHFDZ3I2aU5DQWw2QWc4TGJWYVV5SW56Ni1CWEM4VlRKNmNCTHpWM196TkdBTHpCT1VEc05NeUMzVHphV1pnX1VVWFlNbkZtb0dJMzZrWXBuVlpqYzZMNGlVVE5NZlJRWkNIOS1YRmVPamtGYXdlQ0Jfb21BSTc4Y3JRZU9HUG1nYnNSeHlWNFFfQ1dGb0tjbVRsakMyWWVUUE5pVmJYVDlmbWxBVjd6cnlZRHN3X0FNNFE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdllFVHJWdXR1OWJYc19tSi1BSDJUTWY4c210MGh5TFlSSDkyY2JtVWVoQjRLaVRvcl9uOVNNWjhmZ2FBTnZ3NXJ4a0h1aUk1SnV5eVRyS2hmMjJGWFdQd2NmcEMyMVFNaXN1UnVUQnZnaDZUQnhYMHN2Zm5oVDN2UmxPb1hFM3AzdXVZOWl4LUZNTk9VVURkUDRldERLQUVOMmhKa0ZVSFRxd9IBugFBVV95cUxPdHFDZ3I2aU5DQWw2QWc4TGJWYVV5SW56Ni1CWEM4VlRKNmNCTHpWM196TkdBTHpCT1VEc05NeUMzVHphV1pnX1VVWFlNbkZtb0dJMzZrWX",
-   "published": "2026-11-28T07:10:56+00:00"
+   "title": "'Floating ship' off UAE: Ship appears to hover off Ajman as Dubai photographer's video goes viral - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWI5Q05sMVZ1TmNjZUxseWIxcmFpZF82NTUtWDV1d2J0VVppSWxXaWRCbGVyZnItZ25vNFZRX0pDZ2VRbGVtamRhOXRUUElEVzlUelk4bHh0bE9ORExRdE1YdXZQZmJQV08yYkJyNUJ5cHFOY1laUEdvdWh2ZkdUSUh4ZWxVdHlKS3RwcnBHN3NyOG9BaXNIc05wNkpXVzMyYkdWaXhsS0tGNldab2FxLTFlRGdrSmPSAcoBQVVfeXFMTVBJeEZmYmExV3dJdHVNWjh0YVRDN3kybHAyd25WN1VKWmhUbGZ3VDQzRXQ1WUF5RWxpeE8tQkNIZ0ZjdXNwTlgxWkFrQXhKRVVNTF8zYi1rQjNkVzRpVnpLTVhqMk1BQjRDajNzLVhFc3BIOGFDUW1LRTB3NS0yNW53dWFjdS16dGw0NDBCZkFOQWlNZGRta1hESEV2WjVuZ0Z1Sl91SkdqYVFwRnFFcTNPZkpJVzVPcFIyNjNQNXY0SVY5SGwwWkh2QQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWI5Q05sMVZ1TmNjZUxseWIxcmFpZF82NTUtWDV1d2J0VVppSWxXaWRCbGVyZnItZ25vNFZRX0pDZ2VRbGVtamRhOXRUUElEVzlUelk4bHh0bE9ORExRdE1YdXZQZmJQV08yYkJyNUJ5cHFOY1laUEdvdWh2ZkdUSUh4ZWxVdHlKS3RwcnBHN3NyOG9BaXNIc05wNkpXVzMyYkdWaXhsS0tGNldab2FxLTFlRGdrSmPSAcoBQVVfeXFMTVBJeEZmYmExV3dJdHVNWjh0YVRDN3kybHAyd25WN1VKWmhUbGZ3VDQzRXQ1WUF5RWxpeE8tQkNIZ0ZjdXNwTlgxWk",
+   "published": "2026-11-28T01:59:25+00:00"
   },
   {
    "source": "GulfNews",
    "side": "C",
    "tier": "P2",
-   "title": "'Floating ship' off UAE: Ship appears to hover off Ajman as Dubai photographer's video goes viral - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWI5Q05sMVZ1TmNjZUxseWIxcmFpZF82NTUtWDV1d2J0VVppSWxXaWRCbGVyZnItZ25vNFZRX0pDZ2VRbGVtamRhOXRUUElEVzlUelk4bHh0bE9ORExRdE1YdXZQZmJQV08yYkJyNUJ5cHFOY1laUEdvdWh2ZkdUSUh4ZWxVdHlKS3RwcnBHN3NyOG9BaXNIc05wNkpXVzMyYkdWaXhsS0tGNldab2FxLTFlRGdrSmPSAcoBQVVfeXFMTVBJeEZmYmExV3dJdHVNWjh0YVRDN3kybHAyd25WN1VKWmhUbGZ3VDQzRXQ1WUF5RWxpeE8tQkNIZ0ZjdXNwTlgxWkFrQXhKRVVNTF8zYi1rQjNkVzRpVnpLTVhqMk1BQjRDajNzLVhFc3BIOGFDUW1LRTB3NS0yNW53dWFjdS16dGw0NDBCZkFOQWlNZGRta1hESEV2WjVuZ0Z1Sl91SkdqYVFwRnFFcTNPZkpJVzVPcFIyNjNQNXY0SVY5SGwwWkh2QQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWI5Q05sMVZ1TmNjZUxseWIxcmFpZF82NTUtWDV1d2J0VVppSWxXaWRCbGVyZnItZ25vNFZRX0pDZ2VRbGVtamRhOXRUUElEVzlUelk4bHh0bE9ORExRdE1YdXZQZmJQV08yYkJyNUJ5cHFOY1laUEdvdWh2ZkdUSUh4ZWxVdHlKS3RwcnBHN3NyOG9BaXNIc05wNkpXVzMyYkdWaXhsS0tGNldab2FxLTFlRGdrSmPSAcoBQVVfeXFMTVBJeEZmYmExV3dJdHVNWjh0YVRDN3kybHAyd25WN1VKWmhUbGZ3VDQzRXQ1WUF5RWxpeE8tQkNIZ0ZjdXNwTlgxWk",
-   "published": "2026-11-28T01:59:25+00:00"
+   "title": "UAE residents' update: Regional tensions, Mecca pact and Hormuz standoff - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdllFVHJWdXR1OWJYc19tSi1BSDJUTWY4c210MGh5TFlSSDkyY2JtVWVoQjRLaVRvcl9uOVNNWjhmZ2FBTnZ3NXJ4a0h1aUk1SnV5eVRyS2hmMjJGWFdQd2NmcEMyMVFNaXN1UnVUQnZnaDZUQnhYMHN2Zm5oVDN2UmxPb1hFM3AzdXVZOWl4LUZNTk9VVURkUDRldERLQUVOMmhKa0ZVSFRxd9IBugFBVV95cUxPdHFDZ3I2aU5DQWw2QWc4TGJWYVV5SW56Ni1CWEM4VlRKNmNCTHpWM196TkdBTHpCT1VEc05NeUMzVHphV1pnX1VVWFlNbkZtb0dJMzZrWXBuVlpqYzZMNGlVVE5NZlJRWkNIOS1YRmVPamtGYXdlQ0Jfb21BSTc4Y3JRZU9HUG1nYnNSeHlWNFFfQ1dGb0tjbVRsakMyWWVUUE5pVmJYVDlmbWxBVjd6cnlZRHN3X0FNNFE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdllFVHJWdXR1OWJYc19tSi1BSDJUTWY4c210MGh5TFlSSDkyY2JtVWVoQjRLaVRvcl9uOVNNWjhmZ2FBTnZ3NXJ4a0h1aUk1SnV5eVRyS2hmMjJGWFdQd2NmcEMyMVFNaXN1UnVUQnZnaDZUQnhYMHN2Zm5oVDN2UmxPb1hFM3AzdXVZOWl4LUZNTk9VVURkUDRldERLQUVOMmhKa0ZVSFRxd9IBugFBVV95cUxPdHFDZ3I2aU5DQWw2QWc4TGJWYVV5SW56Ni1CWEM4VlRKNmNCTHpWM196TkdBTHpCT1VEc05NeUMzVHphV1pnX1VVWFlNbkZtb0dJMzZrWX",
+   "published": "2026-11-28T07:10:56+00:00"
   },
   {
    "source": "GulfNews",
@@ -5773,15 +5719,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzNJUU9lUVFST0VydXB0bm5EVGQxY2FncEgyUlJ5aWFMWVZnczJWUlZyUG9mNkFkUFVSRWc3cDNTSUEwR2lrOGVjdDcyVjU4ZFVXTXFNRTRMc0RKQktMTVc2YktuTTNmRnlRNlBnLVFoYklCY012WS1aWFJfSnFDajJPUm1EcGRNLUpvOUxPMUM0QmZmTDJURUpRWF95eGtCbm5DRVFSa1VlVUVHT2lRbkdPOWJzbW1rNkxrWE5aMjE2OVI5?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxONzNJUU9lUVFST0VydXB0bm5EVGQxY2FncEgyUlJ5aWFMWVZnczJWUlZyUG9mNkFkUFVSRWc3cDNTSUEwR2lrOGVjdDcyVjU4ZFVXTXFNRTRMc0RKQktMTVc2YktuTTNmRnlRNlBnLVFoYklCY012WS1aWFJfSnFDajJPUm1EcGRNLUpvOUxPMUM0QmZmTDJURUpRWF95eGtCbm5DRVFSa1VlVUVHT2lRbkdPOWJzbW1rNkxrWE5aMjE2OVI5?oc=5\" target=\"_blank\">Carnegie Mellon Qatar launches AI emerging tech lab for student",
    "published": "2026-11-28T17:38:00+00:00"
-  },
-  {
-   "source": "Zawya",
-   "side": "C",
-   "tier": "P2",
-   "title": "Emirates Nature-WWF convenes partner CEOs to advance its strategy on conservation and climate resilience - Zawya",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVkt1elhWY193RHYzZlBZUWxrUmZPNzlsdzcyZ3Fob1E3Q0E3RVJGVzIwQm0yVkZVV2FHUElHSGNkVjBnRzRhalUtRnljOVd6Y0J6d2NVU2tGaWFvVTdiU3ZwZjRtZkdZcTA5ZWFUT3R1SDdnckdudXdlX2tDUnN3UjlVejJ5VFFBVmV1SWVnU3FDV0lDQndQQTRPRGZQQ0xJdktPYUZNME8waGFpYzQzZGxmR3pqNU1EazVWV1J0WUJsbGR6S0JpUUpuWXhYV3dCblJLMnZnS003M3VmekJmVmdGQ0lYMkVGNUgzb1dRQXVLc0Z1TWZPd1h5YVd5YmM?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVkt1elhWY193RHYzZlBZUWxrUmZPNzlsdzcyZ3Fob1E3Q0E3RVJGVzIwQm0yVkZVV2FHUElHSGNkVjBnRzRhalUtRnljOVd6Y0J6d2NVU2tGaWFvVTdiU3ZwZjRtZkdZcTA5ZWFUT3R1SDdnckdudXdlX2tDUnN3UjlVejJ5VFFBVmV1SWVnU3FDV0lDQndQQTRPRGZQQ0xJdktPYUZNME8waGFpYzQzZGxmR3pqNU1EazVWV1J0WUJsbGR6S0JpUUpuWXhYV3dCblJLMnZnS003M3VmekJmVmdGQ0lYMkVGNUgzb1dRQXVLc0Z1TWZPd1h5YVd5YmM?oc=5\" ",
-   "published": "2026-11-28T15:54:00+00:00"
   },
   {
    "source": "Zawya",
@@ -5913,10 +5850,55 @@
    "source": "KhaleejTimes",
    "side": "C",
    "tier": "P3",
+   "title": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckI4SU1pb3lBVnlWQUdWdExodENGbDBnR1pxdXhKb1JaQUdnQ0RoTTBaTzVkZ25MQVI0U0ZxeHRSU0RKNE5OUnZkWlR4OEMyVklKM2FIMWptWUptX2ZZN2RKeElDUzlVYVJkV29aRWQ1RXVqWldmcUFFeHljTUx2RktPdkE4bzdhQUtDMERaNG9qNTBMaWNKVXppaw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQckI4SU1pb3lBVnlWQUdWdExodENGbDBnR1pxdXhKb1JaQUdnQ0RoTTBaTzVkZ25MQVI0U0ZxeHRSU0RKNE5OUnZkWlR4OEMyVklKM2FIMWptWUptX2ZZN2RKeElDUzlVYVJkV29aRWQ1RXVqWldmcUFFeHljTUx2RktPdkE4bzdhQUtDMERaNG9qNTBMaWNKVXppaw?oc=5\" target=\"_blank\">Airstrikes on wedding venue, other sites kill at least 30 in Myanmar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaleej Tim",
+   "published": "2026-11-29T09:05:36+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
    "title": "Dubai Farmers' Market to open at Quranic Park with spaces for kids to sell own products - Khaleej Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkxhRkR0ajdYZGc5V25mQVlKY09aMHczYWtsb3FPQkZQNmJMWGcwTExLWHhBYktkbVp4UkdKLV9VZXZuVVEwaFZHUkR4Z1VsMmoxcmJROURvQXhSUGhrOEY1NmczUG5IQlBNc0swZTRoS2t1UWRud1ltRFJBaUtIYmI0U2fSAYwBQVVfeXFMT0dpdGtjcFFfM1JyMGR3MEFtMkY3WU0xY21TWWJjbkUyQTdrT0ZNQ0ktMGtNbFJRQUdIemlhREJvSTZuQ3oyQWRYd0pMTkxlN29abFdGUDM2OWpIUlJEalY5Zldwc3FNMmVzYl9wWVlub3ZkRFZ1aVpraUxydzl1SXNSRmxBSEJFZUhzQkY?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkxhRkR0ajdYZGc5V25mQVlKY09aMHczYWtsb3FPQkZQNmJMWGcwTExLWHhBYktkbVp4UkdKLV9VZXZuVVEwaFZHUkR4Z1VsMmoxcmJROURvQXhSUGhrOEY1NmczUG5IQlBNc0swZTRoS2t1UWRud1ltRFJBaUtIYmI0U2fSAYwBQVVfeXFMT0dpdGtjcFFfM1JyMGR3MEFtMkY3WU0xY21TWWJjbkUyQTdrT0ZNQ0ktMGtNbFJRQUdIemlhREJvSTZuQ3oyQWRYd0pMTkxlN29abFdGUDM2OWpIUlJEalY5Zldwc3FNMmVzYl9wWVlub3ZkRFZ1aVpraUxydz",
    "published": "2026-11-27T13:17:24+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "Ras Al Khaimah reopens hotel beaches after temporary closures due to oil spill - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2VLRjZRdWdMM2NwNW1VaDAtVnJuRGdBN0RpTHd4VnBLaXZJbUdZWkotTUhsbEl3VlVMUkdLUVZmNUlWXzFVZW5ZdlNGUDlibmMyWFhPUGpsb2t3RU9pRWY2N0RrcnF2ZnBSOUhWLVZaOTRYRzFqOVZLNHVjTmVUdXMxQkpJaGNFWlk4NlRNaGJnLUtZTGcxQzhqODVDR0o2U1BQNEs1UHdpQkhBZEdyQw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2VLRjZRdWdMM2NwNW1VaDAtVnJuRGdBN0RpTHd4VnBLaXZJbUdZWkotTUhsbEl3VlVMUkdLUVZmNUlWXzFVZW5ZdlNGUDlibmMyWFhPUGpsb2t3RU9pRWY2N0RrcnF2ZnBSOUhWLVZaOTRYRzFqOVZLNHVjTmVUdXMxQkpJaGNFWlk4NlRNaGJnLUtZTGcxQzhqODVDR0o2U1BQNEs1UHdpQkhBZEdyQw?oc=5\" target=\"_blank\">Ras Al Khaimah reopens hotel beaches after temporary closures due to oil spill</a>&nbsp;&",
+   "published": "2026-11-27T10:57:27+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "2.24 million pills: Dubai Customs helps foil smuggling attempt of Africa-bound drugs - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlM3ZFpTaF9iT2JpNm5lQ3p4b3hjYk5zclJpM1g3MnRrU1FxUFlZMElzMFNZZmM3YUpRR0x0UUJaMXM3dDVmN0xPZkItSTJYVkNuYnEwcG5MQ05GdkxBY244cVdfRmpYdmZ5UEVEV210b2V2X2x0c2lEc3EweS1vYms4UHE1cVFHZHZjQnVnZnNHWFJRZ1NmNGw3ZTFIMUJBNnA4ZlEzMnNVeWZoNnFWZnlB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlM3ZFpTaF9iT2JpNm5lQ3p4b3hjYk5zclJpM1g3MnRrU1FxUFlZMElzMFNZZmM3YUpRR0x0UUJaMXM3dDVmN0xPZkItSTJYVkNuYnEwcG5MQ05GdkxBY244cVdfRmpYdmZ5UEVEV210b2V2X2x0c2lEc3EweS1vYms4UHE1cVFHZHZjQnVnZnNHWFJRZ1NmNGw3ZTFIMUJBNnA4ZlEzMnNVeWZoNnFWZnlB?oc=5\" target=\"_blank\">2.24 million pills: Dubai Customs helps foil smuggling attempt of Africa-bound drugs</a",
+   "published": "2026-11-28T16:02:33+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "Is ‘food noise’ eating into your focus? Dubai dietitians explain the signs - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0h4MXZyd0pvQ0RHTFVMbGV1c0x5TEF4dnNlQXNfRjN6VmJqTzRUb1REQmZaRFlKQ095YTdoakpNZmwzZHpiaU1PemJLbjhEdjVrdms5ODZjUUg5RklVRlhnX0gzdzh0U3RBUmVmbHpWelBGR0FaVDV1dlY3cHZGYWhoTjNhX1pmTGhpSnFDLWJMRlIzOTQ2U1doOEljLUtEbjJ4NHBrdw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0h4MXZyd0pvQ0RHTFVMbGV1c0x5TEF4dnNlQXNfRjN6VmJqTzRUb1REQmZaRFlKQ095YTdoakpNZmwzZHpiaU1PemJLbjhEdjVrdms5ODZjUUg5RklVRlhnX0gzdzh0U3RBUmVmbHpWelBGR0FaVDV1dlY3cHZGYWhoTjNhX1pmTGhpSnFDLWJMRlIzOTQ2U1doOEljLUtEbjJ4NHBrdw?oc=5\" target=\"_blank\">Is ‘food noise’ eating into your focus? Dubai dietitians explain the signs</a>&nbsp;&nbsp;<font color",
+   "published": "2026-11-28T09:54:56+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "Kuwait arrests member of ruling family, one more for possession of drugs - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmllVGtSeHlldTAzN09iejM4cmVaSUpTYUJCcWJFQXBmYWNjb1pRTGRKV2lzSlpfWVFYYmE0WFE4X2w3ODAzYjI4bmNwaklGVXI2TUNpNklHR0htV2lGd1czM3hINEEwU2dvWXVQZjZQVTk3UzRVNGZMWEl2SjhJRVZPSXpXalJma1Q3RWlMUFZwSmxVWEZWZHFQc2JIRmJydi1zdlhEOEFtRFFZb1hJdg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxORmllVGtSeHlldTAzN09iejM4cmVaSUpTYUJCcWJFQXBmYWNjb1pRTGRKV2lzSlpfWVFYYmE0WFE4X2w3ODAzYjI4bmNwaklGVXI2TUNpNklHR0htV2lGd1czM3hINEEwU2dvWXVQZjZQVTk3UzRVNGZMWEl2SjhJRVZPSXpXalJma1Q3RWlMUFZwSmxVWEZWZHFQc2JIRmJydi1zdlhEOEFtRFFZb1hJdg?oc=5\" target=\"_blank\">Kuwait arrests member of ruling family, one more for possession of drugs</a>&nbsp;&nbsp;<",
+   "published": "2026-11-27T15:37:49+00:00"
   },
   {
    "source": "KhaleejTimes",
@@ -5940,109 +5922,19 @@
    "source": "KhaleejTimes",
    "side": "C",
    "tier": "P3",
-   "title": "'Africa gave me my roots, Dubai gave me wings': KT+150 listmaker recounts a journey of ambition - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSF9TdEJwajNfdmVnUlF4bGVrZUF2ODJVTk9fczZzY2w1RVVzS25fUm9uRkFZMWtxOEI2UFh1ZVdoSC1vQXNlWXFxR19uLVd0Ri1XUU1RQ1F1cVEwLTdLRlFMSkRWNTJDcmRURVd1Z29GUEtQdjhabTM1UlpSWUh5T1d30gGKAUFVX3lxTFBFM1JIZnFOaFhnTDF4X3hTNWJZTDlnNHFwYmhUUGRPQnRxZm1kSEJOcHJpS1J0S0VMcFItMTYyLTZBLTI5bUJSbzVXVjhFbEx6U0ZfeVZKLXdUVDljT3FXdU1Td2JpOUNkc0Y4aFExSEZ4cEdaaHFZRk5NSThmMEVnRThjVUZEZEcxUQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNSF9TdEJwajNfdmVnUlF4bGVrZUF2ODJVTk9fczZzY2w1RVVzS25fUm9uRkFZMWtxOEI2UFh1ZVdoSC1vQXNlWXFxR19uLVd0Ri1XUU1RQ1F1cVEwLTdLRlFMSkRWNTJDcmRURVd1Z29GUEtQdjhabTM1UlpSWUh5T1d30gGKAUFVX3lxTFBFM1JIZnFOaFhnTDF4X3hTNWJZTDlnNHFwYmhUUGRPQnRxZm1kSEJOcHJpS1J0S0VMcFItMTYyLTZBLTI5bUJSbzVXVjhFbEx6U0ZfeVZKLXdUVDljT3FXdU1Td2JpOUNkc0Y4aFExSEZ4cEdaaHFZRk5NSThmME",
-   "published": "2026-11-27T14:02:24+00:00"
+   "title": "Watch: Los Angeles earthquake forces flight to abort landing, shatters airport windows - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTm94azFxTWswbWx2UFMxNk9ZX1hFY1RQdzNyM1ljX3doZTlXQU1ScUJKU2dyUldYQjhWY2JJbUVFRFRrR2UwOEhXVk5oLXpmb0RFY0F4TWk4RDVxRFMzVmJieHZ4X203VHpmeEVsRHRtQXdnSWRxZDJXZlNWOGhKUnB6LXptWXB4WVl6SEZpYXh5bDU1cTJfNUx6dXN3ODB0bkk0cWZjSUlkdw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTm94azFxTWswbWx2UFMxNk9ZX1hFY1RQdzNyM1ljX3doZTlXQU1ScUJKU2dyUldYQjhWY2JJbUVFRFRrR2UwOEhXVk5oLXpmb0RFY0F4TWk4RDVxRFMzVmJieHZ4X203VHpmeEVsRHRtQXdnSWRxZDJXZlNWOGhKUnB6LXptWXB4WVl6SEZpYXh5bDU1cTJfNUx6dXN3ODB0bkk0cWZjSUlkdw?oc=5\" target=\"_blank\">Watch: Los Angeles earthquake forces flight to abort landing, shatters airport windows</a>&nbsp;&",
+   "published": "2026-11-29T03:32:57+00:00"
   },
   {
    "source": "KhaleejTimes",
    "side": "C",
    "tier": "P3",
-   "title": "Australia's Bailey denies 'Sandpapergate' cost Bancroft Test recall - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUJaTUtrbFlWWmUyRjA0Wkh3VmRkYjRQaXZFdlU4N3htUlN0VE9hcDBtQTlpcGFlZGx0YzN0eWU4aUlGcGtsMXV5MXJiS2xVQUZLUGd6ZnUycjdIaUpMNzduZ0gxa0lBMS1jeHo1M0xIQWx5YkNpaUhqU3NxbTZpTGJDR1NwM3AxNV9yVFNXM3FSWjJiNXllZHhiaGRNQ3VNRVB5aXFaNE9CTDNR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUJaTUtrbFlWWmUyRjA0Wkh3VmRkYjRQaXZFdlU4N3htUlN0VE9hcDBtQTlpcGFlZGx0YzN0eWU4aUlGcGtsMXV5MXJiS2xVQUZLUGd6ZnUycjdIaUpMNzduZ0gxa0lBMS1jeHo1M0xIQWx5YkNpaUhqU3NxbTZpTGJDR1NwM3AxNV9yVFNXM3FSWjJiNXllZHhiaGRNQ3VNRVB5aXFaNE9CTDNR?oc=5\" target=\"_blank\">Australia's Bailey denies 'Sandpapergate' cost Bancroft Test recall</a>&nbsp;&nbsp;<font color=",
-   "published": "2026-11-28T06:54:53+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Dubai: Indian performers bring back the art of 'kahani' - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0JLenJuMUhsb0RXdVk5ZFFlcy1wdW9wOWZrNjdYSHJxTDNvU1VWQ2g5MnljcXh5ZTFZekhzRUo2UGlsT08xSGZiX1g4NmFzVFNZTndCY3FOM09IeXpHeW9laHo0UHh4ZXpSOXcwUklEajBOdk1waFMyTFV2dU5DRE02d1g2cmxtSFA0ZjNybHhqWWZxbVM3Tm9iZWJtSzN1UVdiNkZnaWJ1NVXSAbMBQVVfeXFMTUZseUhDNm94TTdkWmFBejNSMnN3b1NRc1cyU3VHZElaa0dDU19pR1Y3ajRaQUdsWVFlWVpOVVJyQjQ3aS04cUNQYTJPRUlrWHJibGN5a2J1Yk5HdGE2RTdvNThKS1cwSUZ1V3pHVFRlVlJiZUo0ZW9BWW1rV1dwemk5UDNwajA1bHR5V3R5XzRfZk1Wdk1UMXVscVpmaEtxdFVIemZqNWU4bTZtUFZmYkhjVTA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0JLenJuMUhsb0RXdVk5ZFFlcy1wdW9wOWZrNjdYSHJxTDNvU1VWQ2g5MnljcXh5ZTFZekhzRUo2UGlsT08xSGZiX1g4NmFzVFNZTndCY3FOM09IeXpHeW9laHo0UHh4ZXpSOXcwUklEajBOdk1waFMyTFV2dU5DRE02d1g2cmxtSFA0ZjNybHhqWWZxbVM3Tm9iZWJtSzN1UVdiNkZnaWJ1NVXSAbMBQVVfeXFMTUZseUhDNm94TTdkWmFBejNSMnN3b1NRc1cyU3VHZElaa0dDU19pR1Y3ajRaQUdsWVFlWVpOVVJyQjQ3aS04cUNQYTJPRUlrWHJibGN5a2",
-   "published": "2026-11-27T14:40:54+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Dubai housing entity launches smart passport for homes to unify data - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHREai02dDFxdHZIaFlzeWZJODZ5VHdNVmhDVVZKRVh6QW81S21kaEdtMV9UTFpnR19ZLXlqTDJtNVI4WUtuUHdqVldpWUJSYXI3SGo5WUVVbUQ2dkU3OS1SWmN3OWdTVEk0OTF5YllSZUtlUzllcmh3NjRnYjNqdE5YS2FGN3VuQmJwZEZla19WSXF4ZE1PbFBKbm8zMzJKcFRHV2pORExKdVVVRWc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHREai02dDFxdHZIaFlzeWZJODZ5VHdNVmhDVVZKRVh6QW81S21kaEdtMV9UTFpnR19ZLXlqTDJtNVI4WUtuUHdqVldpWUJSYXI3SGo5WUVVbUQ2dkU3OS1SWmN3OWdTVEk0OTF5YllSZUtlUzllcmh3NjRnYjNqdE5YS2FGN3VuQmJwZEZla19WSXF4ZE1PbFBKbm8zMzJKcFRHV2pORExKdVVVRWc?oc=5\" target=\"_blank\">Dubai housing entity launches smart passport for homes to unify data</a>&nbsp;&nbsp;<font co",
-   "published": "2026-11-27T14:36:21+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Dubai Miracle Garden offers Dh50 entry for fitness enthusiasts on November 28 - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTVjdVNYZWpFc2JCMDZFNG9BWmRSSlBPQnVGaUQxRnRqcmFQWUE5dXh5QjhBSVFjSzNEdGNrVm5WTDliN1o0WFl1Sm5jMXJXTTJ3T25wNFB1Ql96OHlaX0RHdnp3TXhUeG1ENE0xUDR2SlpqYk5zOFFNYmZVUjlwYUgwQnZ5cFk4T2JCTHZoNTdXR2hlUVNZSjVyNEI?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTVjdVNYZWpFc2JCMDZFNG9BWmRSSlBPQnVGaUQxRnRqcmFQWUE5dXh5QjhBSVFjSzNEdGNrVm5WTDliN1o0WFl1Sm5jMXJXTTJ3T25wNFB1Ql96OHlaX0RHdnp3TXhUeG1ENE0xUDR2SlpqYk5zOFFNYmZVUjlwYUgwQnZ5cFk4T2JCTHZoNTdXR2hlUVNZSjVyNEI?oc=5\" target=\"_blank\">Dubai Miracle Garden offers Dh50 entry for fitness enthusiasts on November 28</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">K",
-   "published": "2026-11-27T15:02:09+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Iran used Starlink in attacks on US forces, Washington Post reports - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3RXRDNvcU1WWXlkR1NQa1lSQjVVWmQtLXFNSmNjRFBvRkoxUG9jLU53cndLUmpPRVRkWlNTZFNWRV9YX21qQWxfUk5JckVuQUJpbU5CMFJVTWlIOUlLSGF6MlBPandnTktENkY3YWxFNkJXMmZpNS1TZEh4YkIwTTNtaExIZEFfTy1Remt0Tm5QcU1hamdZ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3RXRDNvcU1WWXlkR1NQa1lSQjVVWmQtLXFNSmNjRFBvRkoxUG9jLU53cndLUmpPRVRkWlNTZFNWRV9YX21qQWxfUk5JckVuQUJpbU5CMFJVTWlIOUlLSGF6MlBPandnTktENkY3YWxFNkJXMmZpNS1TZEh4YkIwTTNtaExIZEFfTy1Remt0Tm5QcU1hamdZ?oc=5\" target=\"_blank\">Iran used Starlink in attacks on US forces, Washington Post reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaleej Times</fon",
-   "published": "2026-11-29T03:56:56+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Sheikh Hamdan bin Zayed inaugurates Etihad Rail’s Liwa, Madinat Zayed stations - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTRnb2VXWnJBTHk2X2YxZ1BMc2FubEtONDRoSUtQWTZNQmdua2E4SmV4b2dvTjFySmdFdWt5TUNubF9FNWNxRkJHUkNESC10QTNzd0g3OVJJckJBYU8weV93RDczQ3U3R2hkeTlQMEhlNF9tX043eUo4Y1A0SGphR2puMWRZSTQxb2Z3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTRnb2VXWnJBTHk2X2YxZ1BMc2FubEtONDRoSUtQWTZNQmdua2E4SmV4b2dvTjFySmdFdWt5TUNubF9FNWNxRkJHUkNESC10QTNzd0g3OVJJckJBYU8weV93RDczQ3U3R2hkeTlQMEhlNF9tX043eUo4Y1A0SGphR2puMWRZSTQxb2Z3?oc=5\" target=\"_blank\">Sheikh Hamdan bin Zayed inaugurates Etihad Rail’s Liwa, Madinat Zayed stations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaleej Times</font>",
-   "published": "2026-11-27T17:47:05+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Turkey protests after police clash with pro-Palestinian fans at match against Israeli club - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUYweGJ3RVB3MjJWeElmR0M4OUthUnNVZmxBekVxNlowa21LRXVYSTdYUk5BZEN4QmdSZFJPUzZfUVRwNzJIQXJQc01TcHZGbmRtS2w5VUZGWTg5Ymhra3M5ZjJqb2ZEOW1BREowVHNyRF8zOXZDOURkV19OUFY2eEdJTEfSAYwBQVVfeXFMT0MzNHZlblluZGN1bkktaXFPNXVFY1FXWjlJQnZNQnZOVS11TF9YRlE5UWxpaTFsNFl4akxFVmdqdWl0ZDdiVGdvcUZGRFpJN3pWWDR1eDROWnpIYnBwT3VlYzJaOE5TcEpOMVVBSUtnODQtdlgtRFZMMnItRU9VSzQxLXBMU2tpdlVTT2w?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUYweGJ3RVB3MjJWeElmR0M4OUthUnNVZmxBekVxNlowa21LRXVYSTdYUk5BZEN4QmdSZFJPUzZfUVRwNzJIQXJQc01TcHZGbmRtS2w5VUZGWTg5Ymhra3M5ZjJqb2ZEOW1BREowVHNyRF8zOXZDOURkV19OUFY2eEdJTEfSAYwBQVVfeXFMT0MzNHZlblluZGN1bkktaXFPNXVFY1FXWjlJQnZNQnZOVS11TF9YRlE5UWxpaTFsNFl4akxFVmdqdWl0ZDdiVGdvcUZGRFpJN3pWWDR1eDROWnpIYnBwT3VlYzJaOE5TcEpOMVVBSUtnODQtdlgtRFZMMnItRU",
-   "published": "2026-11-27T11:00:31+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Dubai Shopping Festival, Eid al Etihad: What UAE residents can expect this December - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUlmYUVpWVlxNjBla1ZnZWJHOTNwVGN4cEYzS0NiMERxY3FCTlc1M1VaMkdCb2JBZXJ3X1R6UWlpa2x1a3NPY0tRZHBYOThhTF82RWl0T004MFMzTjVJZERmR25LN0pnU1JuRHcwQWR3anV3TXBTWFV0elotUV9fY1BkX2p1WFJBNDNONTFOdko?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUlmYUVpWVlxNjBla1ZnZWJHOTNwVGN4cEYzS0NiMERxY3FCTlc1M1VaMkdCb2JBZXJ3X1R6UWlpa2x1a3NPY0tRZHBYOThhTF82RWl0T004MFMzTjVJZERmR25LN0pnU1JuRHcwQWR3anV3TXBTWFV0elotUV9fY1BkX2p1WFJBNDNONTFOdko?oc=5\" target=\"_blank\">Dubai Shopping Festival, Eid al Etihad: What UAE residents can expect this December</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaleej Tim",
-   "published": "2026-11-28T11:44:18+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "UAE announces Eid Al Etihad celebration locations across all seven emirates - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1J1MmVkdHJNUzRuUFdUSUVqMHFHbzh0bFEwcjg0MlBiZHFFYmktMmhiUWNNWkV5emRIdTZPa0dCZG1XQVJfMzJycEVQYmYzXzA4TVJiTThBeHVFc3dyaHNHX05ReW42MGxKa0pOX2FDZUhfbFdqMHMzMS1yRXBLMFpEYURvTFJiZENGOUR0QXk?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1J1MmVkdHJNUzRuUFdUSUVqMHFHbzh0bFEwcjg0MlBiZHFFYmktMmhiUWNNWkV5emRIdTZPa0dCZG1XQVJfMzJycEVQYmYzXzA4TVJiTThBeHVFc3dyaHNHX05ReW42MGxKa0pOX2FDZUhfbFdqMHMzMS1yRXBLMFpEYURvTFJiZENGOUR0QXk?oc=5\" target=\"_blank\">UAE announces Eid Al Etihad celebration locations across all seven emirates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaleej Times</font",
-   "published": "2026-11-28T09:59:45+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Ras Al Khaimah reopens hotel beaches after temporary closures due to oil spill - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2VLRjZRdWdMM2NwNW1VaDAtVnJuRGdBN0RpTHd4VnBLaXZJbUdZWkotTUhsbEl3VlVMUkdLUVZmNUlWXzFVZW5ZdlNGUDlibmMyWFhPUGpsb2t3RU9pRWY2N0RrcnF2ZnBSOUhWLVZaOTRYRzFqOVZLNHVjTmVUdXMxQkpJaGNFWlk4NlRNaGJnLUtZTGcxQzhqODVDR0o2U1BQNEs1UHdpQkhBZEdyQw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2VLRjZRdWdMM2NwNW1VaDAtVnJuRGdBN0RpTHd4VnBLaXZJbUdZWkotTUhsbEl3VlVMUkdLUVZmNUlWXzFVZW5ZdlNGUDlibmMyWFhPUGpsb2t3RU9pRWY2N0RrcnF2ZnBSOUhWLVZaOTRYRzFqOVZLNHVjTmVUdXMxQkpJaGNFWlk4NlRNaGJnLUtZTGcxQzhqODVDR0o2U1BQNEs1UHdpQkhBZEdyQw?oc=5\" target=\"_blank\">Ras Al Khaimah reopens hotel beaches after temporary closures due to oil spill</a>&nbsp;&",
-   "published": "2026-11-27T10:57:27+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "Kuwait arrests member of ruling family, one more for possession of drugs - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmllVGtSeHlldTAzN09iejM4cmVaSUpTYUJCcWJFQXBmYWNjb1pRTGRKV2lzSlpfWVFYYmE0WFE4X2w3ODAzYjI4bmNwaklGVXI2TUNpNklHR0htV2lGd1czM3hINEEwU2dvWXVQZjZQVTk3UzRVNGZMWEl2SjhJRVZPSXpXalJma1Q3RWlMUFZwSmxVWEZWZHFQc2JIRmJydi1zdlhEOEFtRFFZb1hJdg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxORmllVGtSeHlldTAzN09iejM4cmVaSUpTYUJCcWJFQXBmYWNjb1pRTGRKV2lzSlpfWVFYYmE0WFE4X2w3ODAzYjI4bmNwaklGVXI2TUNpNklHR0htV2lGd1czM3hINEEwU2dvWXVQZjZQVTk3UzRVNGZMWEl2SjhJRVZPSXpXalJma1Q3RWlMUFZwSmxVWEZWZHFQc2JIRmJydi1zdlhEOEFtRFFZb1hJdg?oc=5\" target=\"_blank\">Kuwait arrests member of ruling family, one more for possession of drugs</a>&nbsp;&nbsp;<",
-   "published": "2026-11-27T15:37:49+00:00"
+   "title": "Ras Al Khaimah offers free rides on driverless buses ahead of 2027 launch - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaThHSml3RlNhNzVNRmw4b1VLRm83Qm50alo4di1NaE5NelNNQUIwa0xBRVBwNkxxd0cyN3QwWWZ4YWNEQjZSQTVSLVZFNGxnanA5amVpZHVrckd2MU1WY2tIdVJlS1o0QUQ1MXY1TGZzcHo4d1dRbzREM2dGeC03cTBvNzBUMlFnbUl6UDByVU51OXFQQkZzY2hFU054dEp6N2xzUkZsNlR5Zw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaThHSml3RlNhNzVNRmw4b1VLRm83Qm50alo4di1NaE5NelNNQUIwa0xBRVBwNkxxd0cyN3QwWWZ4YWNEQjZSQTVSLVZFNGxnanA5amVpZHVrckd2MU1WY2tIdVJlS1o0QUQ1MXY1TGZzcHo4d1dRbzREM2dGeC03cTBvNzBUMlFnbUl6UDByVU51OXFQQkZzY2hFU054dEp6N2xzUkZsNlR5Zw?oc=5\" target=\"_blank\">Ras Al Khaimah offers free rides on driverless buses ahead of 2027 launch</a>&nbsp;&nbsp;<font co",
+   "published": "2026-11-28T02:00:00+00:00"
   },
   {
    "source": "KhaleejTimes",
@@ -6057,10 +5949,55 @@
    "source": "KhaleejTimes",
    "side": "C",
    "tier": "P3",
+   "title": "Dubai RTA announces partial road closures in Academic City on Nov 29 - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3paWmJQZWk2UTY3VURLRXQxVVhUTzJ4Mk5qaXg5VnBONW1iUmY4T3V6RXhNUzktMnpwbjg5dG5JbVZORnBCTTBJYV9BLXZXTkZBd3FBSzQxaVN0QXdhRlltLW9oQzQyc2l5OUVrWFF5MWNCZFJkZVFrVS15clFObFEyeWdRNlpzeWNLb085MUZScWZjb0FNRi1feVEwMEt1?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3paWmJQZWk2UTY3VURLRXQxVVhUTzJ4Mk5qaXg5VnBONW1iUmY4T3V6RXhNUzktMnpwbjg5dG5JbVZORnBCTTBJYV9BLXZXTkZBd3FBSzQxaVN0QXdhRlltLW9oQzQyc2l5OUVrWFF5MWNCZFJkZVFrVS15clFObFEyeWdRNlpzeWNLb085MUZScWZjb0FNRi1feVEwMEt1?oc=5\" target=\"_blank\">Dubai RTA announces partial road closures in Academic City on Nov 29</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khale",
+   "published": "2026-11-28T17:18:38+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "New bridges at Dubai's Al Qudra Road cut travel time by 7 mins, boost capacity by 150% - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUmRDeFJ1T2phRnQ0Q2dLQzNtc3QycTdFWHFFTFFUMk1XVERiOTRXOGdUR3VZUW85SmhiVTUzbXhkYkJ1UlloVWZjUUdDaF82Z2VWT1YzY2tnczJwdVZJRXhDR0d4MGlXU015M1AwZWl6WmV6VnFGTXJ2RFcwd1hIeFBWek5CSlBVTUNhYkhIMXNxeHBWQmYyTEptVHVuN29LSkwwbEtqaXpWdG95cE9mUjVJSG1mNEtTS0FJOFJpVk9jdjN0N1k5T2NicG1BZldR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUmRDeFJ1T2phRnQ0Q2dLQzNtc3QycTdFWHFFTFFUMk1XVERiOTRXOGdUR3VZUW85SmhiVTUzbXhkYkJ1UlloVWZjUUdDaF82Z2VWT1YzY2tnczJwdVZJRXhDR0d4MGlXU015M1AwZWl6WmV6VnFGTXJ2RFcwd1hIeFBWek5CSlBVTUNhYkhIMXNxeHBWQmYyTEptVHVuN29LSkwwbEtqaXpWdG95cE9mUjVJSG1mNEtTS0FJOFJpVk9jdjN0N1k5T2NicG1BZldR?oc=5\" target=\"_blank\">New bridges at Dubai's Al Qudra Road cut travel",
+   "published": "2026-11-29T06:50:39+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "'Africa gave me my roots, Dubai gave me wings': KT+150 listmaker recounts a journey of ambition - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSF9TdEJwajNfdmVnUlF4bGVrZUF2ODJVTk9fczZzY2w1RVVzS25fUm9uRkFZMWtxOEI2UFh1ZVdoSC1vQXNlWXFxR19uLVd0Ri1XUU1RQ1F1cVEwLTdLRlFMSkRWNTJDcmRURVd1Z29GUEtQdjhabTM1UlpSWUh5T1d30gGKAUFVX3lxTFBFM1JIZnFOaFhnTDF4X3hTNWJZTDlnNHFwYmhUUGRPQnRxZm1kSEJOcHJpS1J0S0VMcFItMTYyLTZBLTI5bUJSbzVXVjhFbEx6U0ZfeVZKLXdUVDljT3FXdU1Td2JpOUNkc0Y4aFExSEZ4cEdaaHFZRk5NSThmMEVnRThjVUZEZEcxUQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNSF9TdEJwajNfdmVnUlF4bGVrZUF2ODJVTk9fczZzY2w1RVVzS25fUm9uRkFZMWtxOEI2UFh1ZVdoSC1vQXNlWXFxR19uLVd0Ri1XUU1RQ1F1cVEwLTdLRlFMSkRWNTJDcmRURVd1Z29GUEtQdjhabTM1UlpSWUh5T1d30gGKAUFVX3lxTFBFM1JIZnFOaFhnTDF4X3hTNWJZTDlnNHFwYmhUUGRPQnRxZm1kSEJOcHJpS1J0S0VMcFItMTYyLTZBLTI5bUJSbzVXVjhFbEx6U0ZfeVZKLXdUVDljT3FXdU1Td2JpOUNkc0Y4aFExSEZ4cEdaaHFZRk5NSThmME",
+   "published": "2026-11-27T14:02:24+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
    "title": "Look: Sania Mirza, Maria Sharapova perform yoga atop Dubai's DIFC gate - Khaleej Times",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkZrMzNDN0t0b0pWQk1OdEdNd3lSbUZic2E5SmdQSmZUVG9RSTNYbzhJMDhCSVlyMnlFbWlMYVRTNFU0YnRtUkRnblpFM1ZwNFptLWtsWXhhSGpmdllZaXlHQUZha1BWdWlOdWVGWFh3dTR6LWR1X1NONTlqWno2Q3kyTll4XzRucDhpeElUUG8wWUxp?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkZrMzNDN0t0b0pWQk1OdEdNd3lSbUZic2E5SmdQSmZUVG9RSTNYbzhJMDhCSVlyMnlFbWlMYVRTNFU0YnRtUkRnblpFM1ZwNFptLWtsWXhhSGpmdllZaXlHQUZha1BWdWlOdWVGWFh3dTR6LWR1X1NONTlqWno2Q3kyTll4XzRucDhpeElUUG8wWUxp?oc=5\" target=\"_blank\">Look: Sania Mirza, Maria Sharapova perform yoga atop Dubai's DIFC gate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaleej Times</font",
    "published": "2026-11-29T09:14:07+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "Humanoid robots join residents for sunrise yoga at DIFC as Dubai's fitness challenge ends - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmhlX01ud24yV096OHN3bnVMS1U5cDZfU0Z1RF9PeDljek93ckhVTHhTeHVoOVNKUFlSWTVQZGxLYW5NODlkeGstWnJlNld4TW4tMkNiMGtHeHpLOUlOTnlVNGd5aXNDOThkZEtZNi00QzktcTJJc3dWTUlmeGUxRVhrMUs5alFnU0RpYmJuemFORHFjQm83TUNCdVM2LU1T?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmhlX01ud24yV096OHN3bnVMS1U5cDZfU0Z1RF9PeDljek93ckhVTHhTeHVoOVNKUFlSWTVQZGxLYW5NODlkeGstWnJlNld4TW4tMkNiMGtHeHpLOUlOTnlVNGd5aXNDOThkZEtZNi00QzktcTJJc3dWTUlmeGUxRVhrMUs5alFnU0RpYmJuemFORHFjQm83TUNCdVM2LU1T?oc=5\" target=\"_blank\">Humanoid robots join residents for sunrise yoga at DIFC as Dubai's fitness challenge ends</a>&nbsp;&nbsp;<font ",
+   "published": "2026-11-29T09:35:35+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "DefenseAI officially launches operations in UAE with team of over 100 engineers - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWdZZnFZWUNQWkthbHdVeldnMHpyMDZVTFhLVzlYMTA2amstemxfSWJ3YUR3WHc3dmd3ZUMyLXNPT0lFNlRCMTVTNGxaWTdxdEdHY3JvQjEzME1iVjBBdDhieGg0Tk4tQXU4d1g5RTU1eHcwV1UwNFNlUUh6ZHZCTWt5SzBDNjllNXExTEt4Smt3UzFmVjhIRXdiWlhPMHVod21peEJTTWV2SS1Sa0FxYU9R?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWdZZnFZWUNQWkthbHdVeldnMHpyMDZVTFhLVzlYMTA2amstemxfSWJ3YUR3WHc3dmd3ZUMyLXNPT0lFNlRCMTVTNGxaWTdxdEdHY3JvQjEzME1iVjBBdDhieGg0Tk4tQXU4d1g5RTU1eHcwV1UwNFNlUUh6ZHZCTWt5SzBDNjllNXExTEt4Smt3UzFmVjhIRXdiWlhPMHVod21peEJTTWV2SS1Sa0FxYU9R?oc=5\" target=\"_blank\">DefenseAI officially launches operations in UAE with team of over 100 engineers</a>&nbs",
+   "published": "2026-11-28T10:28:49+00:00"
   },
   {
    "source": "TheDiplomat",
@@ -6169,6 +6106,15 @@
    "link": "https://thediplomat.com/2026/11/what-does-a-progressive-foreign-policy-look-like-for-asia/",
    "desc": "Every vision of American foreign policy, including a progressive vision, involves placing China in some kind of box.",
    "published": "2026-11-25T13:13:00+00:00"
+  },
+  {
+   "source": "AlMonitor",
+   "side": "C",
+   "tier": "P2",
+   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+   "link": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+   "desc": "<p>By Timour Azhari and Mohammed Benmansour</p><p>RIYADH, Nov 29 (Reuters) - The war in Yemen could end \"tomorrow\" if the Iran-aligned Houthis agree to a UN-backed peace plan, but the Saudi-led coalition will sustain military pressure for as long as needed to bring them to the negotiating table, coalition spokesperson Major General Turki al-Maliki said.</p>",
+   "published": "2026-11-29T05:46:26+00:00"
   },
   {
    "source": "AlMonitor",
@@ -6333,15 +6279,6 @@
    "published": "2026-11-27T16:30:26+00:00"
   },
   {
-   "source": "AlMonitor",
-   "side": "C",
-   "tier": "P2",
-   "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
-   "link": "https://www.al-monitor.com/originals/2026/11/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade",
-   "desc": "<p>DUBAI, Nov 27 (Reuters) - The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran's supreme leader said Tehran would keep the Strait of Hormuz shut and vowed to break the US embargo.</p>",
-   "published": "2026-11-27T13:46:30+00:00"
-  },
-  {
    "source": "LeMonde-EN",
    "side": "C",
    "tier": "P2",
@@ -6408,6 +6345,15 @@
    "source": "LeMonde-EN",
    "side": "C",
    "tier": "P2",
+   "title": "When work wears down and breaks bodies: 'The pain is excruciating, especially at night. It's like little stabs in my back, all the time'",
+   "link": "https://www.lemonde.fr/en/economy/article/2026/11/28/when-work-wears-down-and-breaks-bodies-the-pain-is-excruciating-especially-at-night-it-s-like-little-stabs-in-my-back-all-the-time_6790720_19.html",
+   "desc": "Among French workers, 60% of women and 54% of men report suffering from musculoskeletal disorders. These figures, which exclude civil servants and self-employed workers, are underestimated because people fear losing pay or being fired.",
+   "published": "2026-11-28T15:57:49+00:00"
+  },
+  {
+   "source": "LeMonde-EN",
+   "side": "C",
+   "tier": "P2",
    "title": "Bardella's defense over antisemitic messages falters, Le Pen offers tepid support",
    "link": "https://www.lemonde.fr/en/politics/article/2026/11/28/bardella-s-defense-over-antisemitic-messages-falters-le-pen-offers-tepid-support_6790491_5.html",
    "desc": "Asked about the details of the complaint Bardella filed against Mediapart for 'forgery,' his lawyer pointed to peripheral emails rather than addressing the exchanges at the heart of the controversy.",
@@ -6421,15 +6367,6 @@
    "link": "https://www.lemonde.fr/en/m-le-mag/article/2026/11/29/vulnerable-and-aging-people-cannot-access-nursing-homes-or-shelters-a-french-residence-keeps-people-from-growing-old-on-the-streets_6791116_117.html",
    "desc": "One year ago, the first residence designed to welcome homeless people over the age of 50 opened in the heart of the southern French city of Nîmes. Its mission: to provide a roof and tailored support to a group often excluded from other accommodation options.",
    "published": "2026-11-29T09:00:10+00:00"
-  },
-  {
-   "source": "LeMonde-EN",
-   "side": "C",
-   "tier": "P2",
-   "title": "When work wears down and breaks bodies: 'The pain is excruciating, especially at night. It's like little stabs in my back, all the time'",
-   "link": "https://www.lemonde.fr/en/economy/article/2026/11/28/when-work-wears-down-and-breaks-bodies-the-pain-is-excruciating-especially-at-night-it-s-like-little-stabs-in-my-back-all-the-time_6790720_19.html",
-   "desc": "Among French workers, 60% of women and 54% of men report suffering from musculoskeletal disorders. These figures, which exclude civil servants and self-employed workers, are underestimated because people fear losing pay or being fired.",
-   "published": "2026-11-28T15:57:49+00:00"
   },
   {
    "source": "Euronews-Biz",
@@ -6534,10 +6471,10 @@
    "source": "EFE-EN",
    "side": "C",
    "tier": "P3",
-   "title": "WHO agrees to cooperate with Venezuela on vaccine production during Tedros’s visit - EFE - Agencia de noticias",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlhPZzMxRk1IM0NfYUI3X08tWmdZMExzdUFlU1d5REdLSXQ3QTh2YXYzWlI0SUNfU1hFMkJSSnIwSThnQ0F4U2U3dF9kN2hCNUYwMEI3a3lUOWtWMDRCUmNBZEpaMTJTOEJUUU4tWURPSEljakxVRFdQVXg1VXE0NzlWTjFiQkltb1E0QnAtanhnRUNtcnhZUHZXekJTMkpmWDBJQ3JFNHpJcVN6SC1PQ04zQWhXTExLaEVacFhBY0R6QVE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlhPZzMxRk1IM0NfYUI3X08tWmdZMExzdUFlU1d5REdLSXQ3QTh2YXYzWlI0SUNfU1hFMkJSSnIwSThnQ0F4U2U3dF9kN2hCNUYwMEI3a3lUOWtWMDRCUmNBZEpaMTJTOEJUUU4tWURPSEljakxVRFdQVXg1VXE0NzlWTjFiQkltb1E0QnAtanhnRUNtcnhZUHZXekJTMkpmWDBJQ3JFNHpJcVN6SC1PQ04zQWhXTExLaEVacFhBY0R6QVE?oc=5\" target=\"_blank\">WHO agrees to cooperate with Venezuela on vaccine production dur",
-   "published": "2026-11-28T00:00:06+00:00"
+   "title": "Paraguay prosecutors charge former minister with money laundering in Ueno Bank case - EFE - Agencia de noticias",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1drOFppbXdlWHZrdUd2QWtkb0l6RV9kM2RBTUswN0FtdDVoSWdFcXczY01Fd041SXdiaUJNQ1JZRExxc05tZWJKZWc1RXFqNUtLaHpqOS1YVDlna3AxZGNkZnl2ZFlld2prWXZTRThuWDM4b1ZHX1Y1X3htYWtweml2dmtTSGRsRk5HTkpwOHdWRDV1blloY0xTSjZSTEEwX2doa3B2ai1pVVF4ekE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1drOFppbXdlWHZrdUd2QWtkb0l6RV9kM2RBTUswN0FtdDVoSWdFcXczY01Fd041SXdiaUJNQ1JZRExxc05tZWJKZWc1RXFqNUtLaHpqOS1YVDlna3AxZGNkZnl2ZFlld2prWXZTRThuWDM4b1ZHX1Y1X3htYWtweml2dmtTSGRsRk5HTkpwOHdWRDV1blloY0xTSjZSTEEwX2doa3B2ai1pVVF4ekE?oc=5\" target=\"_blank\">Paraguay prosecutors charge former minister with money laundering in Ueno Bank case</a>&nbsp",
+   "published": "2026-11-28T23:41:23+00:00"
   },
   {
    "source": "EFE-EN",
@@ -6552,10 +6489,10 @@
    "source": "EFE-EN",
    "side": "C",
    "tier": "P3",
-   "title": "Paraguay prosecutors charge former minister with money laundering in Ueno Bank case - EFE - Agencia de noticias",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1drOFppbXdlWHZrdUd2QWtkb0l6RV9kM2RBTUswN0FtdDVoSWdFcXczY01Fd041SXdiaUJNQ1JZRExxc05tZWJKZWc1RXFqNUtLaHpqOS1YVDlna3AxZGNkZnl2ZFlld2prWXZTRThuWDM4b1ZHX1Y1X3htYWtweml2dmtTSGRsRk5HTkpwOHdWRDV1blloY0xTSjZSTEEwX2doa3B2ai1pVVF4ekE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1drOFppbXdlWHZrdUd2QWtkb0l6RV9kM2RBTUswN0FtdDVoSWdFcXczY01Fd041SXdiaUJNQ1JZRExxc05tZWJKZWc1RXFqNUtLaHpqOS1YVDlna3AxZGNkZnl2ZFlld2prWXZTRThuWDM4b1ZHX1Y1X3htYWtweml2dmtTSGRsRk5HTkpwOHdWRDV1blloY0xTSjZSTEEwX2doa3B2ai1pVVF4ekE?oc=5\" target=\"_blank\">Paraguay prosecutors charge former minister with money laundering in Ueno Bank case</a>&nbsp",
-   "published": "2026-11-28T23:41:23+00:00"
+   "title": "WHO agrees to cooperate with Venezuela on vaccine production during Tedros’s visit - EFE - Agencia de noticias",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlhPZzMxRk1IM0NfYUI3X08tWmdZMExzdUFlU1d5REdLSXQ3QTh2YXYzWlI0SUNfU1hFMkJSSnIwSThnQ0F4U2U3dF9kN2hCNUYwMEI3a3lUOWtWMDRCUmNBZEpaMTJTOEJUUU4tWURPSEljakxVRFdQVXg1VXE0NzlWTjFiQkltb1E0QnAtanhnRUNtcnhZUHZXekJTMkpmWDBJQ3JFNHpJcVN6SC1PQ04zQWhXTExLaEVacFhBY0R6QVE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlhPZzMxRk1IM0NfYUI3X08tWmdZMExzdUFlU1d5REdLSXQ3QTh2YXYzWlI0SUNfU1hFMkJSSnIwSThnQ0F4U2U3dF9kN2hCNUYwMEI3a3lUOWtWMDRCUmNBZEpaMTJTOEJUUU4tWURPSEljakxVRFdQVXg1VXE0NzlWTjFiQkltb1E0QnAtanhnRUNtcnhZUHZXekJTMkpmWDBJQ3JFNHpJcVN6SC1PQ04zQWhXTExLaEVacFhBY0R6QVE?oc=5\" target=\"_blank\">WHO agrees to cooperate with Venezuela on vaccine production dur",
+   "published": "2026-11-28T00:00:06+00:00"
   },
   {
    "source": "EconomicTimes",
@@ -6664,24 +6601,6 @@
    "link": "https://economictimes.indiatimes.com/news/international/world-news/us-targets-ship-for-violating-iran-port-blockade/articleshow/136252649.cms",
    "desc": "",
    "published": "2026-11-28T17:33:42+00:00"
-  },
-  {
-   "source": "EconomicTimes",
-   "side": "C",
-   "tier": "P2",
-   "title": "India beat China to take Women's Asian hockey crown",
-   "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-   "desc": "",
-   "published": "2026-11-28T16:02:33+00:00"
-  },
-  {
-   "source": "EconomicTimes",
-   "side": "C",
-   "tier": "P2",
-   "title": "Tata Sons moves to guard against surprise court orders",
-   "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-files-caveats-in-high-court-supreme-court-as-legal-battle-with-trusts-intensifies-noel-tata-n-chandrasekaran/articleshow/136238267.cms",
-   "desc": "",
-   "published": "2026-11-28T04:19:51+00:00"
   },
   {
    "source": "EconomicTimes",
@@ -7326,15 +7245,6 @@
    "source": "FocusTaiwan",
    "side": "C",
    "tier": "P2",
-   "title": "Taiwan rules out office name change amid Lithuanian warning - Focus Taiwan",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83NlJkdnBuQWp2VUZldG1fdFZWWVJNM2FIdnFmb2NSYnlLYTJMRW94WXRleVF4UVF2dUpjLXBibTNVSzFNb0VkM0RMLXJwWE14bGFCYk8wSQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE83NlJkdnBuQWp2VUZldG1fdFZWWVJNM2FIdnFmb2NSYnlLYTJMRW94WXRleVF4UVF2dUpjLXBibTNVSzFNb0VkM0RMLXJwWE14bGFCYk8wSQ?oc=5\" target=\"_blank\">Taiwan rules out office name change amid Lithuanian warning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Focus Taiwan</font>",
-   "published": "2026-11-27T10:48:00+00:00"
-  },
-  {
-   "source": "FocusTaiwan",
-   "side": "C",
-   "tier": "P2",
    "title": "2026 ELECTIONS DPP's Chen claims victory, set to become Tainan's first female mayor (update) - Focus Taiwan",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwc3BtbU0wRHJoQWpxU1IzeF9FRUxjSTQtYjQtRkNZSkdQclBSbTRwWjkzV0taWThoZzliZHViYThGNVdHZTBobVUxOEREeUdOVkR3TFFFSQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwc3BtbU0wRHJoQWpxU1IzeF9FRUxjSTQtYjQtRkNZSkdQclBSbTRwWjkzV0taWThoZzliZHViYThGNVdHZTBobVUxOEREeUdOVkR3TFFFSQ?oc=5\" target=\"_blank\">2026 ELECTIONS DPP's Chen claims victory, set to become Tainan's first female mayor (update)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Focus Taiwan</font>",
@@ -7366,6 +7276,15 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Zdzc3ZTBpUTdmUlkwSS1LVU9vQXN4YjNOSE9QbTA2dGxaZl82RzBYdE53QXI3Y0F4Rm4xYlJpZlpZRnNoNkxBTFh1Wkg4WkdmSW5QQnZkbw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Zdzc3ZTBpUTdmUlkwSS1LVU9vQXN4YjNOSE9QbTA2dGxaZl82RzBYdE53QXI3Y0F4Rm4xYlJpZlpZRnNoNkxBTFh1Wkg4WkdmSW5QQnZkbw?oc=5\" target=\"_blank\">2026 ELECTIONS KMT incumbent Hsu retains Nantou magistrate seat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Focus Taiwan</font>",
    "published": "2026-11-28T14:36:00+00:00"
+  },
+  {
+   "source": "FocusTaiwan",
+   "side": "C",
+   "tier": "P2",
+   "title": "2026 ELECTIONS National Police Agency reports at least 65 cases of voting infractions - Focus Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53amtfeXd1LXJGSDJTYlctVkVEVTFPUVgyZjdIVU5KUG5uaWhSODJaREl1bDlUVHNwZVZNdllveEVWUFdNLVhHSkxmYmE4ZnRCWkxpTXNn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE53amtfeXd1LXJGSDJTYlctVkVEVTFPUVgyZjdIVU5KUG5uaWhSODJaREl1bDlUVHNwZVZNdllveEVWUFdNLVhHSkxmYmE4ZnRCWkxpTXNn?oc=5\" target=\"_blank\">2026 ELECTIONS National Police Agency reports at least 65 cases of voting infractions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Focus Taiwan</font>",
+   "published": "2026-11-28T08:49:00+00:00"
   },
   {
    "source": "BangkokPost",
@@ -8721,10 +8640,118 @@
    "source": "EurekAlert",
    "side": "C",
    "tier": "P2",
+   "title": "DESTINY, a new model to describe the chemistry on the surface of interstellar grains - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FcnJGeWtFSmRwRGpGaEJteThfMGRXZHNEdEprLWplbnVLY2g3dWtxSlM3TVI2OFgtZkU1T1Q3bmtBNzlkblE1cW9uMUNHOFJHSGV2OXFsbWFZbV8w?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FcnJGeWtFSmRwRGpGaEJteThfMGRXZHNEdEprLWplbnVLY2g3dWtxSlM3TVI2OFgtZkU1T1Q3bmtBNzlkblE1cW9uMUNHOFJHSGV2OXFsbWFZbV8w?oc=5\" target=\"_blank\">DESTINY, a new model to describe the chemistry on the surface of interstellar grains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T20:20:28+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "New USC study aims to develop AI tool to predict ICU patients’ mechanical ventilation needs - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oZ2lHekQwUzR2ZnE0NE1BclNWN3l2UzBPM3NqbGpXZXc2T09wX1NKb0hNVnQ3UnNGVFc3cVZQN0EwSEM1Njhwd3o1NVVKY3lfdjZhRXZaZUJ4NF9O?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oZ2lHekQwUzR2ZnE0NE1BclNWN3l2UzBPM3NqbGpXZXc2T09wX1NKb0hNVnQ3UnNGVFc3cVZQN0EwSEM1Njhwd3o1NVVKY3lfdjZhRXZaZUJ4NF9O?oc=5\" target=\"_blank\">New USC study aims to develop AI tool to predict ICU patients’ mechanical ventilation needs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-27T10:53:33+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "UT San Antonio receives $7.6 million to expand national cybersecurity training - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYT0dHNEJ4ZFFJUE5IWUxLUWdTWVJEanY4azA5TWVweXJzOGROMkdCM0RkMlpNLUdZbkNJamlIcnVVMFpZTExicjdiY2NjeGRkREZkVWJvWlNrdWdQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYT0dHNEJ4ZFFJUE5IWUxLUWdTWVJEanY4azA5TWVweXJzOGROMkdCM0RkMlpNLUdZbkNJamlIcnVVMFpZTExicjdiY2NjeGRkREZkVWJvWlNrdWdQ?oc=5\" target=\"_blank\">UT San Antonio receives $7.6 million to expand national cybersecurity training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T13:50:31+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
    "title": "Why can’t the heart repair itself? CNIC study reveals a fundamental trade-off between beating and regeneration - EurekAlert!",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93cno2R2o0ZzJuMm5FdkQ0S1V3dTk5VGV4RXM4QXF2cGFoc1dxYlMzUmF6eEpRSFJZZkw0SUl6aXpGN3lDN21TYVhrUWdyVDF2QUNkUVdOTzJLTzVC?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE93cno2R2o0ZzJuMm5FdkQ0S1V3dTk5VGV4RXM4QXF2cGFoc1dxYlMzUmF6eEpRSFJZZkw0SUl6aXpGN3lDN21TYVhrUWdyVDF2QUNkUVdOTzJLTzVC?oc=5\" target=\"_blank\">Why can’t the heart repair itself? CNIC study reveals a fundamental trade-off between beating and regeneration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
    "published": "2026-11-27T10:35:49+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Smartphone app uses AI to identify illegal wildlife products - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zczIxOEg2dkVkLUhHcFlpRkp2ZXcxOWJrNmRVYjZDeHM1R2kyUFRtYWpsMDF0NXV2LXFuTklWTU5FVVFFbmRZMlZPX3RxSWVpbWs5d3RFckliQ2tC?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zczIxOEg2dkVkLUhHcFlpRkp2ZXcxOWJrNmRVYjZDeHM1R2kyUFRtYWpsMDF0NXV2LXFuTklWTU5FVVFFbmRZMlZPX3RxSWVpbWs5d3RFckliQ2tC?oc=5\" target=\"_blank\">Smartphone app uses AI to identify illegal wildlife products</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T21:58:54+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Conceptual framework used to assess primary structural responses to edge effects in upland mesic forests created by in situ oil sands operations in Alberta's boreal forest, Canada. - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTTHc2NzQtWU1sY0pHVmR6RmQ2TmlWb0Z4V0JrWFQzQVloSERSNXk0X2toRFVoUnlKZGZETHZzeWwweDZjcHFHY2lnZ25sVEZnRzlLTVlxeUY?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTTHc2NzQtWU1sY0pHVmR6RmQ2TmlWb0Z4V0JrWFQzQVloSERSNXk0X2toRFVoUnlKZGZETHZzeWwweDZjcHFHY2lnZ25sVEZnRzlLTVlxeUY?oc=5\" target=\"_blank\">Conceptual framework used to assess primary structural responses to edge effects in upland mesic forests created by in situ oil sands operations in Alberta's boreal forest, Canada.</a>&nbsp;&nbsp;<font color=",
+   "published": "2026-11-25T15:12:55+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Quantum Leap (IMAGE) - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nLU44SDJJaE1YOXRqa0JkMFY4dEV5OExZbERQcE82SmxQUXAxTkNycWxCYzdfZ2d6TDFaR0pFWklvUmJWZkUxdkFlZWJUeXdHV25iUnYybDE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nLU44SDJJaE1YOXRqa0JkMFY4dEV5OExZbERQcE82SmxQUXAxTkNycWxCYzdfZ2d6TDFaR0pFWklvUmJWZkUxdkFlZWJUeXdHV25iUnYybDE?oc=5\" target=\"_blank\">Quantum Leap (IMAGE)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T16:43:01+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "(VIDEO) - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tcE93VUhTd2ctWFJiT0g1QnVTa0JLbXpNZ3o0TGVheng3RldtUmVDOEJydkI2eEE2bWctckNNd3AyMEdzcnhTc01SZ0otT1dLMHRBZmlfTjJRb242ZlhZYjl0S1BaMWJiUHN6UVVB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5tcE93VUhTd2ctWFJiT0g1QnVTa0JLbXpNZ3o0TGVheng3RldtUmVDOEJydkI2eEE2bWctckNNd3AyMEdzcnhTc01SZ0otT1dLMHRBZmlfTjJRb242ZlhZYjl0S1BaMWJiUHN6UVVB?oc=5\" target=\"_blank\">(VIDEO)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-26T02:57:42+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Swarm intelligence for surfaces: Miniature robots bring artificial skin to life - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WEtFcklXTnk4T3BsMHVhYUhfalVpM1ZmaDR4YzJfbWEyMXdSLWhLWmlpQ0s0cDdsaldueU11NjR3YUV1WU5MTnU0MGlDQzJnQ3JWTWgzNXlKaWpZ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WEtFcklXTnk4T3BsMHVhYUhfalVpM1ZmaDR4YzJfbWEyMXdSLWhLWmlpQ0s0cDdsaldueU11NjR3YUV1WU5MTnU0MGlDQzJnQ3JWTWgzNXlKaWpZ?oc=5\" target=\"_blank\">Swarm intelligence for surfaces: Miniature robots bring artificial skin to life</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T18:36:56+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Sustainable procurement in multinational corporations depends on people and the operating environment - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRmdpNXFGTHZGYUxLQjZZNERKTHVIOTZEWnhrX0x4YkFWcnVuTVVrNXBERHRPTkdSUW9BODVITEZZY29MTVZCcF9ZNnUxMXBRUXJlemhRMDVoMy1n?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRmdpNXFGTHZGYUxLQjZZNERKTHVIOTZEWnhrX0x4YkFWcnVuTVVrNXBERHRPTkdSUW9BODVITEZZY29MTVZCcF9ZNnUxMXBRUXJlemhRMDVoMy1n?oc=5\" target=\"_blank\">Sustainable procurement in multinational corporations depends on people and the operating environment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-26T00:39:48+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Anionic Bottom‑Up Flux Orchestrated via Hard Carbon Surface Chemistry for Stable Sodium‑Ion Batteries - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Rd1VDUGQ5cU90b2xPSGRQdFctVVlMSUtPUF91NmV4dE03QjcyUUNFck45SGJGSkRXWWlCOUd0dXpjNnREZ3QxNk9Xci16RDNROGVfcU5VSUM?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Rd1VDUGQ5cU90b2xPSGRQdFctVVlMSUtPUF91NmV4dE03QjcyUUNFck45SGJGSkRXWWlCOUd0dXpjNnREZ3QxNk9Xci16RDNROGVfcU5VSUM?oc=5\" target=\"_blank\">Anionic Bottom‑Up Flux Orchestrated via Hard Carbon Surface Chemistry for Stable Sodium‑Ion Batteries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T18:45:50+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Nanoscale characterisation of stress in Si nanowires for semiconductor qubit fabrication - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NYTM0M2ppXzNNZ0tiSzJDOWxPWlUza0ViTUR2VUYtbUlzTk13QXhucjFObU9mTWlpNHFJd3E1WmNrNlJjckJmZW16dXRUQ21BeklxNWw5VmFTa0hV?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NYTM0M2ppXzNNZ0tiSzJDOWxPWlUza0ViTUR2VUYtbUlzTk13QXhucjFObU9mTWlpNHFJd3E1WmNrNlJjckJmZW16dXRUQ21BeklxNWw5VmFTa0hV?oc=5\" target=\"_blank\">Nanoscale characterisation of stress in Si nanowires for semiconductor qubit fabrication</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-26T02:54:49+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Tackling the problem of time in quantum gravity - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14X21sOV9zaXhDdGJsbmlfWXdiS3VxcWhuS1BsU3RybzVmdU9YR1k3eFlNU3VlVlNYWm9wdE9rLXlUYUtNbTlaUmF5ZzNVMUZ3amZPOGRIdUdHRW5a?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE14X21sOV9zaXhDdGJsbmlfWXdiS3VxcWhuS1BsU3RybzVmdU9YR1k3eFlNU3VlVlNYWm9wdE9rLXlUYUtNbTlaUmF5ZzNVMUZ3amZPOGRIdUdHRW5a?oc=5\" target=\"_blank\">Tackling the problem of time in quantum gravity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T16:39:49+00:00"
   },
   {
    "source": "EurekAlert",
@@ -8739,55 +8766,19 @@
    "source": "EurekAlert",
    "side": "C",
    "tier": "P2",
+   "title": "A-Site Cation Vacancy Engineering in Co-Free High-Entropy Perovskite Anodes for High-Rate and Durable Lithium-Ion Storage - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CRXZIdllaV1JUdElsaTZGRG9RNU9YQkJjNU1NVnl1QTdtN1dsT0pDMHhkNllrNTB4SWl2bEdncUdhdmJEVTZQb3RJTDFkTUgwRjVaLXRpQ0I?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CRXZIdllaV1JUdElsaTZGRG9RNU9YQkJjNU1NVnl1QTdtN1dsT0pDMHhkNllrNTB4SWl2bEdncUdhdmJEVTZQb3RJTDFkTUgwRjVaLXRpQ0I?oc=5\" target=\"_blank\">A-Site Cation Vacancy Engineering in Co-Free High-Entropy Perovskite Anodes for High-Rate and Durable Lithium-Ion Storage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-28T14:57:59+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
    "title": "Artificial muscles give robots precise control - EurekAlert!",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zM1FhSTFMREtFSE9iend4ZS1wN0VwelJGUlp1VGxYN01QV1dFc2oyZ1ZTSTJKQ1ZsREd5NG11c3JfaTJVYjR0Z19manZmVk1QNkZkZFREMGNSR1My?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zM1FhSTFMREtFSE9iend4ZS1wN0VwelJGUlp1VGxYN01QV1dFc2oyZ1ZTSTJKQ1ZsREd5NG11c3JfaTJVYjR0Z19manZmVk1QNkZkZFREMGNSR1My?oc=5\" target=\"_blank\">Artificial muscles give robots precise control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
    "published": "2026-11-25T18:40:36+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Tiny wires could make computer chips more efficient - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWVdIZkFhQlNvUlZEbEtIWEJ0Yi1LZWJyTXFYN1FBUm5lcmUzOFdaNVJtSzkyNjFyZTYwQzJkWWdIZi1Xa0tRb1o5TV9aQTdPSnEwcXBJUlJZVmFH?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWVdIZkFhQlNvUlZEbEtIWEJ0Yi1LZWJyTXFYN1FBUm5lcmUzOFdaNVJtSzkyNjFyZTYwQzJkWWdIZi1Xa0tRb1o5TV9aQTdPSnEwcXBJUlJZVmFH?oc=5\" target=\"_blank\">Tiny wires could make computer chips more efficient</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T18:40:35+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Disliking AI doesn’t deter its influence - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKU2Y3ckZ6S05uRTdwcDZRSURIQ0RjMW16WHloWk5wZV9KZm45bDFWUnM1UkVXTWktZmROQ1pyMmo1YVN4NkpCMGxJY29oX011VHd4WlY4dXFCLWh6?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKU2Y3ckZ6S05uRTdwcDZRSURIQ0RjMW16WHloWk5wZV9KZm45bDFWUnM1UkVXTWktZmROQ1pyMmo1YVN4NkpCMGxJY29oX011VHd4WlY4dXFCLWh6?oc=5\" target=\"_blank\">Disliking AI doesn’t deter its influence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-26T00:33:09+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Global ocean iodine won't offset future air pollution, study warn - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EOVRtSHVJVGt6Z04xeVM4REM3MEtGeF9SWXpSSFdzUXlVYk1pM2d6VEZnSFI2Yjh3Wlp0VFptWDh6LW93WThlQm5vdWUtbGZFQkY1Zmh3aWpoSG5S?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EOVRtSHVJVGt6Z04xeVM4REM3MEtGeF9SWXpSSFdzUXlVYk1pM2d6VEZnSFI2Yjh3Wlp0VFptWDh6LW93WThlQm5vdWUtbGZFQkY1Zmh3aWpoSG5S?oc=5\" target=\"_blank\">Global ocean iodine won't offset future air pollution, study warn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T19:19:43+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Free will is not an illusion but a control achievement of the brain, and it can be tested in machines - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzMVNJc0tIZ2k2UVNJdndLWHVQM1NGWnhDcV9uSlFXVl9tOVhzWHMtZXJDRXVBUEZZZFpUV25BajktN0d2alpmMkYzbFJ4SDlZNlFCanIyZDZ6OFlS?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzMVNJc0tIZ2k2UVNJdndLWHVQM1NGWnhDcV9uSlFXVl9tOVhzWHMtZXJDRXVBUEZZZFpUV25BajktN0d2alpmMkYzbFJ4SDlZNlFCanIyZDZ6OFlS?oc=5\" target=\"_blank\">Free will is not an illusion but a control achievement of the brain, and it can be tested in machines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-27T09:08:41+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Tiny robots deliver treatments to the brain - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3UTU4YTJHakVidHdRWUtzVGZhQlJRQm02TjNXZUhwYl80b25QWWZ3NmlMZXR3bl8xTVFoTGFUYk9ST21SWUZoYXJjQl9UM2NIcTZiNzBxUC04cDMx?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3UTU4YTJHakVidHdRWUtzVGZhQlJRQm02TjNXZUhwYl80b25QWWZ3NmlMZXR3bl8xTVFoTGFUYk9ST21SWUZoYXJjQl9UM2NIcTZiNzBxUC04cDMx?oc=5\" target=\"_blank\">Tiny robots deliver treatments to the brain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T19:41:46+00:00"
   },
   {
    "source": "CEN-ACS",
@@ -8829,19 +8820,19 @@
    "source": "TheRegister",
    "side": "C",
    "tier": "P3",
-   "title": "HP sees premium-priced AI PCs as its meal ticket in a shrinking market - The Register",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQenFfTEhRNEtnNl9GODdhU2U3Zm5hMnhRVE1uVFR6aFpqSV9WTTVDNVBHU0JwVlkwVGdoU0NnSHczblBLcnI3UXVhZGdISGJzR1J1RHIyZXY2dEFHNDdOMW5SdGdoMzNxWTJ2WEN3VzY3SS1LdFRPTkhJQnpyQmpHUFQ3cXFuMmVwZGxTYXlCVzZoODVkbVFBYmg2c19RRS1BQy1ZWmpMN3dkdmh5UzhreGY5Y2tjeUkzYnlNdTllX0phbGNsdE1KZF80aw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQenFfTEhRNEtnNl9GODdhU2U3Zm5hMnhRVE1uVFR6aFpqSV9WTTVDNVBHU0JwVlkwVGdoU0NnSHczblBLcnI3UXVhZGdISGJzR1J1RHIyZXY2dEFHNDdOMW5SdGdoMzNxWTJ2WEN3VzY3SS1LdFRPTkhJQnpyQmpHUFQ3cXFuMmVwZGxTYXlCVzZoODVkbVFBYmg2c19RRS1BQy1ZWmpMN3dkdmh5UzhreGY5Y2tjeUkzYnlNdTllX0phbGNsdE1KZF80aw?oc=5\" target=\"_blank\">HP sees premium-priced AI PCs as its meal ticket in a",
-   "published": "2026-11-25T17:00:00+00:00"
+   "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems - The Register",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeFhBRE5ZTEh1OGZkcENTNXUxOGpCZ1hxbHJrYmRlSDhUSjE2X3VYaFIwMndRMUJKbm01R3NKOGptZ3dNc0FkdkJ0X0lOcndEdmlqYkwwZnZxS0NvRUxMRUh0aXlnYXpxeEhFdEYtdF9xZjA4R3NsaXdsUlpVMzQyYzlWX3lRRE05UndIbHJJYnJ2TW5qeGQ2bTNXV1hQekNROEF5MF9YTG5tMHlQQkhmQkE4X2tqT0RpeUhKMXZIMUF2RDZ2VWZheGx3anpZX0ZhZ0QwZlFSTUpyN0xE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeFhBRE5ZTEh1OGZkcENTNXUxOGpCZ1hxbHJrYmRlSDhUSjE2X3VYaFIwMndRMUJKbm01R3NKOGptZ3dNc0FkdkJ0X0lOcndEdmlqYkwwZnZxS0NvRUxMRUh0aXlnYXpxeEhFdEYtdF9xZjA4R3NsaXdsUlpVMzQyYzlWX3lRRE05UndIbHJJYnJ2TW5qeGQ2bTNXV1hQekNROEF5MF9YTG5tMHlQQkhmQkE4X2tqT0RpeUhKMXZIMUF2RDZ2VWZheGx3anpZX0ZhZ0QwZlFSTUpyN0xE?oc=5\" target=\"_blank\">Microsoft: Hackers in China, N ",
+   "published": "2026-11-26T19:04:00+00:00"
   },
   {
    "source": "TheRegister",
    "side": "C",
    "tier": "P3",
-   "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems - The Register",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeFhBRE5ZTEh1OGZkcENTNXUxOGpCZ1hxbHJrYmRlSDhUSjE2X3VYaFIwMndRMUJKbm01R3NKOGptZ3dNc0FkdkJ0X0lOcndEdmlqYkwwZnZxS0NvRUxMRUh0aXlnYXpxeEhFdEYtdF9xZjA4R3NsaXdsUlpVMzQyYzlWX3lRRE05UndIbHJJYnJ2TW5qeGQ2bTNXV1hQekNROEF5MF9YTG5tMHlQQkhmQkE4X2tqT0RpeUhKMXZIMUF2RDZ2VWZheGx3anpZX0ZhZ0QwZlFSTUpyN0xE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeFhBRE5ZTEh1OGZkcENTNXUxOGpCZ1hxbHJrYmRlSDhUSjE2X3VYaFIwMndRMUJKbm01R3NKOGptZ3dNc0FkdkJ0X0lOcndEdmlqYkwwZnZxS0NvRUxMRUh0aXlnYXpxeEhFdEYtdF9xZjA4R3NsaXdsUlpVMzQyYzlWX3lRRE05UndIbHJJYnJ2TW5qeGQ2bTNXV1hQekNROEF5MF9YTG5tMHlQQkhmQkE4X2tqT0RpeUhKMXZIMUF2RDZ2VWZheGx3anpZX0ZhZ0QwZlFSTUpyN0xE?oc=5\" target=\"_blank\">Microsoft: Hackers in China, N ",
-   "published": "2026-11-26T19:04:00+00:00"
+   "title": "HP sees premium-priced AI PCs as its meal ticket in a shrinking market - The Register",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQenFfTEhRNEtnNl9GODdhU2U3Zm5hMnhRVE1uVFR6aFpqSV9WTTVDNVBHU0JwVlkwVGdoU0NnSHczblBLcnI3UXVhZGdISGJzR1J1RHIyZXY2dEFHNDdOMW5SdGdoMzNxWTJ2WEN3VzY3SS1LdFRPTkhJQnpyQmpHUFQ3cXFuMmVwZGxTYXlCVzZoODVkbVFBYmg2c19RRS1BQy1ZWmpMN3dkdmh5UzhreGY5Y2tjeUkzYnlNdTllX0phbGNsdE1KZF80aw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQenFfTEhRNEtnNl9GODdhU2U3Zm5hMnhRVE1uVFR6aFpqSV9WTTVDNVBHU0JwVlkwVGdoU0NnSHczblBLcnI3UXVhZGdISGJzR1J1RHIyZXY2dEFHNDdOMW5SdGdoMzNxWTJ2WEN3VzY3SS1LdFRPTkhJQnpyQmpHUFQ3cXFuMmVwZGxTYXlCVzZoODVkbVFBYmg2c19RRS1BQy1ZWmpMN3dkdmh5UzhreGY5Y2tjeUkzYnlNdTllX0phbGNsdE1KZF80aw?oc=5\" target=\"_blank\">HP sees premium-priced AI PCs as its meal ticket in a",
+   "published": "2026-11-25T17:00:00+00:00"
   },
   {
    "source": "TheRegister",
