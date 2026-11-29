@@ -155,6 +155,9 @@ def main():
             ts = parse_time(it["pub"])
             if ts and ts < cutoff:
                 continue
+            # 过滤 Google News 站点占位标题（如 "Bureau of Labor Statistics (.gov)"）
+            if re.search(r"\(\.[a-z]{2,6}\)\s*$", it["title"]):
+                continue
             blob = (it["title"] + " " + it["desc"]).lower()
             # nofilter: 权威/低量源（政府机构、期刊、通讯社专栏）不做主题过滤，避免被 TOPICS 误杀
             if not a.all and not f.get("nofilter") and not any(t.lower() in blob for t in TOPICS):
