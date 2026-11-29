@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T12:03:08.592234+00:00",
+ "generated_at": "2026-11-29T12:04:52.539640+00:00",
  "feeds": 142,
- "items": 1677,
+ "items": 1754,
  "stats": [
   {
    "source": "TASS英文",
    "ok": true,
    "err": "",
-   "got": 70,
+   "got": 71,
    "kept": 20
   },
   {
@@ -173,17 +173,17 @@
   },
   {
    "source": "ORNL-News",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests",
-   "got": 0,
-   "kept": 0
+   "ok": true,
+   "err": "",
+   "got": 43,
+   "kept": 4
   },
   {
    "source": "MaxPlanck",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests",
-   "got": 0,
-   "kept": 0
+   "ok": true,
+   "err": "",
+   "got": 100,
+   "kept": 8
   },
   {
    "source": "RIKEN",
@@ -208,9 +208,9 @@
   },
   {
    "source": "CMU-News",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests",
-   "got": 0,
+   "ok": true,
+   "err": "",
+   "got": 37,
    "kept": 0
   },
   {
@@ -278,10 +278,10 @@
   },
   {
    "source": "Carnegie",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests",
-   "got": 0,
-   "kept": 0
+   "ok": true,
+   "err": "",
+   "got": 13,
+   "kept": 12
   },
   {
    "source": "CFR",
@@ -511,22 +511,22 @@
    "source": "Barrons",
    "ok": true,
    "err": "",
-   "got": 20,
-   "kept": 0
+   "got": 100,
+   "kept": 20
   },
   {
    "source": "UN-News",
    "ok": true,
    "err": "",
-   "got": 0,
-   "kept": 0
+   "got": 15,
+   "kept": 13
   },
   {
    "source": "WHO",
    "ok": true,
    "err": "",
-   "got": 83,
-   "kept": 0
+   "got": 100,
+   "kept": 20
   },
   {
    "source": "IAEA",
@@ -1003,6 +1003,15 @@
    "source": "TASS英文",
    "side": "B",
    "tier": "P1",
+   "title": "Russia formed trend to use AI, robotization in tanks productions",
+   "link": "https://tass.com/economy/2226619",
+   "desc": "Alexander Potapov, CEO of Uralvagonzavod, stated that the company’s new developments are being created based on a digital approach",
+   "published": "2026-11-29T12:01:21+00:00"
+  },
+  {
+   "source": "TASS英文",
+   "side": "B",
+   "tier": "P1",
    "title": "Azerbaijani-Russian trade turnover down more than 1.4 times in 10M 2026",
    "link": "https://tass.com/economy/2226617",
    "desc": "It amounted to $3.008 bln",
@@ -1169,15 +1178,6 @@
    "link": "https://tass.com/defense/2226541",
    "desc": "Drones have been destroyed in, among other places, Astrakhan, Belgorod, Bryansk, Volgograd, Voronezh and Kaluga",
    "published": "2026-11-29T06:24:06+00:00"
-  },
-  {
-   "source": "TASS英文",
-   "side": "B",
-   "tier": "P1",
-   "title": "Europe currently lacks negotiating position on Russia — senator",
-   "link": "https://tass.com/politics/2226519",
-   "desc": "European countries have \"set aside\" the idea of ​​inflicting a strategic defeat on Russia, stated Andrei Kelin, First Deputy Chairman of the Federation Council Committee on Foreign Affairs",
-   "published": "2026-11-29T05:27:41+00:00"
   },
   {
    "source": "俄卫星中文",
@@ -3700,6 +3700,114 @@
    "published": "2026-11-26T23:46:08+00:00"
   },
   {
+   "source": "ORNL-News",
+   "side": "C",
+   "tier": "P2",
+   "title": "Postdoctoral Research Associate - AI for Quantum Computing - Oak Ridge National Lab (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjB4cmhzTHZTZUYyaTlDM3NTbno5RHVkN3c2Y1hwakJpWVBpTzZaOTlCMG44N0NtNUk2R1hyeVo3cDllaktGQWtnQ0kzOHQ4X0hETmhycEJiR2pMbG9vcTNpaVk1R2xzME1ob0NwRFlQZDU2Q2lTcENjd2p0cHVDZjN3TXpEWmt6WUlGVzFNUmNBMk9GR3VwT2d0Y0M3WDVzX1l4cjEzMnNuald0UzBWaWNiOA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjB4cmhzTHZTZUYyaTlDM3NTbno5RHVkN3c2Y1hwakJpWVBpTzZaOTlCMG44N0NtNUk2R1hyeVo3cDllaktGQWtnQ0kzOHQ4X0hETmhycEJiR2pMbG9vcTNpaVk1R2xzME1ob0NwRFlQZDU2Q2lTcENjd2p0cHVDZjN3TXpEWmt6WUlGVzFNUmNBMk9GR3VwT2d0Y0M3WDVzX1l4cjEzMnNuald0UzBWaWNiOA?oc=5\" target=\"_blank\">Postdoctoral Research Associate - AI for Quantum Computing</a>&nbsp;&nbsp;<font color",
+   "published": "2026-11-28T15:16:05+00:00"
+  },
+  {
+   "source": "ORNL-News",
+   "side": "C",
+   "tier": "P2",
+   "title": "Postdoctoral Research Associate - AI for Lab Operations - Oak Ridge National Lab (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeS1FOFI4ZXItb1djLVp1d3V1U3dDTG1JLTFjcHhTSnlYUWZTaU1YWnlZY0V6MGw2UDZaVnBFbmRJYkUwVGduVkRMd09qYVFGT2dmN2I4bnM0UW1VM3pCSGp3OHphVDZiY3JfQVNFcEh3UGZ2OGVkaHlJOXA4OXhicGFUTWE4TnBZLWthb3NmazgxdlRUN2pMTk53X05FNERncF9VSF9mY2xad0xmZHJB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOeS1FOFI4ZXItb1djLVp1d3V1U3dDTG1JLTFjcHhTSnlYUWZTaU1YWnlZY0V6MGw2UDZaVnBFbmRJYkUwVGduVkRMd09qYVFGT2dmN2I4bnM0UW1VM3pCSGp3OHphVDZiY3JfQVNFcEh3UGZ2OGVkaHlJOXA4OXhicGFUTWE4TnBZLWthb3NmazgxdlRUN2pMTk53X05FNERncF9VSF9mY2xad0xmZHJB?oc=5\" target=\"_blank\">Postdoctoral Research Associate - AI for Lab Operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
+   "published": "2026-11-28T12:58:32+00:00"
+  },
+  {
+   "source": "ORNL-News",
+   "side": "C",
+   "tier": "P2",
+   "title": "Facility Director, Advanced Plant Phenotyping Laboratory (APPL) - Oak Ridge National Lab (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUowTENkY2pfakR5OHE2YTdIWWp6X0xTcWVTOHM0cThoSHlWZ0poeHlXb3J6bjNISnJHZ0JJU3FEdUJsanBvcm42QVZfT1JxUVFncGYwTEhsMkNrRGtwS2hNQW81czZPdjN5OC1QTXk0TThQM2ozUlVyODR1YzBhR3ZtNUFmNmVMWndWdU43VEtXbzBkTE1iRWl0XzU5T0lScWdMOF9lLXlYdTZWVmpqeUdRTjNZLWd5NUc5bjBiUU1zMC1u?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUowTENkY2pfakR5OHE2YTdIWWp6X0xTcWVTOHM0cThoSHlWZ0poeHlXb3J6bjNISnJHZ0JJU3FEdUJsanBvcm42QVZfT1JxUVFncGYwTEhsMkNrRGtwS2hNQW81czZPdjN5OC1QTXk0TThQM2ozUlVyODR1YzBhR3ZtNUFmNmVMWndWdU43VEtXbzBkTE1iRWl0XzU5T0lScWdMOF9lLXlYdTZWVmpqeUdRTjNZLWd5NUc5bjBiUU1zMC1u?oc=5\" target=\"_blank\">Facility Director, Advanced Plant Phenotyping Laboratory (APPL)",
+   "published": "2026-11-26T20:30:45+00:00"
+  },
+  {
+   "source": "ORNL-News",
+   "side": "C",
+   "tier": "P2",
+   "title": "Postdoctoral Research Associate - Quantum Optics and Bioimaging - Oak Ridge National Lab (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG1oWEJGUXpERHAtaTNnOTFQR0dJOHFUSFZvVEFSOE9CQXllTGE3U2ZlLUhsRUpvRHA3UjFPR1h5YmhiRVhKbnBKS1dxc1dLR0FFbktDUnpEenJvby1iSlBLdWtHdlhHM2ZpYUgyUE4yQ3lJN0N2Rmx4MnRDY1NpV0c5N3AtUmtPcnlDRGZ1NkZ1NVhnMDJwNzVNZjUyYkJNY0xtdWdnV0lhTE5ZVEhRenoyV1ZTRHZOUVE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG1oWEJGUXpERHAtaTNnOTFQR0dJOHFUSFZvVEFSOE9CQXllTGE3U2ZlLUhsRUpvRHA3UjFPR1h5YmhiRVhKbnBKS1dxc1dLR0FFbktDUnpEenJvby1iSlBLdWtHdlhHM2ZpYUgyUE4yQ3lJN0N2Rmx4MnRDY1NpV0c5N3AtUmtPcnlDRGZ1NkZ1NVhnMDJwNzVNZjUyYkJNY0xtdWdnV0lhTE5ZVEhRenoyV1ZTRHZOUVE?oc=5\" target=\"_blank\">Postdoctoral Research Associate - Quantum Optics and Bioimaging</a>&nbsp;&nb",
+   "published": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "Fluid-induced organic synthesis in the solar nebula recorded in extraterrestrial dust from meteorites - MPG.PuRe",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SdUhObXBwWWVlcUFEY01wMXcxbXltc2tZMHdmaG1KaXA0d1BEYVIwdVJPbnpmOERtdXdyWWowWElPSFdTa1V6cnRrMWU?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SdUhObXBwWWVlcUFEY01wMXcxbXltc2tZMHdmaG1KaXA0d1BEYVIwdVJPbnpmOERtdXdyWWowWElPSFdTa1V6cnRrMWU?oc=5\" target=\"_blank\">Fluid-induced organic synthesis in the solar nebula recorded in extraterrestrial dust from meteorites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPG.PuRe</font>",
+   "published": "2026-11-27T21:42:27+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "Kindlin-2 cooperates with talin to activate integrins and induces cell spreading by directly binding paxillin - MPG.PuRe",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYeWlOTDl1a1Y1aFJFOGhsbHJyNlVDcy1KQ1hTY1k2ZXFMTTZXS1BLaHJnck5GOTc3amRSbHhiYWFGdWYtMmZrRlQybmM?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYeWlOTDl1a1Y1aFJFOGhsbHJyNlVDcy1KQ1hTY1k2ZXFMTTZXS1BLaHJnck5GOTc3amRSbHhiYWFGdWYtMmZrRlQybmM?oc=5\" target=\"_blank\">Kindlin-2 cooperates with talin to activate integrins and induces cell spreading by directly binding paxillin</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPG.PuRe</font>",
+   "published": "2026-11-28T20:16:30+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "Visuomotor decision-making through multifeature convergence in the larval zebrafish hindbrain - MPG.PuRe",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44Y3VrUHAxU2xPUmtwNHg4RmFyRGsxVzhwTU1sbkNLSW5NeWZ4NTNMTm9nVDNmTWhwQU1VaXlrRUVsdElLd21JUjFIcThIX2xm?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE44Y3VrUHAxU2xPUmtwNHg4RmFyRGsxVzhwTU1sbkNLSW5NeWZ4NTNMTm9nVDNmTWhwQU1VaXlrRUVsdElLd21JUjFIcThIX2xm?oc=5\" target=\"_blank\">Visuomotor decision-making through multifeature convergence in the larval zebrafish hindbrain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPG.PuRe</font>",
+   "published": "2026-11-26T00:57:01+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "The cAMP-CRP/CytR nucleoprotein complex in Escherichia coli: two pairs of closely linked binding sites for the cAMP-CRP activator complex are involved in combinatorial regulation of the cdd promoter - MPG.PuRe",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YcnFpZVRoR3FZOXJJM2pPWEJLY05yNVdFV3E2MWhQSWlBVFFsWFJmUmx6NzIybHNFbHZWS1pZRDdCRXc0OFREXzZlSWhlNmtM?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YcnFpZVRoR3FZOXJJM2pPWEJLY05yNVdFV3E2MWhQSWlBVFFsWFJmUmx6NzIybHNFbHZWS1pZRDdCRXc0OFREXzZlSWhlNmtM?oc=5\" target=\"_blank\">The cAMP-CRP/CytR nucleoprotein complex in Escherichia coli: two pairs of closely linked binding sites for the cAMP-CRP activator complex are involved in combinatorial regulation of the cdd promoter</a>&nbsp;&nbsp;<font",
+   "published": "2026-11-29T04:49:56+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "Magnetic Resonance Monte Carlo simulation of restricted diffusion in brain tissue - MPG.PuRe",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oWHpGSVhsUzUtRl9NWkZwSENpa1pLTmlDbmN3WXFQQUUwNU03QlYtZExSMjlSUmFYYVpkdlg2LW04akJILVlwUldvY1M?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oWHpGSVhsUzUtRl9NWkZwSENpa1pLTmlDbmN3WXFQQUUwNU03QlYtZExSMjlSUmFYYVpkdlg2LW04akJILVlwUldvY1M?oc=5\" target=\"_blank\">Magnetic Resonance Monte Carlo simulation of restricted diffusion in brain tissue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPG.PuRe</font>",
+   "published": "2026-11-28T18:25:29+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "A social foraging trade-off in echolocating bats reveals that they benefit from some conspecifics but are impaired when many are around - MPG.PuRe",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOd3ZfQ3pNQnZBbVJvY1BxNVlLVHlENGV1b1VIWnN2endtWldEd1FUMFg4M3AxaUpsZkM1XzRYWGtIa0wtYTdYSDF1T2U?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOd3ZfQ3pNQnZBbVJvY1BxNVlLVHlENGV1b1VIWnN2endtWldEd1FUMFg4M3AxaUpsZkM1XzRYWGtIa0wtYTdYSDF1T2U?oc=5\" target=\"_blank\">A social foraging trade-off in echolocating bats reveals that they benefit from some conspecifics but are impaired when many are around</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPG.PuRe</font>",
+   "published": "2026-11-27T08:20:39+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "Stochastic emulation of quantum algorithms and the Twin-World road to reality - Max-Planck-Institut für Festkörperforschung",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeHc4MU13ZHZnZ09zcS1mSFhzc1I4TjdrVkRzeF94eGoyVnNHd0szU2NiV2NxWXhNZUIxYmRQMUhZMTZIaHdKUWtDdzRfS182Z1RMOGtn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeHc4MU13ZHZnZ09zcS1mSFhzc1I4TjdrVkRzeF94eGoyVnNHd0szU2NiV2NxWXhNZUIxYmRQMUhZMTZIaHdKUWtDdzRfS182Z1RMOGtn?oc=5\" target=\"_blank\">Stochastic emulation of quantum algorithms and the Twin-World road to reality</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Max-Planck-Institut für Festkörperforschung</font>",
+   "published": "2026-11-26T07:24:20+00:00"
+  },
+  {
+   "source": "MaxPlanck",
+   "side": "C",
+   "tier": "P2",
+   "title": "Ling Zhang - MPI for the Structure and Dynamics of Matter",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xa2xsWWJtaER1cnhtblVKSGlhT21IUk53V3IzQzhXZUdETXB2dXNBN29kRnJ4Q1lmRmhIdTdMUjhraDd1Um1vcnY0UWNJaWg5VVZDWTRmRQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xa2xsWWJtaER1cnhtblVKSGlhT21IUk53V3IzQzhXZUdETXB2dXNBN29kRnJ4Q1lmRmhIdTdMUjhraDd1Um1vcnY0UWNJaWg5VVZDWTRmRQ?oc=5\" target=\"_blank\">Ling Zhang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MPI for the Structure and Dynamics of Matter</font>",
+   "published": "2026-11-25T19:57:34+00:00"
+  },
+  {
    "source": "RIKEN",
    "side": "C",
    "tier": "P2",
@@ -4418,6 +4526,114 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDVuQzJLUDFRRVlSTF9hcUVKNWZaX2pWTTROZUdNODNSNG42TWRuRjJhWDZZQWlmMEJ0RTFQcllKZDBvUzlLOXRlNzZMcGJHV1kwc0gxM2E0RDlZNVNqVGJmUVp2TmtJS28zUXpXcm16MVJXYjNnbmxFSlZ3YVUtcW1wcGV1bnJDOEdDUlZacXJZNTg?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDVuQzJLUDFRRVlSTF9hcUVKNWZaX2pWTTROZUdNODNSNG42TWRuRjJhWDZZQWlmMEJ0RTFQcllKZDBvUzlLOXRlNzZMcGJHV1kwc0gxM2E0RDlZNVNqVGJmUVp2TmtJS28zUXpXcm16MVJXYjNnbmxFSlZ3YVUtcW1wcGV1bnJDOEdDUlZacXJZNTg?oc=5\" target=\"_blank\">Maintaining a path to Palestinian statehood | About the authors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
    "published": "2026-11-25T11:23:32+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "The Real Problem with Debt Is Not a Financial Crisis - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSU95Q1JobThDSGx5cHZadXhnd3dXWndZYldISjJEU2piNHRmMVVZTWN6LWlFWEJYMWEtY3loOXVraGJESnlWdVlCNmpWMWJ0SV9kQnR1ZVZHNXdVNlVrWUtLbC1aUkdYUHN6M3d6anBIOElYUjZRZ1MtSU5nZ3dHZVg0M3JIeUQtOGNORGpvMm13bUhYTlBxa2syX3J0dHkxN3ZsQXo3SXhEQzBMRV9ydHNYNDA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOSU95Q1JobThDSGx5cHZadXhnd3dXWndZYldISjJEU2piNHRmMVVZTWN6LWlFWEJYMWEtY3loOXVraGJESnlWdVlCNmpWMWJ0SV9kQnR1ZVZHNXdVNlVrWUtLbC1aUkdYUHN6M3d6anBIOElYUjZRZ1MtSU5nZ3dHZVg0M3JIeUQtOGNORGpvMm13bUhYTlBxa2syX3J0dHkxN3ZsQXo3SXhEQzBMRV9ydHNYNDA?oc=5\" target=\"_blank\">The Real Problem with Debt Is Not a Financial Crisis</a>&nbsp;&nbsp;<font color=\"#6f",
+   "published": "2026-11-25T15:44:00+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "The Military Exercise Remaking European Security - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVtTG9uZkxUOG1DQl9KbHoyX3dXWDR4aFpCczRFWkFMcmxTV1dlUmVfZUhxUXFwMDl4NGlCTXpLc19HT1VIalJMT3JhRkdla0lRTzUyTVJBYWU3UUR0dlhyVUozbGpOR1Z2YkxIMXJsOVFtY1VVa0NBR0lCeWRZa2xtU21NSGlidW9jdjAyampJeXlVdzdOaE1LdzBvdzlvWjU3M2ltaVRKbEo0Snkw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVtTG9uZkxUOG1DQl9KbHoyX3dXWDR4aFpCczRFWkFMcmxTV1dlUmVfZUhxUXFwMDl4NGlCTXpLc19HT1VIalJMT3JhRkdla0lRTzUyTVJBYWU3UUR0dlhyVUozbGpOR1Z2YkxIMXJsOVFtY1VVa0NBR0lCeWRZa2xtU21NSGlidW9jdjAyampJeXlVdzdOaE1LdzBvdzlvWjU3M2ltaVRKbEo0Snkw?oc=5\" target=\"_blank\">The Military Exercise Remaking European Security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carne",
+   "published": "2026-11-24T23:57:41+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "The Kremlin Is Playing Both Sides in Yemen—But for How Long? - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXZib2JnUkFCY3NldGFmalBvMzBYTUZxU0FKQ21rU2FEcjNtZVlPbzZkT2ZTWHpPREQyUFd2dy1wbzFKcXJrWFR0QUNTU2twekt5Mmc3TFBYVUNnb1kxakNmM3hqcnA2YXUxNnJGTC03aDVzREstMEc2STlCMW5rc0hkVHM5YnhJMGN3dDR2TXZqakZWT3pkcA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXZib2JnUkFCY3NldGFmalBvMzBYTUZxU0FKQ21rU2FEcjNtZVlPbzZkT2ZTWHpPREQyUFd2dy1wbzFKcXJrWFR0QUNTU2twekt5Mmc3TFBYVUNnb1kxakNmM3hqcnA2YXUxNnJGTC03aDVzREstMEc2STlCMW5rc0hkVHM5YnhJMGN3dDR2TXZqakZWT3pkcA?oc=5\" target=\"_blank\">The Kremlin Is Playing Both Sides in Yemen—But for How Long?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for ",
+   "published": "2026-11-23T08:00:00+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "China and the United States Are Running Different AI Races in Africa - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNel9SdW9QSFhOaHF1WmJUajJSaDlmSDFtUDNoNnNlLWNsNjF4SGdaU3g2OU1NdVVRS3hMcmUzM2x0ME9PS3hpa292N1RLYmxKaXQ3TlQySC1EbmNZRVVjaElpbF9UZmpucmJoem94UnE0VGlYMWtTYW1lcUU3YzJGNnlrVWN1aFhGUUF1S1BsTC0zWWhoN2FMc3ZUeWZVSzZ3WENMdDFsQjhPYkxvSTZqSnRZczNDQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNel9SdW9QSFhOaHF1WmJUajJSaDlmSDFtUDNoNnNlLWNsNjF4SGdaU3g2OU1NdVVRS3hMcmUzM2x0ME9PS3hpa292N1RLYmxKaXQ3TlQySC1EbmNZRVVjaElpbF9UZmpucmJoem94UnE0VGlYMWtTYW1lcUU3YzJGNnlrVWN1aFhGUUF1S1BsTC0zWWhoN2FMc3ZUeWZVSzZ3WENMdDFsQjhPYkxvSTZqSnRZczNDQQ?oc=5\" target=\"_blank\">China and the United States Are Running Different AI Races in Africa</a>&nbsp;&nb",
+   "published": "2026-11-25T22:40:21+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "Taking the Pulse: Was the EU-UK Summit a Mistake? - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTG11Q1JUZUdLZTdQc1VqV3FGOXpGTl9FNWtXcDhfdWgzZWNIUHdlNUU3ZzJ1blNzNTdOSzF5V0RHX2tGaVNpUXNuY0FDaVpld0I3SUo4X3hRMmR3eEQ2NV8yQVJHMG1yWnZvQWZxVFZUaDF4SlV1b3c0c1ROWFJtRUdyeWJaSE1Xc3FkclgtRGZDSk5RZ3paMkUydUd6clAyZGxIek9kOTl2V0l4bmc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOTG11Q1JUZUdLZTdQc1VqV3FGOXpGTl9FNWtXcDhfdWgzZWNIUHdlNUU3ZzJ1blNzNTdOSzF5V0RHX2tGaVNpUXNuY0FDaVpld0I3SUo4X3hRMmR3eEQ2NV8yQVJHMG1yWnZvQWZxVFZUaDF4SlV1b3c0c1ROWFJtRUdyeWJaSE1Xc3FkclgtRGZDSk5RZ3paMkUydUd6clAyZGxIek9kOTl2V0l4bmc?oc=5\" target=\"_blank\">Taking the Pulse: Was the EU-UK Summit a Mistake?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carne",
+   "published": "2026-11-26T14:08:16+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "China - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ1Q5YjVSUHQ2UjRwaFR0SHlVdXp1Y1dNcVIxOFF3VWk2LUUxd2dZaElZT1owNjBRN2ZQYS1xeWJ1dGJVNnRtSmhIc0lvMnE0Q1hoNHhB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ1Q5YjVSUHQ2UjRwaFR0SHlVdXp1Y1dNcVIxOFF3VWk2LUUxd2dZaElZT1owNjBRN2ZQYS1xeWJ1dGJVNnRtSmhIc0lvMnE0Q1hoNHhB?oc=5\" target=\"_blank\">China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+   "published": "2026-11-25T08:00:00+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "The Scramble for Europe: Can the EU Hold Its Ground? - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOExfcHlJOGxhejl1eXdKemp0Q2J3YkhxUjJZXzBnM0h5N0FSb2pEeExPX3ZxTi1CNkNGS2t2c0ZRM3VwRS1uUUJKd0FFNEhiZ1FkY3B4RmVDbmJvZjFZeGoyU0R1UVZSbjY4NTcyYmViQlNuS0VIckxiSjJobUFXRWZFY2ZsOVVKcWl0YmNfYWt6UlVWdHBaS09VSGF1WTluTjRJaA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOOExfcHlJOGxhejl1eXdKemp0Q2J3YkhxUjJZXzBnM0h5N0FSb2pEeExPX3ZxTi1CNkNGS2t2c0ZRM3VwRS1uUUJKd0FFNEhiZ1FkY3B4RmVDbmJvZjFZeGoyU0R1UVZSbjY4NTcyYmViQlNuS0VIckxiSjJobUFXRWZFY2ZsOVVKcWl0YmNfYWt6UlVWdHBaS09VSGF1WTluTjRJaA?oc=5\" target=\"_blank\">The Scramble for Europe: Can the EU Hold Its Ground?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowm",
+   "published": "2026-11-25T08:00:00+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "Cyber Statecraft and the Middle Ground - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUy1YS050b21JOFlhQlVGR3pXbjNwdVlxQTV2NjhPdjZxeXFFVU1zbFN2NGZJWERHSWRNb200V1F2SEJzYndyYWNRZ1RxVzVwcVJtbzNPQ0hNN0tYT29sWjJkZExVQzhCYzFZTm1SQ3BsWUNGV2QtdnBMdHpsdWpKSFNqTU81akVaV3l3M1RR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOUy1YS050b21JOFlhQlVGR3pXbjNwdVlxQTV2NjhPdjZxeXFFVU1zbFN2NGZJWERHSWRNb200V1F2SEJzYndyYWNRZ1RxVzVwcVJtbzNPQ0hNN0tYT29sWjJkZExVQzhCYzFZTm1SQ3BsWUNGV2QtdnBMdHpsdWpKSFNqTU81akVaV3l3M1RR?oc=5\" target=\"_blank\">Cyber Statecraft and the Middle Ground</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+   "published": "2026-11-24T22:43:15+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "Alexandra Arkhipova - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxTDJLSVY4QjUzbmJBR2VKOU83U2x0REh5UjhxTVJwbEJhQ0VldW5KSUkzQ3hUd0FBc1EtcXphLXFMNVhfRXhJaGc3dFFNMWRwYjkzOUhVdW1udTZvS1FtZXRsMV81cFNXMDZHN3Q5OWNXdXJrb0pWNlRoZXN5eDA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAxTDJLSVY4QjUzbmJBR2VKOU83U2x0REh5UjhxTVJwbEJhQ0VldW5KSUkzQ3hUd0FBc1EtcXphLXFMNVhfRXhJaGc3dFFNMWRwYjkzOUhVdW1udTZvS1FtZXRsMV81cFNXMDZHN3Q5OWNXdXJrb0pWNlRoZXN5eDA?oc=5\" target=\"_blank\">Alexandra Arkhipova</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+   "published": "2026-11-25T20:28:38+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "Beyond the Ceuta Border Spectacle - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREwybGNnUXhIcU1kX3cyTTNjZVlUWElYYmZIT1BtUTU1cWwydWdYM28wQkJsZ1FWdEtEa1B4aW55UkxCUjl1NkhHMVFOQU40bmR3RlJkcE96elVQUmlPRFgwVF84MlN2T0pMaFVJa214OFdrOW1VUmgxRVo3bGk5ZGhIVVhFYVktYkk4cTZ6Ry1fTlFRa19F?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPREwybGNnUXhIcU1kX3cyTTNjZVlUWElYYmZIT1BtUTU1cWwydWdYM28wQkJsZ1FWdEtEa1B4aW55UkxCUjl1NkhHMVFOQU40bmR3RlJkcE96elVQUmlPRFgwVF84MlN2T0pMaFVJa214OFdrOW1VUmgxRVo3bGk5ZGhIVVhFYVktYkk4cTZ6Ry1fTlFRa19F?oc=5\" target=\"_blank\">Beyond the Ceuta Border Spectacle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+   "published": "2026-11-23T22:45:40+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "Who Gets to Tax the Seas? - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUkY0eWhtM1ZTck9ibXBFVVRqck9DTnpnUFR3a2ZTdzhPUXRVd1R5YXZYeHFVem9WTkd0UjhTVGVlM0g5cTFzRlpVQnlOYnhyc2RTclRUZW9tRVNlTmRlaUs2WkI5NTJCZDBYYzJaRThxQ2RyU0J2d204NEFyd2w3UGdwWFlDdEJHbHVRNHpjcHRQdHVzTmtz?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPUkY0eWhtM1ZTck9ibXBFVVRqck9DTnpnUFR3a2ZTdzhPUXRVd1R5YXZYeHFVem9WTkd0UjhTVGVlM0g5cTFzRlpVQnlOYnhyc2RTclRUZW9tRVNlTmRlaUs2WkI5NTJCZDBYYzJaRThxQ2RyU0J2d204NEFyd2w3UGdwWFlDdEJHbHVRNHpjcHRQdHVzTmtz?oc=5\" target=\"_blank\">Who Gets to Tax the Seas?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+   "published": "2026-11-23T22:12:03+00:00"
+  },
+  {
+   "source": "Carnegie",
+   "side": "C",
+   "tier": "P2",
+   "title": "What Kind of Future Awaits Russia? - Carnegie Endowment for International Peace",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFctYzNoZEVrcmhEUXNhUUhIUjdFOTh0TExhdnR1MWhNaVI2bXE4VUZYSnJ3XzF0V0RTT1htdDRBTXVPZXNRU3JhMThXRGcyTW04b290MVhNY0lwdXNpVmFUcmxDcW85VEU1ZXQ4OWJ4RXowQkdKYm4wb0tCTVc0LXRrR1k1VWVmVmowa3p2YUVyaGtIVjdkSlczbzUwMVBoakhlc2lsODd1MjFoQmVBMDFR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxObFctYzNoZEVrcmhEUXNhUUhIUjdFOTh0TExhdnR1MWhNaVI2bXE4VUZYSnJ3XzF0V0RTT1htdDRBTXVPZXNRU3JhMThXRGcyTW04b290MVhNY0lwdXNpVmFUcmxDcW85VEU1ZXQ4OWJ4RXowQkdKYm4wb0tCTVc0LXRrR1k1VWVmVmowa3p2YUVyaGtIVjdkSlczbzUwMVBoakhlc2lsODd1MjFoQmVBMDFR?oc=5\" target=\"_blank\">What Kind of Future Awaits Russia?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowm",
+   "published": "2026-11-26T13:47:41+00:00"
   },
   {
    "source": "CFR",
@@ -7660,6 +7876,483 @@
    "published": "2026-11-27T13:10:49+00:00"
   },
   {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5\" target=\"_blank\">Micron Stock Is Jumping but There’s Bad News on Memory Prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T14:58:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbEc0WGNCdmFyMHpucHVpbS05ZjVTNWxaRHdvM1BrMXNFaWJJYUlpYTR5VkhQLXloS1kxWmZ2TTVfQnpUbWYweVhjN2dXS20zVHVmS016WWtBZERIU2hnVUthUmxmOXJfTWFWOXM5Q1V2b044?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbEc0WGNCdmFyMHpucHVpbS05ZjVTNWxaRHdvM1BrMXNFaWJJYUlpYTR5VkhQLXloS1kxWmZ2TTVfQnpUbWYweVhjN2dXS20zVHVmS016WWtBZERIU2hnVUthUmxmOXJfTWFWOXM5Q1V2b044?oc=5\" target=\"_blank\">Anthropic Stock Jumps to Reveal Its True Place in the AI Trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T15:32:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1vOU1PTGJIaVYycVc3blFIMkdWbGY5VzZhcTkwWGl0QTJ0Y0xLVVc4dXBGVzVaclhhLXE3LWlDeGxLN2cwUVhRNEUwMS16cWxXcU9xSEF6THhnNEFJeHFwVUlVcEE1cjNJZk9nX2JfeWc2bXgtMlFOU2FyX3RHbF81c0xKeWxlek8xaF9udFlGdEdpTkpXaXNxSXZNX05rbWlkaTUxb0RMekhfRHc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1vOU1PTGJIaVYycVc3blFIMkdWbGY5VzZhcTkwWGl0QTJ0Y0xLVVc4dXBGVzVaclhhLXE3LWlDeGxLN2cwUVhRNEUwMS16cWxXcU9xSEF6THhnNEFJeHFwVUlVcEE1cjNJZk9nX2JfeWc2bXgtMlFOU2FyX3RHbF81c0xKeWxlek8xaF9udFlGdEdpTkpXaXNxSXZNX05rbWlkaTUxb0RMekhfRHc?oc=5\" target=\"_blank\">Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday.</a>&nbsp;&nbsp;",
+   "published": "2026-11-27T13:22:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Nvidia Halts Server Shipments to Southeast Asia, Says Report. The Stock Can’t Catch a Break. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZwTC1tbVoyVFBCQVY5MlpGa296SzNNUGpXT195Z19tamNhMGx5RFk0OHhKcEVpa0RGTnFWYjd2UWIwUFZOY295RUhaWkNrMUNET1I5cUUxLW4zejJRUjE2TkNma1ZjcnpucDJFeHNXNkp6S2E4VGFRNzl3WXBWZUVFNG1kcy1k?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZwTC1tbVoyVFBCQVY5MlpGa296SzNNUGpXT195Z19tamNhMGx5RFk0OHhKcEVpa0RGTnFWYjd2UWIwUFZOY295RUhaWkNrMUNET1I5cUUxLW4zejJRUjE2TkNma1ZjcnpucDJFeHNXNkp6S2E4VGFRNzl3WXBWZUVFNG1kcy1k?oc=5\" target=\"_blank\">Nvidia Halts Server Shipments to Southeast Asia, Says Report. The Stock Can’t Catch a Break.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</fon",
+   "published": "2026-11-26T13:59:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "SpaceX Stock Jumps Thanks to AI Rally. Why It Should Be Rising Even More. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZFgxODI4YVZ5dndQbExVcWtOM291QjdHT0FTbHJGckp3ckE3RE9hbUtTSFVZSVNpQzFhMndsY0FBYXFxLXJLSFF6WUp1MUpGRkFYR0w2SVF5WU1EdnhjMWVNVlo0MlpkLXoybzlLcnI?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZFgxODI4YVZ5dndQbExVcWtOM291QjdHT0FTbHJGckp3ckE3RE9hbUtTSFVZSVNpQzFhMndsY0FBYXFxLXJLSFF6WUp1MUpGRkFYR0w2SVF5WU1EdnhjMWVNVlo0MlpkLXoybzlLcnI?oc=5\" target=\"_blank\">SpaceX Stock Jumps Thanks to AI Rally. Why It Should Be Rising Even More.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T14:52:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Retiring Early vs. Working Past 65: How Staying on the Job Affects Your Mind - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUtJemxOU0N3NFByX1NZV2ZXR3VVQlFsWmlGeDBOWXYwQl9idG1HVEYwUVprSV9tQVZrYUlqaWw4ZXFQbmg4NlhpX3VpZ3NTUWhtY1RhY3BUZHExRGpFSzZmeExoMU5oRmgxSFVtYnREcDZzQ1RwMVBhQUtSLWtZWFZtaw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUtJemxOU0N3NFByX1NZV2ZXR3VVQlFsWmlGeDBOWXYwQl9idG1HVEYwUVprSV9tQVZrYUlqaWw4ZXFQbmg4NlhpX3VpZ3NTUWhtY1RhY3BUZHExRGpFSzZmeExoMU5oRmgxSFVtYnREcDZzQ1RwMVBhQUtSLWtZWFZtaw?oc=5\" target=\"_blank\">Retiring Early vs. Working Past 65: How Staying on the Job Affects Your Mind</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-28T10:15:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Asian Markets Are Cheap for a Reason - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUVCelhGTnl2Vjdxb3Q0U25qelVWb2F3eDBPM2NLZzE3TVpUQjA5R1BtVG1lODBERDNOcWstdFlIdDduaVU1TU41YktMTTJHa0phM2o5Zmc4YTMtVTBGWkx6ajMtNTlDSEl1bU5xV2R2WkhWUUhlbFpldjZISHUtUE1HVXM?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUVCelhGTnl2Vjdxb3Q0U25qelVWb2F3eDBPM2NLZzE3TVpUQjA5R1BtVG1lODBERDNOcWstdFlIdDduaVU1TU41YktMTTJHa0phM2o5Zmc4YTMtVTBGWkx6ajMtNTlDSEl1bU5xV2R2WkhWUUhlbFpldjZISHUtUE1HVXM?oc=5\" target=\"_blank\">Asian Markets Are Cheap for a Reason</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T23:15:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "This Christmas, the Rich Are Skipping the Stuff and Buying These Gifts Instead - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnB4R3lOVG9BbmkxOTFEWEg5N2l2bzNfMWJIdkhPV2ExX2pSMzJ0T05ORGFhRWJnaURkdG1HMnY5NWhaNmt3R3pnT0IwaHNSMndBNkY5Uy1fYTJRYXZHV25Rc1BWNlZiSUpRYXpIVEJuTTB0Ui1TWW5rRU1VVVZoQjBYYlQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnB4R3lOVG9BbmkxOTFEWEg5N2l2bzNfMWJIdkhPV2ExX2pSMzJ0T05ORGFhRWJnaURkdG1HMnY5NWhaNmt3R3pnT0IwaHNSMndBNkY5Uy1fYTJRYXZHV25Rc1BWNlZiSUpRYXpIVEJuTTB0Ui1TWW5rRU1VVVZoQjBYYlQ?oc=5\" target=\"_blank\">This Christmas, the Rich Are Skipping the Stuff and Buying These Gifts Instead</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T10:30:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Micron May Now Face a Threat From Two Chinese Rivals but Shouldn’t Sweat It - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RUHp3cllYMzVhMFpCNmc2X3dYamxOendnZzdubUw5VjRHOThFaHF3VWk4bnNtQmR6dG9Qa3U0OFZnRGhyWXZibjNkRGtpQUY4OGxrSlNpcFRBOFhzYnhOU1pvbWVMeGtvMktzY0hRcU9ZcXc2OWtSSDNCWDhnRWc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9RUHp3cllYMzVhMFpCNmc2X3dYamxOendnZzdubUw5VjRHOThFaHF3VWk4bnNtQmR6dG9Qa3U0OFZnRGhyWXZibjNkRGtpQUY4OGxrSlNpcFRBOFhzYnhOU1pvbWVMeGtvMktzY0hRcU9ZcXc2OWtSSDNCWDhnRWc?oc=5\" target=\"_blank\">Micron May Now Face a Threat From Two Chinese Rivals but Shouldn’t Sweat It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-26T13:02:55+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Trump Account Contributions Are Coming Soon. Is Your Company on the List? - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmFtckdKLTNfNWlPcWM5Yk9WQmlMWHo0N3hoX2NGOFhiT0lFTjZfbnh4QXpiYU5kbjVWS082NTZwbURzM1NFOE1LZkREbmRlMUZnaUhCZXFibEVaY1FORERJMDU3Rmx5cnlDQ3NYbkR3UEtrc3pDOEpOU29XTF80eTl0UkhvT3NyS21OMm5TQ3NpckhfUHpRRjd3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxONmFtckdKLTNfNWlPcWM5Yk9WQmlMWHo0N3hoX2NGOFhiT0lFTjZfbnh4QXpiYU5kbjVWS082NTZwbURzM1NFOE1LZkREbmRlMUZnaUhCZXFibEVaY1FORERJMDU3Rmx5cnlDQ3NYbkR3UEtrc3pDOEpOU29XTF80eTl0UkhvT3NyS21OMm5TQ3NpckhfUHpRRjd3?oc=5\" target=\"_blank\">Trump Account Contributions Are Coming Soon. Is Your Company on the List?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's",
+   "published": "2026-11-28T17:05:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5\" target=\"_blank\">Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T11:00:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "The Mistake Investors Make After Thanksgiving - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXJ1Y1NKSnFCZzMyYUNUTm1hTGEtam1acVpqeHpJcjVkWWNCUlVSRFM4R1J2WVNPakhvSXRGR3l0VU5hOERBaE5qMUhpVVl5a1pERlhKR1RrbjdFdVJ0TmR5VHFHdXRUdUtJUGlKamJIWlVLNGlLcFdCQnp0NTB3Z2NlbHY5ZGxBejlQQ0FlVlc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXJ1Y1NKSnFCZzMyYUNUTm1hTGEtam1acVpqeHpJcjVkWWNCUlVSRFM4R1J2WVNPakhvSXRGR3l0VU5hOERBaE5qMUhpVVl5a1pERlhKR1RrbjdFdVJ0TmR5VHFHdXRUdUtJUGlKamJIWlVLNGlLcFdCQnp0NTB3Z2NlbHY5ZGxBejlQQ0FlVlc?oc=5\" target=\"_blank\">The Mistake Investors Make After Thanksgiving</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T10:00:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Nvidia Stock Gains. It’s Still Finding Its Floor With Huang 2.0. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qVUI0cGtEYUtyUERNQk1nMElsa0dsZzBGOUJoM0Z3SGFpZE1saHJ3QTVBM0N5M29ISzJhc3RhaUw4cmkwa2Q4UHBoV3V1TzA3LTlHU3dpMEF3d0dJd0YxVDIzWXM5eWhUY24xSVkxeEFkR25R?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1qVUI0cGtEYUtyUERNQk1nMElsa0dsZzBGOUJoM0Z3SGFpZE1saHJ3QTVBM0N5M29ISzJhc3RhaUw4cmkwa2Q4UHBoV3V1TzA3LTlHU3dpMEF3d0dJd0YxVDIzWXM5eWhUY24xSVkxeEFkR25R?oc=5\" target=\"_blank\">Nvidia Stock Gains. It’s Still Finding Its Floor With Huang 2.0.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T15:26:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Stocks’ Swoon and Higher Interest Rates Are a Bad Combo for the Economy - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGZZSW5hcF9tVkRJTG1lVk8ta3Y0VjJEQ1VkeDJ6M19XcC1KSnVNbGtXWlhVX1pscG1KNWY2MHFXLXIwUFFLdTdXb09kUGFmUFQ3VkxTZlEzRmZGWmhzSTVOMzA2dVFaSW1xeE1BRloyYkQ3R2RlYURsOVBRMFN3eA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGZZSW5hcF9tVkRJTG1lVk8ta3Y0VjJEQ1VkeDJ6M19XcC1KSnVNbGtXWlhVX1pscG1KNWY2MHFXLXIwUFFLdTdXb09kUGFmUFQ3VkxTZlEzRmZGWmhzSTVOMzA2dVFaSW1xeE1BRloyYkQ3R2RlYURsOVBRMFN3eA?oc=5\" target=\"_blank\">Stocks’ Swoon and Higher Interest Rates Are a Bad Combo for the Economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-26T14:44:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Anthropic Stock Snapped Its Losing Streak. The Case to Buy. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wZUY2RGdBQ2Y5Z09jenpzdk9FVzY3Qnl2THFESlJyTmJLS0xFdERrTXViYVJjVWd2U3BWSmxCS0NYTXQtZzBpN0hhZ2tGYnQtakwxNHl1ckdsbTBwLTNPOXFmUm5ENUk3dVNOWUZTZnRBNUVzRWNDZk1qMk1uZw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5wZUY2RGdBQ2Y5Z09jenpzdk9FVzY3Qnl2THFESlJyTmJLS0xFdERrTXViYVJjVWd2U3BWSmxCS0NYTXQtZzBpN0hhZ2tGYnQtakwxNHl1ckdsbTBwLTNPOXFmUm5ENUk3dVNOWUZTZnRBNUVzRWNDZk1qMk1uZw?oc=5\" target=\"_blank\">Anthropic Stock Snapped Its Losing Streak. The Case to Buy.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-26T15:56:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Stock Futures Rise as Dow’s Rebound Goes Global. It Bodes Well for Black Friday Trading. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03UmtKSWxxaXFlWk9sdlFzUTZCazZiUzZtNGd5U2lFVXF4T2FpdXdIVlBMVmZFTGNaM3B3OTVMOVhubF80a1Zfd1pzSl9Ic1djOG1PTzRrZEdOaGRJaFZzMUUzbnVmYkpvMTVmT2l0MjBpMGhVQ2Vn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE03UmtKSWxxaXFlWk9sdlFzUTZCazZiUzZtNGd5U2lFVXF4T2FpdXdIVlBMVmZFTGNaM3B3OTVMOVhubF80a1Zfd1pzSl9Ic1djOG1PTzRrZEdOaGRJaFZzMUUzbnVmYkpvMTVmT2l0MjBpMGhVQ2Vn?oc=5\" target=\"_blank\">Stock Futures Rise as Dow’s Rebound Goes Global. It Bodes Well for Black Friday Trading.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-26T15:58:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Altria Explores $30 Billion Tobacco Carve-Up. It’s a Race Against Time. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1dfeFFiME1Oc0sxQUJWMk1yMEJjTnFiQlVmM09YSHgzQ0F2VnhLSE5McVFITlRWSVZBM2xfYjU0eEVYaEdHcWE2a21KR3NQWWE2WTlja1hxQzU5YlN4OWx2TGlFTGdQV3N1bmNseG1RTldrNzdQRWxtQ05ibXdaQw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1dfeFFiME1Oc0sxQUJWMk1yMEJjTnFiQlVmM09YSHgzQ0F2VnhLSE5McVFITlRWSVZBM2xfYjU0eEVYaEdHcWE2a21KR3NQWWE2WTlja1hxQzU5YlN4OWx2TGlFTGdQV3N1bmNseG1RTldrNzdQRWxtQ05ibXdaQw?oc=5\" target=\"_blank\">Altria Explores $30 Billion Tobacco Carve-Up. It’s a Race Against Time.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T15:14:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today’s Market - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14UUVNa2RYOGJ2eHdTeDh6WnpuZFJrU2ViWTVwak00dUxXU1R2RlI1YW9INk12TTBwbnNhS1pWMl9Kc0UxaWFoVU1mY3lLRjd0UWpEanExVHVOM2pWc01qMExaRWM?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE14UUVNa2RYOGJ2eHdTeDh6WnpuZFJrU2ViWTVwak00dUxXU1R2RlI1YW9INk12TTBwbnNhS1pWMl9Kc0UxaWFoVU1mY3lLRjd0UWpEanExVHVOM2pWc01qMExaRWM?oc=5\" target=\"_blank\">Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today’s Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T14:56:00+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Green Black Friday - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2aHplQUw5VERHYzJaQzNGakhaTUlVQXRvdkt1ckF2aEtXeER2MGxNdWR2ajNwRnhHUzNVRnRHRmkzTGxLMjRKMktubFlRVGgwN0wwdmZLeXYxTk5LRnRiZTRvSFlQaGxJS0VDTV9WWXVzQVlsQmFZT1Rwczc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFA2aHplQUw5VERHYzJaQzNGakhaTUlVQXRvdkt1ckF2aEtXeER2MGxNdWR2ajNwRnhHUzNVRnRHRmkzTGxLMjRKMktubFlRVGgwN0wwdmZLeXYxTk5LRnRiZTRvSFlQaGxJS0VDTV9WWXVzQVlsQmFZT1Rwczc?oc=5\" target=\"_blank\">Green Black Friday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-28T16:48:55+00:00"
+  },
+  {
+   "source": "Barrons",
+   "side": "C",
+   "tier": "P2",
+   "title": "Apple Stock Isn’t Just an Anti-AI Haven. It’s an All-Purpose Winner. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5\" target=\"_blank\">Apple Stock Isn’t Just an Anti-AI Haven. It’s an All-Purpose Winner.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "published": "2026-11-27T15:19:50+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5\" target=\"_blank\">Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-28T14:00:00+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas) - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZGZaOXM5N1ItZENmcHQ4MS1VdDRvanNjaE5PU1B3WHlBMWMxeWQzMXhCUTJoQWpabWhnby1DMjRyU3lacHgwakw1M3lTYU8wYUdzY2RWNA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZGZaOXM5N1ItZENmcHQ4MS1VdDRvanNjaE5PU1B3WHlBMWMxeWQzMXhCUTJoQWpabWhnby1DMjRyU3lacHgwakw1M3lTYU8wYUdzY2RWNA?oc=5\" target=\"_blank\">Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-28T16:08:10+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPUWFidmtINHBacUlYZVduaGhzM3hETU8zbVNBY1ZwU1JaQXB2OV9YU1lxVktSSUlIdHJlcUxBblBLTTZqQUtPdHUya3Q0aUFIejQzQWMyMA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPUWFidmtINHBacUlYZVduaGhzM3hETU8zbVNBY1ZwU1JaQXB2OV9YU1lxVktSSUlIdHJlcUxBblBLTTZqQUtPdHUya3Q0aUFIejQzQWMyMA?oc=5\" target=\"_blank\">World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-27T20:31:59+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWEx3V2phWTd5QjQyVEt5QnducDlFOVY1Q0gxV1RlRVdvWlkyMHhKYmhfcVk3ajZ3VXNZRFo2dlNRUWJUTDk2ZWJta01BTU5fbzRDeERPMA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWEx3V2phWTd5QjQyVEt5QnducDlFOVY1Q0gxV1RlRVdvWlkyMHhKYmhfcVk3ajZ3VXNZRFo2dlNRUWJUTDk2ZWJta01BTU5fbzRDeERPMA?oc=5\" target=\"_blank\">Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-27T21:55:22+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "Putting survivors at the centre of gender-based violence services - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqem9aRjJsbnFWNXN1TDVvQzhNaEdGOEg0TWpzZzNSS19PRXBTdXM3RVQ5TTFpUGNiTTZaUjlLNW5fZG5yNUNxWDhwSjlfeUJVQzNfaDBMRQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqem9aRjJsbnFWNXN1TDVvQzhNaEdGOEg0TWpzZzNSS19PRXBTdXM3RVQ5TTFpUGNiTTZaUjlLNW5fZG5yNUNxWDhwSjlfeUJVQzNfaDBMRQ?oc=5\" target=\"_blank\">Putting survivors at the centre of gender-based violence services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GalV1dGJrV044ZFIyNlVaTUljQ3hEcEttWHdQT3Y3MmNXMzZJbWFFTldiMkVTQUdtLTdmaXhsQ2dadlcwOWZiaEZwWDE4Ukk3eURZUnp5aw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GalV1dGJrV044ZFIyNlVaTUljQ3hEcEttWHdQT3Y3MmNXMzZJbWFFTldiMkVTQUdtLTdmaXhsQ2dadlcwOWZiaEZwWDE4Ukk3eURZUnp5aw?oc=5\" target=\"_blank\">‘Come right now’: How a crisis centre in Samarkand helps women escape violence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-26T14:00:00+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00WmxwSV9jNXZtSUVOamNZTVhyTm9PS3lCZXYwZFdCaHMycmNFZVJDc3VfUHBNNHp2VVZNaHRUVGdTUzh1TFNKWk54Y2NRNTBZc296bVhjVQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE00WmxwSV9jNXZtSUVOamNZTVhyTm9PS3lCZXYwZFdCaHMycmNFZVJDc3VfUHBNNHp2VVZNaHRUVGdTUzh1TFNKWk54Y2NRNTBZc296bVhjVQ?oc=5\" target=\"_blank\">DR Congo: Peacekepers step up civilian protection amid fighting in Ituri</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-26T12:35:47+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "UNFPA programme strengthens support for survivors of gender-based violence - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XMGpnWElhdm9DTkJWUjExYzFRakRFaE51ZTg0V2Nud2g3WmlBblNWRUExWTloMnFwZHV2ZW9CUTV2VERsVkQyVUt6OXJEQ25fMGxCUk5vSU16azdwT2psbHFkZUI?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XMGpnWElhdm9DTkJWUjExYzFRakRFaE51ZTg0V2Nud2g3WmlBblNWRUExWTloMnFwZHV2ZW9CUTV2VERsVkQyVUt6OXJEQ25fMGxCUk5vSU16azdwT2psbHFkZUI?oc=5\" target=\"_blank\">UNFPA programme strengthens support for survivors of gender-based violence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-27T08:15:14+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "Maritime trade stagnates amid geopolitical uncertainty - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xdGZNMThwSlJNSDFqLTlBaGtlMzF4N1U0ODNNYURtVDYwSTcxS0ttcFF2VUtRUGE5cDNDVmo1Q1dWZ1BxUkVIVU5Iak5qalRTVVFmZ2g4RQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xdGZNMThwSlJNSDFqLTlBaGtlMzF4N1U0ODNNYURtVDYwSTcxS0ttcFF2VUtRUGE5cDNDVmo1Q1dWZ1BxUkVIVU5Iak5qalRTVVFmZ2g4RQ?oc=5\" target=\"_blank\">Maritime trade stagnates amid geopolitical uncertainty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-26T12:58:46+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "UN News Today 27 November 2026 - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZNkZmSXgzRHN3SjlpU0pKYm9xcmVydUM2Z0lOaDM0QVZCckpuVmoyRjc0RU5uY0ttYk9yejRrNjc0dkp0RVRRaHR4c3hDTDV4Z0VKU3p5dzlzc2hvUDlVX3Jtd0w?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZNkZmSXgzRHN3SjlpU0pKYm9xcmVydUM2Z0lOaDM0QVZCckpuVmoyRjc0RU5uY0ttYk9yejRrNjc0dkp0RVRRaHR4c3hDTDV4Z0VKU3p5dzlzc2hvUDlVX3Jtd0w?oc=5\" target=\"_blank\">UN News Today 27 November 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-27T15:40:15+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "| UN News - UN News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SdjlDa0FidUhiRlAtSXVhU2F6dEZmS0NfS0RVVEV3dXFFZ1dOa1ZQc0JJdVBsejZsdnVKSWtYMDBMSWMtazlzOHpXWTRpUmh1ZEh6amluWXA4OW5TNzY5Q016X2NQcGpvZkxnM3EwY1hIUElwVVE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1SdjlDa0FidUhiRlAtSXVhU2F6dEZmS0NfS0RVVEV3dXFFZ1dOa1ZQc0JJdVBsejZsdnVKSWtYMDBMSWMtazlzOHpXWTRpUmh1ZEh6amluWXA4OW5TNzY5Q016X2NQcGpvZkxnM3EwY1hIUElwVVE?oc=5\" target=\"_blank\">| UN News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-28T12:00:00+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NOExMNm1ReHdmZ2NIcExEV0IweWY2Y3ZwdU81UGNweXFXZl9LbUhwWm1Pb3p5STA5Rndjams5YVhPODA3N3VQMXN6T3VFNkFmeXB2SkNOQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NOExMNm1ReHdmZ2NIcExEV0IweWY2Y3ZwdU81UGNweXFXZl9LbUhwWm1Pb3p5STA5Rndjams5YVhPODA3N3VQMXN6T3VFNkFmeXB2SkNOQQ?oc=5\" target=\"_blank\">16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-27T13:29:03+00:00"
+  },
+  {
+   "source": "UN-News",
+   "side": "C",
+   "tier": "P1",
+   "title": "UN News Today 26 November 2026 - UN News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53OHVrd0VCSmg2bWdIaFFZWDVjWlM5S0p1dS1odU85WFNPa3ZQZWRUSFpvUTJ2eWVadldvLTZvZFFmUl9Lck0tY3ZGSHVWVWJ0ak55eTNKQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE53OHVrd0VCSmg2bWdIaFFZWDVjWlM5S0p1dS1odU85WFNPa3ZQZWRUSFpvUTJ2eWVadldvLTZvZFFmUl9Lck0tY3ZGSHVWVWJ0ak55eTNKQQ?oc=5\" target=\"_blank\">UN News Today 26 November 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "published": "2026-11-26T14:28:29+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Historic low in measles deaths, but immunization gaps threaten progress - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW5kVGpfcm0wWUtVQVhMUHlsM0hpcXZoX2gycHRaNkNjWVlaejB0T0M0bmRsRFFqVkF4ZEYyWm9sMF9TYTBJOUlkYWtCTzhLTkF3bWx5aU5UYVl5bkJnb2pnSWVvYjljWl9xYy02dWNvR2cyV1EwY2E3MF8zX2pSd2lBekJaTndGaDZlcW85TUJsaklCZkozMzNRUGtWRElKYUZXVV9UeHFhaWswemFENXBB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW5kVGpfcm0wWUtVQVhMUHlsM0hpcXZoX2gycHRaNkNjWVlaejB0T0M0bmRsRFFqVkF4ZEYyWm9sMF9TYTBJOUlkYWtCTzhLTkF3bWx5aU5UYVl5bkJnb2pnSWVvYjljWl9xYy02dWNvR2cyV1EwY2E3MF8zX2pSd2lBekJaTndGaDZlcW85TUJsaklCZkozMzNRUGtWRElKYUZXVV9UeHFhaWswemFENXBB?oc=5\" target=\"_blank\">Historic low in measles deaths, but immunization gaps threaten progress</a>&nbsp;&nbsp;",
+   "published": "2026-11-27T18:32:52+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5\" target=\"_blank\">WHO issues updated Ebola re",
+   "published": "2026-11-27T16:32:18+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Introducing roadmap for action on AI in health in the WHO European Region 2026–2033 - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcHRFSzRIeUd1S1o3NjVTcmNEOVpSWGVfZDVSdkQwWUpYbmtmOUNiUUVqTlVYbW55SmNFWWVKNU43TjlaQ09YMHJlY1ZQTnB6RFktWldKZzZLWm03UTl5Tk5WZDZKVjBOVVFHRWRhUkxXb3h2RjNjRzBDQVQtM1lVV3AzVURrelczeTZXWTdnZ04xZGdjMjJCSS1PM1QzNm9PWlpqcmJYWW5fby1QWVJRaE9VQkYzS3pnMzdYQmJOOGFQZzJRcldiUXlrb0JIaVhVOTJZOXQ2bGMzM2NNNEtqR1U4bFVBbDhCTGFnSTdlTVM5QQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcHRFSzRIeUd1S1o3NjVTcmNEOVpSWGVfZDVSdkQwWUpYbmtmOUNiUUVqTlVYbW55SmNFWWVKNU43TjlaQ09YMHJlY1ZQTnB6RFktWldKZzZLWm03UTl5Tk5WZDZKVjBOVVFHRWRhUkxXb3h2RjNjRzBDQVQtM1lVV3AzVURrelczeTZXWTdnZ04xZGdjMjJCSS1PM1QzNm9PWlpqcmJYWW5fby1QWVJRaE9VQkYzS3pnMzdYQmJOOGFQZzJRcldiUXlrb0JIaVhVOTJZOXQ2bGMzM2NNNEtqR1U4bFVBbDhCTGFnSTdlTVM5QQ?oc=5\" target=\"_blank\">I",
+   "published": "2026-11-27T10:00:00+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcG9kNndRVzEtVTR6MFg4aVB3aFFveXN2QlZHZXFiUTN1YmN4QzN3NURsUzdRQTRMTGZFVWdlZGFuUmJBaldQU3dwTEk0SUtqc0o4WWFPZzdKa2xKeWx5S2JSM0hCMjZ3UlVKV3NkNVpucGFzWU5LSmJoZmJZUDlWSktvN1F5UElqVlRlWjAyVm42c2djS3VmUWtHNGwxOEV5SUUxdWRKOUVJUi1CZnRESXMyN204Y3RpUTNTWXhBNHZTTG5KSHJIeEJKOVpmMTNBZXgybXVGc2k?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcG9kNndRVzEtVTR6MFg4aVB3aFFveXN2QlZHZXFiUTN1YmN4QzN3NURsUzdRQTRMTGZFVWdlZGFuUmJBaldQU3dwTEk0SUtqc0o4WWFPZzdKa2xKeWx5S2JSM0hCMjZ3UlVKV3NkNVpucGFzWU5LSmJoZmJZUDlWSktvN1F5UElqVlRlWjAyVm42c2djS3VmUWtHNGwxOEV5SUUxdWRKOUVJUi1CZnRESXMyN204Y3RpUTNTWXhBNHZTTG5KSHJIeEJKOVpmMTNBZXgybXVGc2k?oc=5\" target=\"_blank\">WHO Director-General visits Haiti, a",
+   "published": "2026-11-26T15:22:46+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Influenza A(H5N1) - United States of America - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IUWdzS0RESUhKTjNCX1VQT082VTlhdFhkUE4zdlVObW4yMjZxUGlqbXA1N2lOcFZFNG9wazd4dFg3Skw3WlE2SWpUc3U4TmFBVW84eXhraEVGNkxROElMMG02eVFoby12SDJRdDhBMUdCS1ljMVlJdFVn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1IUWdzS0RESUhKTjNCX1VQT082VTlhdFhkUE4zdlVObW4yMjZxUGlqbXA1N2lOcFZFNG9wazd4dFg3Skw3WlE2SWpUc3U4TmFBVW84eXhraEVGNkxROElMMG02eVFoby12SDJRdDhBMUdCS1ljMVlJdFVn?oc=5\" target=\"_blank\">Influenza A(H5N1) - United States of America</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-24T16:46:02+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO Director-General announces support for vaccines, medical equipment during official visit to Cuba - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR0stQ0hUbVl3RTFGMzkzdVpKTFpaQ3hTd1dMRlk2Ni11aC1iMnN3UHZURFA1TFFsYkJ4NlZVeXVJQndTNGRKUFFkZW92LTRqNEtIS2JlN01wQ3Q4SW5wQWphN1RfdkY3bDNSN1VTT1cwSXZDdFFXSkFnR3dfanJUZ1ktc3NoemJsUEY3bkFROWwyREtaeEhhTWZWSDZrYTc2a2lkQ0VIZDdTM2dOMklNMVdOMlVESFQ5eUo5M0tJbFhONnVlbWY0VF9jYVJHTTJoNWhnQ1J2bDIyZw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR0stQ0hUbVl3RTFGMzkzdVpKTFpaQ3hTd1dMRlk2Ni11aC1iMnN3UHZURFA1TFFsYkJ4NlZVeXVJQndTNGRKUFFkZW92LTRqNEtIS2JlN01wQ3Q4SW5wQWphN1RfdkY3bDNSN1VTT1cwSXZDdFFXSkFnR3dfanJUZ1ktc3NoemJsUEY3bkFROWwyREtaeEhhTWZWSDZrYTc2a2lkQ0VIZDdTM2dOMklNMVdOMlVESFQ5eUo5M0tJbFhONnVlbWY0VF9jYVJHTTJoNWhnQ1J2bDIyZw?oc=5\" target=\"_blank\">WHO Director-General announces su",
+   "published": "2026-11-24T15:47:21+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Health inequality monitoring atlas: a global mapping of country capacities, resources, policies and practices - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERTZvbVZqZDZUaTJLSzVTV1VkNU83M3VOQWcwYVY0Wmh4dzA1LTdxQmpnQXd1Q1ZUVU1kMVVoeUMyUTREQ0tjOEVuLTQyNGUweE9lRnhSZEsyenhnQnNTQVFFaw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERTZvbVZqZDZUaTJLSzVTV1VkNU83M3VOQWcwYVY0Wmh4dzA1LTdxQmpnQXd1Q1ZUVU1kMVVoeUMyUTREQ0tjOEVuLTQyNGUweE9lRnhSZEsyenhnQnNTQVFFaw?oc=5\" target=\"_blank\">Health inequality monitoring atlas: a global mapping of country capacities, resources, policies and practices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-23T19:57:36+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO calls for stronger parliamentary leadership for global health at the 153rd Inter-Parliamentary Union Assembly - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDJ6WG1TLWxCSC1rdUZzN2txU2xCYzJOTnc2Z1FRejRvM1RCX0VjRFBsaG9BRXM2cVhIVFhvYVRNWnBnbDRjZ3ZCTDgyRmJUNFBIQnRyTWhKYm1GUFJXOWEwNVVoaWwxQ3VsMXQyLWlUT3ZGU3RHRUxrSmFCemR0R0ZlcVpxUVktbnJZUHRVa3VTaldmY3BRX0dqUDdWdmdnNVJ5WGxkX1RDSzkteU11ZmlhektOSktaSkJHXzloNlAxcENxc3JINTZqMGdCVWFnX2pSWVRSdExYTnhqcGxRSWF5V2tWQXFBekE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDJ6WG1TLWxCSC1rdUZzN2txU2xCYzJOTnc2Z1FRejRvM1RCX0VjRFBsaG9BRXM2cVhIVFhvYVRNWnBnbDRjZ3ZCTDgyRmJUNFBIQnRyTWhKYm1GUFJXOWEwNVVoaWwxQ3VsMXQyLWlUT3ZGU3RHRUxrSmFCemR0R0ZlcVpxUVktbnJZUHRVa3VTaldmY3BRX0dqUDdWdmdnNVJ5WGxkX1RDSzkteU11ZmlhektOSktaSkJHXzloNlAxcENxc3JINTZqMGdCVWFnX2pSWVRSdExYTnhqcGxRSWF5V2tWQXFBekE?oc=5\" target=\"_blank\">WHO calls fo",
+   "published": "2026-11-24T15:36:54+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ua3liQ2Vnc0FXWjVvN2FhOXV4T0tfTU9aX05hLUIxZVJnaHdlV2wyTVVQR2wtWFEwOFEyWHE5VElNbWZVZzlQaXMzVnZwaXVEWmF2azBzZlhJNzZ4WHVFSVpBR1VWV2FFNFM5b0VQSnZyRVFMbzFSWEtn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ua3liQ2Vnc0FXWjVvN2FhOXV4T0tfTU9aX05hLUIxZVJnaHdlV2wyTVVQR2wtWFEwOFEyWHE5VElNbWZVZzlQaXMzVnZwaXVEWmF2azBzZlhJNzZ4WHVFSVpBR1VWV2FFNFM5b0VQSnZyRVFMbzFSWEtn?oc=5\" target=\"_blank\">Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-23T17:31:34+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Measles - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CSm90Nlo1aVhLczFhQ3MwSV80amFZNzd4WWZBbHFqbllGaXJ1S3psNFZ5YkxwbVB5bG93bTY5bnc1SEFaOTRtekd3ZVlmYXltT2lvYjRqbTNyc2VBYnE0WTkyYXpUT0k?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CSm90Nlo1aVhLczFhQ3MwSV80amFZNzd4WWZBbHFqbllGaXJ1S3psNFZ5YkxwbVB5bG93bTY5bnc1SEFaOTRtekd3ZVlmYXltT2lvYjRqbTNyc2VBYnE0WTkyYXpUT0k?oc=5\" target=\"_blank\">Measles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Seventh WHO Global School on Refugee and Migrant Health - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHlRUkhDaFJmZnY0QkNsdkNnS0tsT0M3WWdWT09qRHlXdTVpbGZxQzdxdlRJaXVKS0R2RURBYVBmODdQZHdJeUFWdUZtdFMzMDh5c3VISFhJWUsycGE4VnUwY0paWmRVYzV0clpFaUJGd2FyZmdlZmdCU0R5Wlc4Y0o0M05hM1hRaTBEeTZ5VHZsdlZNc1pJQ2lrT19sRG9TMS1USDR3VFFPam9LTkpGeDlQRHJSTFF5WVp1VklIdTl4Q012RWc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHlRUkhDaFJmZnY0QkNsdkNnS0tsT0M3WWdWT09qRHlXdTVpbGZxQzdxdlRJaXVKS0R2RURBYVBmODdQZHdJeUFWdUZtdFMzMDh5c3VISFhJWUsycGE4VnUwY0paWmRVYzV0clpFaUJGd2FyZmdlZmdCU0R5Wlc4Y0o0M05hM1hRaTBEeTZ5VHZsdlZNc1pJQ2lrT19sRG9TMS1USDR3VFFPam9LTkpGeDlQRHJSTFF5WVp1VklIdTl4Q012RWc?oc=5\" target=\"_blank\">Seventh WHO Global School on Refugee and Migrant Health</a>&",
+   "published": "2026-11-23T08:00:00+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "World AMR Awareness Week 2026 - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0NFWGFIMndyS2VzSjR3TTdpQnNDdEk0Y0Y1NmJ2ZWhEUmJvN1lwTHRMZWhFT3hwYkRnUGJaX05EV3pqdlI2Sy1NOEsyS1pNVkNYY0w0endhM2hQendlYmIxcTBiTU56bU00N2lENVY1dm4tNVhNSEhFZ2pyVGdJSVBQWWMwUExBaWJxNA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0NFWGFIMndyS2VzSjR3TTdpQnNDdEk0Y0Y1NmJ2ZWhEUmJvN1lwTHRMZWhFT3hwYkRnUGJaX05EV3pqdlI2Sy1NOEsyS1pNVkNYY0w0endhM2hQendlYmIxcTBiTU56bU00N2lENVY1dm4tNVhNSEhFZ2pyVGdJSVBQWWMwUExBaWJxNA?oc=5\" target=\"_blank\">World AMR Awareness Week 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-24T08:00:00+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Traditional medicine at the 2026 Global Wellness Summit in Thailand - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWtTaUw2R20zb1NZNzAxVlNBaGpmb0JHWlYtWm1odXVheldwWktPeWNnaW9PekQtTm1CVXFOdm1ReUpBeDVjVy1GaHBvV3JtMHBJc0x6VG0ybUhrNm5pNTJ5Ukp6My1BeGRDVUV0OFZ5Y0xERjhjbmdtZFc4czEwZFk4MHBFX3B3TnpCRlg3azNfVnFUSXlLSmd4cm1Xa2MtbHd1aDJxWHRsSFZO?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWtTaUw2R20zb1NZNzAxVlNBaGpmb0JHWlYtWm1odXVheldwWktPeWNnaW9PekQtTm1CVXFOdm1ReUpBeDVjVy1GaHBvV3JtMHBJc0x6VG0ybUhrNm5pNTJ5Ukp6My1BeGRDVUV0OFZ5Y0xERjhjbmdtZFc4czEwZFk4MHBFX3B3TnpCRlg3azNfVnFUSXlLSmd4cm1Xa2MtbHd1aDJxWHRsSFZO?oc=5\" target=\"_blank\">Traditional medicine at the 2026 Global Wellness Summit in Thailand</a>&nbsp;&nbsp;<font color=",
+   "published": "2026-11-23T17:21:39+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO Global Evidence to Policy Workshop on Health, Migration and Displacement - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzc1c2VtZm9oTnRoTnUzUHczSWJ4QlBMLU5DNG1nZDRKZ3p5VHlZVVM2RVF6YTV4dkZYd01HZ29adDlvdGJhWWxQaTZuNlRQWTRPZHRPZWhtT2dvMGEta3IzeS1xZ3hIUUVsNVVNb3hFNVZRc3RtOXFiaV9CTVI3S3JyWGE0VFU2N2UxTXpYZ0ZDY29HQmJOWmlqUElIVHdJT21fWmJwaUtxeDd0VW9hSzgwOXBXR0JKcWRPM0hEZ0t3ekRSQjNKUno5R1haeU9oM3JNVjFYSDZYSzdRRi0zTWl3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzc1c2VtZm9oTnRoTnUzUHczSWJ4QlBMLU5DNG1nZDRKZ3p5VHlZVVM2RVF6YTV4dkZYd01HZ29adDlvdGJhWWxQaTZuNlRQWTRPZHRPZWhtT2dvMGEta3IzeS1xZ3hIUUVsNVVNb3hFNVZRc3RtOXFiaV9CTVI3S3JyWGE0VFU2N2UxTXpYZ0ZDY29HQmJOWmlqUElIVHdJT21fWmJwaUtxeDd0VW9hSzgwOXBXR0JKcWRPM0hEZ0t3ekRSQjNKUno5R1haeU9oM3JNVjFYSDZYSzdRRi0zTWl3?oc=5\" target=\"_blank\">WHO Global Evidence to ",
+   "published": "2026-11-24T10:03:22+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Health inequality monitoring atlas - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZjJVaXdHYmZWRW1EM2xkLVRpLUFIUkp0SE5fVlFCdks5VlJWYUdpX1J3Rks3Y3VFUGZnUGU3d0FqWEk0bVYyMkNFRUlFU1JaaDB4MWhoUzRvRVRJSVBHQ1VLMFpqSU5oN2NZd19SUC1sUTQtM2c?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZjJVaXdHYmZWRW1EM2xkLVRpLUFIUkp0SE5fVlFCdks5VlJWYUdpX1J3Rks3Y3VFUGZnUGU3d0FqWEk0bVYyMkNFRUlFU1JaaDB4MWhoUzRvRVRJSVBHQ1VLMFpqSU5oN2NZd19SUC1sUTQtM2c?oc=5\" target=\"_blank\">Health inequality monitoring atlas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-23T15:15:26+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (I): global Impacts, emerging risks and response - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbmZpLTNRSFBMNUJDb0RfU0dhZlJMbzlhVVdMTmJRTmk4cUREbUVNdy1xcGk5bXpwR3BTYTIzZmNvN0Vvbng1dEt1RmNhbnV0SVZPT2RmZXB3M1EtQnQxQ2oyWHVGakhpTkt3NlZsNU4ta3lLV280YUItUVFBV1REellQTlpiVzRrWlowNVpqekZNZ09IV1dURGRDbXFlSWNmZm1uTlNFVDFsSFo4d3NraUZOMGpJTUstMThoajhySUtfY0w2OHNYdmc5R2NkcTM3Rk1NQUZoOVBMMml3VU5OczBHaEFoRzZwb2lNcmZjTEc0QVRhMlpVUVRCNjdCbWlIYVh3dg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPbmZpLTNRSFBMNUJDb0RfU0dhZlJMbzlhVVdMTmJRTmk4cUREbUVNdy1xcGk5bXpwR3BTYTIzZmNvN0Vvbng1dEt1RmNhbnV0SVZPT2RmZXB3M1EtQnQxQ2oyWHVGakhpTkt3NlZsNU4ta3lLV280YUItUVFBV1REellQTlpiVzRrWlowNVpqekZNZ09IV1dURGRDbXFlSWNmZm1uTlNFVDFsSFo4d3NraUZOMGpJTUstMThoajhySUtfY0w2OHNYdmc5R2NkcTM3Rk1NQUZoOVBMMml3VU5OczBHaEFoRzZwb2lNcmZjTEc0QVRhMlpVUVRCNjdCbWlIYVh3dg",
+   "published": "2026-11-25T12:00:00+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "FAO/WHO training connects Codex Alimentarius, INFOSAN and IHR to strengthen responses to foodborne disease outbreaks across two regions - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTWdmbWwxZnkxQUZ3djRTZWczbWU4c1F2cGhOMzd3U1dRaEpwUnZONEE4bHMzejNFZl9fVnVpUjgwVDNYR1ZtbVFFcDAxalBaWGxRWlpGeE40dTh2S3ZjVGhVTmdEQmhzRTU0cDBXSk5ZWUJCZl9VdUgtcFBtdk9odERucE5BY3VLck5IdkVnTDhLdWNHRFYzYmoxaktiUk5HZmRqbXhGRjZBWmZwN0dIVm1xdW9JVkY5dzVuNVoxbnExUDRZbGlEZ3VOVF9xWlY3OGlKdk5ZakVhNkhhTVZMam5tb0dyX0g0TF9wUTR3VE12MXlCRUs3VzdkV3AxOGtLS3dlU19ldnA4QQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPTWdmbWwxZnkxQUZ3djRTZWczbWU4c1F2cGhOMzd3U1dRaEpwUnZONEE4bHMzejNFZl9fVnVpUjgwVDNYR1ZtbVFFcDAxalBaWGxRWlpGeE40dTh2S3ZjVGhVTmdEQmhzRTU0cDBXSk5ZWUJCZl9VdUgtcFBtdk9odERucE5BY3VLck5IdkVnTDhLdWNHRFYzYmoxaktiUk5HZmRqbXhGRjZBWmZwN0dIVm1xdW9JVkY5dzVuNVoxbnExUDRZbGlEZ3VOVF9xWlY3OGlKdk5ZakVhNkhhTVZMam5tb0dyX0g0TF9wUTR3VE12MXlCRUs3VzdkV3AxOGtLS3dlU1",
+   "published": "2026-11-26T12:29:38+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO mini-conference on making primary health care reforms happen: implementation of policies in practice - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSVI4TW1TQUN3UTF6bU1fbU1hS19BQlJHZFRFUnQ5TGlsSjU3ZW54NExvSlFpYV92RmlwT0RwdUxnUkRkdWtsSXd6a3JnWGpsNWR3T3lpWjV0VUpwczJUdnBldFd3dUhzMHZpNHZfUEJOajJDb2sza1NzVGE2bDdQYVZiX0pOTXMzUW1yZmpwd3I2X1l2eHpqMXI5ZnVSVmtXWXh2blJKY05tRjM5OVV6SmNwMm1TZ19kMkR4RVNPSHVRbUp0OXJ4b0lMaExZMXZzZ3BET1BKUFQ3WnpPNGIzSUItSERjaEhjMW9lVHA1M0NmYWI4ZzdrSVJOOGFxUVptNGlwZ3JEb19zd3p2dnc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOSVI4TW1TQUN3UTF6bU1fbU1hS19BQlJHZFRFUnQ5TGlsSjU3ZW54NExvSlFpYV92RmlwT0RwdUxnUkRkdWtsSXd6a3JnWGpsNWR3T3lpWjV0VUpwczJUdnBldFd3dUhzMHZpNHZfUEJOajJDb2sza1NzVGE2bDdQYVZiX0pOTXMzUW1yZmpwd3I2X1l2eHpqMXI5ZnVSVmtXWXh2blJKY05tRjM5OVV6SmNwMm1TZ19kMkR4RVNPSHVRbUp0OXJ4b0lMaExZMXZzZ3BET1BKUFQ3WnpPNGIzSUItSERjaEhjMW9lVHA1M0NmYWI4ZzdrSVJOOGFxUVptNGlwZ3",
+   "published": "2026-11-25T08:04:54+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "- World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IWTNMRHBFM0pNaDRPUVg0ZVlMbXc0bExJWFplakVJdG9vT0F2Q1RDZW9oN0xRZUZkSTd1b0ljZkM4WXhZZldsc2huWHlEM0M4dVdJNmpsYlhoYnB1SFRlRzlKX211UW5PYU4xWHloQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5IWTNMRHBFM0pNaDRPUVg0ZVlMbXc0bExJWFplakVJdG9vT0F2Q1RDZW9oN0xRZUZkSTd1b0ljZkM4WXhZZldsc2huWHlEM0M4dVdJNmpsYlhoYnB1SFRlRzlKX211UW5PYU4xWHloQQ?oc=5\" target=\"_blank\"></a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Health Organization (WHO)</font>",
+   "published": "2026-11-27T18:29:08+00:00"
+  },
+  {
+   "source": "WHO",
+   "side": "C",
+   "tier": "P1",
+   "title": "WHO and China’s National Institutes for Drug Control sign agreement to strengthen access to quality-assured in vitro diagnostics - World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS0szQkVLc19HMmNzX2xTUVRBMmF2US1fNnlXQVBEV0c2eDVqekJ2V05UMlhIN3QydHVtRmtKVHliVnJ4bW9jcXIzdTZuRDhLb2V0VUwxVFZ3ZDRiSFY4X0l6N2pqOFNmQ21XSlR5ZmZRU2FJYi1wVTRVTG9OOUdsc0luRjBtai1CLVNoNHp1RUFvN3d2RWxGOGUxTmVfSTh1RTBsWTZLN2ppOE05dXdfd1lpeUFMY0lrTGNVRi1hd0ZQeVlTd1U4V2lxZDVrTkxXdXJZaUNOQ0xtN3BvRE1GbGh3bUkySjRoNmxXRUhhTExqUEJWREdkdlluTTczUQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS0szQkVLc19HMmNzX2xTUVRBMmF2US1fNnlXQVBEV0c2eDVqekJ2V05UMlhIN3QydHVtRmtKVHliVnJ4bW9jcXIzdTZuRDhLb2V0VUwxVFZ3ZDRiSFY4X0l6N2pqOFNmQ21XSlR5ZmZRU2FJYi1wVTRVTG9OOUdsc0luRjBtai1CLVNoNHp1RUFvN3d2RWxGOGUxTmVfSTh1RTBsWTZLN2ppOE05dXdfd1lpeUFMY0lrTGNVRi1hd0ZQeVlTd1U4V2lxZDVrTkxXdXJZaUNOQ0xtN3BvRE1GbGh3bUkySjRoNmxXRUhhTExqUEJWREdkdlluTTczUQ?oc=5\" t",
+   "published": "2026-11-23T08:00:00+00:00"
+  },
+  {
    "source": "IAEA",
    "side": "C",
    "tier": "P0",
@@ -8644,24 +9337,6 @@
    "source": "UNSC",
    "side": "C",
    "tier": "P0",
-   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas) - UN News",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZGZaOXM5N1ItZENmcHQ4MS1VdDRvanNjaE5PU1B3WHlBMWMxeWQzMXhCUTJoQWpabWhnby1DMjRyU3lacHgwakw1M3lTYU8wYUdzY2RWNA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZGZaOXM5N1ItZENmcHQ4MS1VdDRvanNjaE5PU1B3WHlBMWMxeWQzMXhCUTJoQWpabWhnby1DMjRyU3lacHgwakw1M3lTYU8wYUdzY2RWNA?oc=5\" target=\"_blank\">Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
-   "published": "2026-11-28T16:08:10+00:00"
-  },
-  {
-   "source": "UNSC",
-   "side": "C",
-   "tier": "P0",
-   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll - UN News",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5\" target=\"_blank\">Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
-   "published": "2026-11-28T14:00:00+00:00"
-  },
-  {
-   "source": "UNSC",
-   "side": "C",
-   "tier": "P0",
    "title": "DAY 2 - The Third Session of the Open-Ended Intergovernmental Expert Working Group on Adequate Housing for All - UN Web TV",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5TFh2dU1NQmJycDVfMk5RNmlYT0ZQbUI0NmY2c2M0SDdyQ2FJN0JSelB3VXc1dVh6VzNNamotWEVVUTRaVkVCQkZxWmUzaFFBaXFqZGdOSQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5TFh2dU1NQmJycDVfMk5RNmlYT0ZQbUI0NmY2c2M0SDdyQ2FJN0JSelB3VXc1dVh6VzNNamotWEVVUTRaVkVCQkZxWmUzaFFBaXFqZGdOSQ?oc=5\" target=\"_blank\">DAY 2 - The Third Session of the Open-Ended Intergovernmental Expert Working Group on Adequate Housing for All</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Web TV</font>",
@@ -8819,6 +9494,24 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHpKZ1BfTnBaY2Y5SkpLNVBBdnpRclNQcjQ3eEdBNDI5QVBBNnNBT2pST3BzX2cwNFRrc2lmSWJIV25oUGQ4dE56TWt4bEczVEZpUnhFbWNiRkR3QmstRUdYSmdFUzBwbkJlNHYwd1pHdTRMVWdLYkVxOUJKSnNfV1RRNzVKakE2SldtNzFHdDM5YnZpclpvZ1Zfdm9JVGxkZDI0SWppNGhmLUxzZm1mSXptc3Y?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHpKZ1BfTnBaY2Y5SkpLNVBBdnpRclNQcjQ3eEdBNDI5QVBBNnNBT2pST3BzX2cwNFRrc2lmSWJIV25oUGQ4dE56TWt4bEczVEZpUnhFbWNiRkR3QmstRUdYSmdFUzBwbkJlNHYwd1pHdTRMVWdLYkVxOUJKSnNfV1RRNzVKakE2SldtNzFHdDM5YnZpclpvZ1Zfdm9JVGxkZDI0SWppNGhmLUxzZm1mSXptc3Y?oc=5\" target=\"_blank\">Secretary-General’s Peacebuilding Fund Eighth Advisory Group</a>&nbsp;&nbsp;<font co",
    "published": "2026-11-27T18:08:11+00:00"
+  },
+  {
+   "source": "UNSC",
+   "side": "C",
+   "tier": "P0",
+   "title": "Ambassadorial-level Meeting for the Anniversary of the Peacebuilding Architecture Review - UN Web TV",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VZldmVTJ0UVd6TzBMQk50RHJIcDFkQkZMaUZxelh4VlpzNnpqeUhQTUtXX0hLNjhLU2pMOTVRRElpN3EzYW5kMDY3aENzc1NLX0hCSVJ5NA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VZldmVTJ0UVd6TzBMQk50RHJIcDFkQkZMaUZxelh4VlpzNnpqeUhQTUtXX0hLNjhLU2pMOTVRRElpN3EzYW5kMDY3aENzc1NLX0hCSVJ5NA?oc=5\" target=\"_blank\">Ambassadorial-level Meeting for the Anniversary of the Peacebuilding Architecture Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Web TV</font>",
+   "published": "2026-11-26T21:30:19+00:00"
+  },
+  {
+   "source": "UNSC",
+   "side": "C",
+   "tier": "P0",
+   "title": "Ministerial Roundtable: Towards a Regional Water… - UN Web TV",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wcDRlZGxDWVRXTUw2ZWl5b3R5aVFjS1JoeEhHcVh1bERVQlNHbXNXaE1tNDZKd0Y5TWdfVFN2dzljQ0ppVjN0elg4YTRLOWhLeEJTRVVzUQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wcDRlZGxDWVRXTUw2ZWl5b3R5aVFjS1JoeEhHcVh1bERVQlNHbXNXaE1tNDZKd0Y5TWdfVFN2dzljQ0ppVjN0elg4YTRLOWhLeEJTRVVzUQ?oc=5\" target=\"_blank\">Ministerial Roundtable: Towards a Regional Water…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Web TV</font>",
+   "published": "2026-11-26T21:26:17+00:00"
   },
   {
    "source": "CME",
@@ -13576,6 +14269,15 @@
    "source": "NYT-World",
    "side": "C",
    "tier": "P2",
+   "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+   "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+   "desc": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+   "published": "2026-11-29T12:02:03+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "side": "C",
+   "tier": "P2",
    "title": "How Demand for Gold Is Fueling Tuberculosis",
    "link": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
    "desc": "Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.",
@@ -13661,15 +14363,6 @@
    "link": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
    "desc": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
    "published": "2026-11-27T13:33:49+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "side": "C",
-   "tier": "P2",
-   "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-   "link": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
-   "desc": "The fate of Lina Attalah and her news outlet, Mada Masr, in two court cases is seen as a test of whether the country’s independent press can survive.",
-   "published": "2026-11-28T00:21:34+00:00"
   },
   {
    "source": "BBC-World",
@@ -14233,6 +14926,15 @@
    "source": "VnExpress-EN",
    "side": "C",
    "tier": "P3",
+   "title": "These college majors have lowest unemployment rates in US",
+   "link": "https://e.vnexpress.net/news/news/education/these-college-majors-have-lowest-unemployment-rates-in-us-5148117.html",
+   "desc": "Education and agriculture graduates have the lowest unemployment rates in the U.S., though both fields come with certain trade-offs and risks, according to data compiled by Forbes.",
+   "published": "2026-11-29T12:00:00+00:00"
+  },
+  {
+   "source": "VnExpress-EN",
+   "side": "C",
+   "tier": "P3",
    "title": "Developer of Vietnam's largest airport Long Thanh ordered to vouch for every flawed work item",
    "link": "https://e.vnexpress.net/news/news/traffic/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-5150251.html",
    "desc": "Standing Deputy Prime Minister Pham Gia Tuc has told the Airports Corporation of Vietnam (ACV) to assess the quality of every Long Thanh International Airport work item with procedural errors and to ensure safety before the airport opens.",
@@ -14399,15 +15101,6 @@
    "link": "https://e.vnexpress.net/news/news/crime/drug-syndicate-used-malaysia-s-air-force-21-times-to-smuggle-three-tonnes-of-meth-minister-5149362.html",
    "desc": "A drug syndicate used Royal Malaysian Air Force (RMAF) assets 21 times to smuggle about three tonnes of methamphetamine worth RM156 million (US$37.9 million), Home Minister Saifuddin Nasution Ismail told Parliament on Thursday.",
    "published": "2026-11-27T02:28:06+00:00"
-  },
-  {
-   "source": "VnExpress-EN",
-   "side": "C",
-   "tier": "P3",
-   "title": "Vietnamese property tycoon who deceived 519 homebuyers gets suspended sentence",
-   "link": "https://e.vnexpress.net/news/news/crime/vietnamese-property-tycoon-who-deceived-519-homebuyers-gets-suspended-sentence-5149289.html",
-   "desc": "A Hanoi court handed Le Thanh Than, former chairman of property group Muong Thanh, a 30-month suspended sentence on Thursday for deceiving buyers of apartments built without legal status, citing his old age and his companies' social contributions.",
-   "published": "2026-11-26T09:41:36+00:00"
   },
   {
    "source": "Nature",
