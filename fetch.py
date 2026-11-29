@@ -17,6 +17,7 @@ import re
 import sys
 import urllib.request
 import urllib.error
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -88,6 +89,26 @@ def parse(xml):
     return [i for i in out if i["title"] and i["link"]]
 
 
+def parse_html(page, link_pat, base):
+    """HTML 列表页解析：按 link_pat 子串筛选文章链接，从 URL 提取 YYYYMMDD 日期。"""
+    out, seen = [], set()
+    for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        h = m.group(1)
+        if link_pat not in h:
+            continue
+        tx = re.sub(r"\s+", "", strip_tags(m.group(2)))
+        if len(tx) < 8:
+            continue
+        full = urllib.parse.urljoin(base, h)
+        if full in seen:
+            continue
+        seen.add(full)
+        dm = re.search(r"t(20\d{2})(\d{2})(\d{2})", h)
+        pub = f"{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else ""
+        out.append({"title": tx[:150], "link": full, "desc": "", "pub": pub})
+    return out
+
+
 def parse_time(s):
     if not s:
         return None
@@ -95,7 +116,8 @@ def parse_time(s):
         return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc)
     except Exception:
         pass
-    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S"):
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S",
+                "%Y-%m-%d", "%Y/%m/%d", "%Y年%m月%d日"):
         try:
             return dt.datetime.strptime(s, fmt).replace(tzinfo=dt.timezone.utc)
         except Exception:
@@ -119,7 +141,10 @@ def main():
         cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=int(f.get("hours", a.hours)))
         try:
             xml = fetch(f["url"])
-            parsed = parse(xml)
+            if f.get("type") == "html":
+                parsed = parse_html(xml, f.get("link_pat", ""), f.get("base") or f["url"])
+            else:
+                parsed = parse(xml)
         except Exception as e:
             stats.append({"source": f["name"], "ok": False, "err": str(e)[:80], "got": 0, "kept": 0})
             continue
