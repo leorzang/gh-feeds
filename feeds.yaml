@@ -35,7 +35,7 @@ feeds:
   - {name: RIKEN, url: "https://news.google.com/rss/search?q=site:riken.jp+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
   - {name: CERN, url: "https://news.google.com/rss/search?q=(site:home.cern+OR+site:cern.ch)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
   - {name: DARPA, url: "https://news.google.com/rss/search?q=site:darpa.mil+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
-  - {name: CMU-News, url: "https://news.google.com/rss/search?q=site:cmu.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3}
+  - {name: CMU-News, url: "https://news.google.com/rss/search?q=site:cmu.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3, nofilter: true}
   - {name: THE, url: "https://news.google.com/rss/search?q=site:timeshighereducation.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3}
   - {name: DoD-News, url: "https://news.google.com/rss/search?q=site:defense.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: Treasury, url: "https://news.google.com/rss/search?q=(site:treasury.gov+OR+OFAC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
