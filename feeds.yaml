@@ -102,6 +102,9 @@ feeds:
   - {name: Euronext, url: "https://news.google.com/rss/search?q=site:euronext.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3, hours: 168, nofilter: true}
   - {name: UNHCR, url: "https://news.google.com/rss/search?q=site:unhcr.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: WFP, url: "https://news.google.com/rss/search?q=site:wfp.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
+  # ===== 美国官方统计 RSS 直取（GH runner 海外，绕过国内403）=====
+  - {name: BLS-RSS, url: "https://www.bls.gov/feed/bls_latest.rss", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: Census-RSS, url: "https://www.census.gov/newsroom/press-releases.xml", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
   - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
