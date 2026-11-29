@@ -14,7 +14,7 @@ feeds:
   - {name: CBSNews,         url: "https://www.cbsnews.com/latest/rss/main",                        side: C, tier: P3}
   - {name: Fortune,         url: "https://fortune.com/feed/",                                      side: C, tier: P2}
   - {name: EE Times,        url: "https://www.eetimes.com/feed/",                                  side: C, tier: P2}
-  - {name: SemiEngineering, url: "https://semiengineering.com/feed/",                              side: C, tier: P2, nofilter: true}
+  - {name: SemiEngineering, url: "https://semiengineering.com/feed/",                              side: C, tier: P2, hours: 168, nofilter: true}
   - {name: TechCrunch,      url: "https://techcrunch.com/feed/",                                   side: C, tier: P3}
   - {name: ArsTechnica,     url: "https://feeds.arstechnica.com/arstechnica/index",                side: C, tier: P3}
   - {name: IEEE Spectrum,   url: "https://spectrum.ieee.org/feeds/feed.rss",                       side: C, tier: P2}
@@ -34,28 +34,28 @@ feeds:
   - {name: MaxPlanck, url: "https://news.google.com/rss/search?q=site:mpg.de+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
   - {name: RIKEN, url: "https://news.google.com/rss/search?q=site:riken.jp+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
   - {name: CERN, url: "https://news.google.com/rss/search?q=(site:home.cern+OR+site:cern.ch)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
-  - {name: DARPA, url: "https://news.google.com/rss/search?q=site:darpa.mil+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, nofilter: true}
+  - {name: DARPA, url: "https://news.google.com/rss/search?q=site:darpa.mil+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: CMU-News, url: "https://news.google.com/rss/search?q=site:cmu.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3}
   - {name: THE, url: "https://news.google.com/rss/search?q=site:timeshighereducation.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3}
-  - {name: DoD-News, url: "https://news.google.com/rss/search?q=site:defense.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, nofilter: true}
-  - {name: Treasury, url: "https://news.google.com/rss/search?q=(site:treasury.gov+OR+OFAC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, nofilter: true}
+  - {name: DoD-News, url: "https://news.google.com/rss/search?q=site:defense.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: Treasury, url: "https://news.google.com/rss/search?q=(site:treasury.gov+OR+OFAC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: METI-EN, url: "https://news.google.com/rss/search?q=site:meti.go.jp+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Congress, url: "https://news.google.com/rss/search?q=site:congress.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
   - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
   - {name: FT-Home,         url: "https://www.ft.com/rss/home",                                    side: C, tier: P1}
-  - {name: WSJ-World,       url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml",                    side: C, tier: P1, nofilter: true}
+  - {name: WSJ-World,       url: "https://news.google.com/rss/search?q=site:wsj.com+when:3d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1, hours: 168, nofilter: true}
   - {name: NikkeiAsia,      url: "https://asia.nikkei.com/rss/feed/nar",                           side: B, tier: P1}
   - {name: SCMP-Business,   url: "https://www.scmp.com/rss/92/feed",                               side: C, tier: P2}
   - {name: SCMP-Tech,       url: "https://www.scmp.com/rss/36/feed",                               side: C, tier: P2}
   - {name: 联合早报-中国,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",                   side: C, tier: P2}
-  - {name: 联合早报-财经,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E8%B4%A2%E7%BB%8F+OR+%E8%82%A1%E5%B8%82+OR+%E6%B1%87%E6%94%B9)+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",               side: C, tier: P2, nofilter: true}
+  - {name: 联合早报-财经,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E8%B4%A2%E7%BB%8F+OR+%E8%82%A1%E5%B8%82+OR+%E6%B1%87%E6%94%B9)+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",               side: C, tier: P2, hours: 168, nofilter: true}
   - {name: StraitsTimes-Biz,url: "https://www.straitstimes.com/news/business/rss.xml",             side: C, tier: P2}
   - {name: CNA-Asia,        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", side: C, tier: P2}
   - {name: JapanTimes,      url: "https://www.japantimes.co.jp/feed/",                             side: C, tier: P2}
   - {name: AlJazeera,       url: "https://www.aljazeera.com/xml/rss/all.xml",                      side: C, tier: P2}
-  - {name: PressTV,         url: "https://news.google.com/rss/search?q=site:presstv.ir+when:2d&hl=en-US&gl=US&ceid=US:en",                                side: B, tier: P2, nofilter: true}
+  - {name: PressTV,         url: "https://news.google.com/rss/search?q=site:presstv.ir+when:2d&hl=en-US&gl=US&ceid=US:en",                                side: B, tier: P2, hours: 168, nofilter: true}
   - {name: IRNA-EN,         url: "https://en.irna.ir/rss",                                         side: B, tier: P3}
   - {name: ArabNews,        url: "https://news.google.com/rss/search?q=site:arabnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",                               side: C, tier: P2}
   - {name: GulfNews,        url: "https://news.google.com/rss/search?q=site:gulfnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",                                       side: C, tier: P2}
@@ -63,7 +63,7 @@ feeds:
   - {name: KhaleejTimes,    url: "https://news.google.com/rss/search?q=site:khaleejtimes.com+when:2d&hl=en-US&gl=US&ceid=US:en",                               side: C, tier: P3}
   - {name: TheDiplomat,     url: "https://thediplomat.com/feed/",                                  side: C, tier: P2}
   - {name: AlMonitor,       url: "https://www.al-monitor.com/rss",                                 side: C, tier: P2}
-  - {name: MiddleEastEye,   url: "https://www.middleeasteye.net/rss",                              side: C, tier: P2, nofilter: true}
+  - {name: MiddleEastEye,   url: "https://www.middleeasteye.net/rss",                              side: C, tier: P2, hours: 168, nofilter: true}
   - {name: LeMonde-EN,      url: "https://www.lemonde.fr/en/rss/une.xml",                          side: C, tier: P2}
   - {name: Euronews-Biz,    url: "https://www.euronews.com/rss?level=theme&name=business",         side: C, tier: P3}
   - {name: EFE-EN,          url: "https://news.google.com/rss/search?q=site:efe.com+when:2d&hl=en-US&gl=US&ceid=US:en",                                       side: C, tier: P3}
@@ -96,7 +96,7 @@ feeds:
 
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
   - {name: HackerNews,       url: "https://news.ycombinator.com/rss",                              side: C, tier: P3}
-  - {name: ChemistryWorld,   url: "https://www.chemistryworld.com/rss",                            side: C, tier: P2, nofilter: true}
+  - {name: ChemistryWorld,   url: "https://www.chemistryworld.com/rss",                            side: C, tier: P2, hours: 168, nofilter: true}
   - {name: SciAmerican,      url: "https://news.google.com/rss/search?q=site:scientificamerican.com+when:7d&hl=en-US&gl=US&ceid=US:en",  side: C, tier: P2}
   - {name: EurekAlert,       url: "https://news.google.com/rss/search?q=site:eurekalert.org+when:7d&hl=en-US&gl=US&ceid=US:en",          side: C, tier: P2}
   - {name: CEN-ACS,          url: "https://news.google.com/rss/search?q=site:cen.acs.org+when:7d&hl=en-US&gl=US&ceid=US:en",             side: C, tier: P2}
