@@ -28,6 +28,20 @@ feeds:
   - {name: FT-FX,           url: "https://news.google.com/rss/search?q=site:ft.com+(yuan+OR+renminbi+OR+PBOC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: FXStreet,        url: "https://www.fxstreet.com/rss/news",                              side: C, tier: P2}
   - {name: Investing-Forex, url: "https://www.investing.com/rss/news_1.rss",                       side: C, tier: P3}
+  # ===== 科研/教育/政府专项（2026-11-29 新增：国内直连403/404，经中继抓）=====
+  - {name: Stanford-News, url: "https://news.google.com/rss/search?q=site:news.stanford.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: NIH-News, url: "https://news.google.com/rss/search?q=site:nih.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: ORNL-News, url: "https://news.google.com/rss/search?q=site:ornl.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: MaxPlanck, url: "https://news.google.com/rss/search?q=site:mpg.de+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: RIKEN, url: "https://news.google.com/rss/search?q=site:riken.jp+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: CERN, url: "https://news.google.com/rss/search?q=(site:home.cern+OR+site:cern.ch)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: DARPA, url: "https://news.google.com/rss/search?q=site:darpa.mil+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2}
+  - {name: CMU-News, url: "https://news.google.com/rss/search?q=site:cmu.edu+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3}
+  - {name: THE, url: "https://news.google.com/rss/search?q=site:timeshighereducation.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P3}
+  - {name: DoD-News, url: "https://news.google.com/rss/search?q=site:defense.gov+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0}
+  - {name: Treasury, url: "https://news.google.com/rss/search?q=(site:treasury.gov+OR+OFAC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0}
+  - {name: METI-EN, url: "https://news.google.com/rss/search?q=site:meti.go.jp+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
+  - {name: Congress, url: "https://news.google.com/rss/search?q=site:congress.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
   - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
