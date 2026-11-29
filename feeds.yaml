@@ -22,8 +22,14 @@ feeds:
   - {name: ScienceDaily,    url: "https://www.sciencedaily.com/rss/top/science.xml",               side: C, tier: P3}
 
   # ===== 境内不可达，靠 Actions 境外 runner 抓 =====
+  # ===== 汇率/外汇专项（2026-11-29 新增：72源里无 FX 专项，人民币报道靠关键词漏抓）=====
+  - {name: Reuters-FX,      url: "https://news.google.com/rss/search?q=site:reuters.com+(yuan+OR+PBOC+OR+%22People%27s+Bank+of+China%22)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
+  - {name: Bloomberg-FX,    url: "https://news.google.com/rss/search?q=site:bloomberg.com+(yuan+OR+PBOC+OR+renminbi)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
+  - {name: FT-FX,           url: "https://news.google.com/rss/search?q=site:ft.com+(yuan+OR+renminbi+OR+PBOC)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
+  - {name: FXStreet,        url: "https://www.fxstreet.com/rss/news",                              side: C, tier: P2}
+  - {name: Investing-Forex, url: "https://www.investing.com/rss/news_1.rss",                       side: C, tier: P3}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
-  - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                 side: C, tier: P1}
+  - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
   - {name: FT-Home,         url: "https://www.ft.com/rss/home",                                    side: C, tier: P1}
   - {name: WSJ-World,       url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml",                    side: C, tier: P1}
@@ -31,7 +37,7 @@ feeds:
   - {name: SCMP-Business,   url: "https://www.scmp.com/rss/92/feed",                               side: C, tier: P2}
   - {name: SCMP-Tech,       url: "https://www.scmp.com/rss/36/feed",                               side: C, tier: P2}
   - {name: 联合早报-中国,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",                   side: C, tier: P2}
-  - {name: 联合早报-财经,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",               side: C, tier: P2}
+  - {name: 联合早报-财经,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E8%B4%A2%E7%BB%8F+OR+%E8%82%A1%E5%B8%82+OR+%E6%B1%87%E6%94%B9)+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",               side: C, tier: P2}
   - {name: StraitsTimes-Biz,url: "https://www.straitstimes.com/news/business/rss.xml",             side: C, tier: P2}
   - {name: CNA-Asia,        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", side: C, tier: P2}
   - {name: JapanTimes,      url: "https://www.japantimes.co.jp/feed/",                             side: C, tier: P2}
@@ -54,7 +60,7 @@ feeds:
   - {name: NYT-World,       url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",            side: C, tier: P2}
   - {name: BBC-World,       url: "https://feeds.bbci.co.uk/news/world/rss.xml",                      side: C, tier: P2}
   - {name: Guardian-World,  url: "https://www.theguardian.com/world/rss",                            side: C, tier: P2}
-  - {name: FocusTaiwan,     url: "https://focustaiwan.tw/rss",                                       side: C, tier: P2}
+  - {name: FocusTaiwan,     url: "https://news.google.com/rss/search?q=site:focustaiwan.tw+when:2d&hl=en-US&gl=US&ceid=US:en",                                       side: C, tier: P2}
   - {name: BangkokPost,     url: "https://www.bangkokpost.com/rss/data/topstories.xml",              side: C, tier: P3}
   - {name: VnExpress-EN,    url: "https://e.vnexpress.net/rss/news.rss",                             side: C, tier: P3}
 
