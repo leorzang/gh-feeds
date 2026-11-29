@@ -113,10 +113,10 @@ def main():
     a = ap.parse_args()
 
     feeds = load_feeds(a.feeds)
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=int(f.get("hours", a.hours)))
     items, stats, seen = [], [], set()
 
     for f in feeds:
+        cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=int(f.get("hours", a.hours)))
         try:
             xml = fetch(f["url"])
             parsed = parse(xml)
