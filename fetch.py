@@ -26,7 +26,11 @@ TOPICS = ["China", "Taiwan", "Iran", "tariff", "Ukraine", "Russia", "Middle East
           "semiconductor", "chip", "trade", "sanction", "Hormuz", "quantum", "battery",
           "robot", "lithography", "rare earth", "AI", "Fed", "rate", "oil", "gold",
           "台湾", "中美", "关税", "芯片", "半导体", "伊朗", "乌克兰", "俄罗斯", "台海",
-          "量子", "电池", "机器人", "光刻", "稀土", "新能源", "算力"]
+          "量子", "电池", "机器人", "光刻", "稀土", "新能源", "算力",
+          # 汇率/外汇专项（2026-11-29 补：此前无 FX 关键词，人民币相关报道被静默丢弃）
+          "yuan", "renminbi", "CNY", "CNH", "PBOC", "People's Bank", "forex",
+          "currency", "dollar index", "exchange rate", "capital flow",
+          "人民币", "汇率", "中间价", "结汇", "外汇", "美元指数", "资本流动"]
 
 
 def load_feeds(path):
