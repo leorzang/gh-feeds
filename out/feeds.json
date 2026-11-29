@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T23:20:22.641151+00:00",
+ "generated_at": "2026-11-29T00:56:14.882895+00:00",
  "feeds": 72,
- "items": 851,
+ "items": 849,
  "stats": [
   {
    "source": "TASS英文",
@@ -56,7 +56,7 @@
    "source": "韩联社英文",
    "ok": true,
    "err": "",
-   "got": 94,
+   "got": 95,
    "kept": 20
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "err": "",
    "got": 30,
-   "kept": 14
+   "kept": 13
   },
   {
    "source": "Fortune",
@@ -127,7 +127,7 @@
    "ok": true,
    "err": "",
    "got": 60,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "Reuters-World",
@@ -147,8 +147,8 @@
    "source": "Bloomberg-Markets",
    "ok": true,
    "err": "",
-   "got": 11,
-   "kept": 4
+   "got": 13,
+   "kept": 5
   },
   {
    "source": "FT-Home",
@@ -197,13 +197,13 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 17
+   "kept": 20
   },
   {
    "source": "StraitsTimes-Biz",
    "ok": true,
    "err": "",
-   "got": 32,
+   "got": 31,
    "kept": 20
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "err": "",
    "got": 20,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "JapanTimes",
@@ -225,7 +225,7 @@
    "ok": true,
    "err": "",
    "got": 25,
-   "kept": 13
+   "kept": 11
   },
   {
    "source": "PressTV",
@@ -281,7 +281,7 @@
    "ok": true,
    "err": "",
    "got": 20,
-   "kept": 17
+   "kept": 18
   },
   {
    "source": "MiddleEastEye",
@@ -308,15 +308,15 @@
    "source": "EFE-EN",
    "ok": true,
    "err": "",
-   "got": 10,
-   "kept": 4
+   "got": 11,
+   "kept": 5
   },
   {
    "source": "EconomicTimes",
    "ok": true,
    "err": "",
    "got": 52,
-   "kept": 16
+   "kept": 15
   },
   {
    "source": "NYT-World",
@@ -470,7 +470,7 @@
    "ok": true,
    "err": "",
    "got": 30,
-   "kept": 4
+   "kept": 6
   },
   {
    "source": "ChemistryWorld",
@@ -491,13 +491,13 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 14
+   "kept": 10
   },
   {
    "source": "CEN-ACS",
    "ok": true,
    "err": "",
-   "got": 74,
+   "got": 67,
    "kept": 2
   },
   {
@@ -505,10 +505,19 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 16
+   "kept": 14
   }
  ],
  "data": [
+  {
+   "source": "TASS英文",
+   "side": "B",
+   "tier": "P1",
+   "title": "Bushehr NPP’s Unit 1 reconnected to Iran’s power grid after refuelling",
+   "link": "https://tass.com/world/2226475",
+   "desc": "Technical inspections, repairs, and equipment servicing are also carried out annually during refueling to boost operational efficiency",
+   "published": "2026-11-28T22:40:00+00:00"
+  },
   {
    "source": "TASS英文",
    "side": "B",
@@ -681,13 +690,22 @@
    "published": "2026-11-28T13:02:27+00:00"
   },
   {
-   "source": "TASS英文",
+   "source": "俄卫星中文",
    "side": "B",
    "tier": "P1",
-   "title": "Pirates seize cargo ship in Gulf of Aden",
-   "link": "https://tass.com/emergencies/2226403",
-   "desc": "The crew members took shelter in a secure compartment, and no injuries have been reported",
-   "published": "2026-11-28T12:42:40+00:00"
+   "title": "伊朗可能在针对美国的军事行动中使用“星链”",
+   "link": "https://sputniknews.cn/20261129/1074392592.html",
+   "desc": "据西方媒体报道，伊朗据称在针对美国的军事行动中使用了“星链”卫星系统。",
+   "published": "2026-11-29T00:47:21+00:00"
+  },
+  {
+   "source": "俄卫星中文",
+   "side": "B",
+   "tier": "P1",
+   "title": "美总统特使将在参议院委员会首次就乌克兰问题作简报",
+   "link": "https://sputniknews.cn/20261129/1074392463.html",
+   "desc": "俄罗斯卫星通讯社华盛顿11月29日电 美国总统特使史蒂夫· 威特科夫将于12月1日首次在美国参议院外交关系委员会举行关于乌克兰问题的闭门简报会。",
+   "published": "2026-11-28T23:52:10+00:00"
   },
   {
    "source": "俄卫星中文",
@@ -702,9 +720,9 @@
    "source": "俄卫星中文",
    "side": "B",
    "tier": "P1",
-   "title": "台湾地区民众投票取消无核岛屿政策",
+   "title": "台湾地区民众投票支持恢复使用核能‌",
    "link": "https://sputniknews.cn/20261129/1074392264.html",
-   "desc": "台湾地区中央选举委员会公布的数据显示，台湾地区民众支持举行取消岛上禁止使用核能的无核岛屿政策的全民公投。",
+   "desc": "台湾地区中央选举委员会公布的数据显示，民众在公投中支持恢复使用核能‌。",
    "published": "2026-11-28T17:45:12+00:00"
   },
   {
@@ -729,9 +747,9 @@
    "source": "俄卫星中文",
    "side": "B",
    "tier": "P1",
-   "title": "乌兹别克斯坦参议院批准一项在发生军事威胁情况时进行动员的法律",
+   "title": "乌兹别克斯坦参议院批准关于在发生军事威胁时进行动员的法律",
    "link": "https://sputniknews.cn/20261129/1074392144.html",
-   "desc": "乌兹别克斯坦议会最高议院对俄罗斯卫星通讯社表示，乌兹别克斯坦参议院在全体会议上批准了《动员准备与动员法》，这是第一部法规定国家、经济和民众应对潜在军事威胁的准备措施的法律。",
+   "desc": "乌兹别克斯坦议会（最高会议）参议院向俄罗斯卫星通讯社表示，参议院全体会议批准了《动员准备与动员法》，这是第一部规定国家、经济部门和民众如何应对潜在军事威胁的法律。",
    "published": "2026-11-28T16:42:29+00:00"
   },
   {
@@ -850,24 +868,6 @@
    "link": "https://sputniknews.cn/20261128/1074390014.html",
    "desc": "俄罗斯卫星通讯社伦敦11月28日电 英国海事贸易行动中心表示，身份不明的武装人员在也门巴尔哈夫附近劫持了一艘货船。",
    "published": "2026-11-28T11:42:00+00:00"
-  },
-  {
-   "source": "俄卫星中文",
-   "side": "B",
-   "tier": "P1",
-   "title": "德国批准2027年预算 将拨出约120亿欧元用于援乌",
-   "link": "https://sputniknews.cn/20261128/1074389896.html",
-   "desc": "俄罗斯卫星通讯社柏林11月28日电 据德国广播电台Deutschlandfunk报道，德国联邦议院已批准2027年联邦预算，其中116亿欧元将用于援助乌克兰。",
-   "published": "2026-11-28T11:08:44+00:00"
-  },
-  {
-   "source": "俄卫星中文",
-   "side": "B",
-   "tier": "P1",
-   "title": "利比亚外交部：利方将要求乌克兰对袭击班加西港造成的损失作出赔偿",
-   "link": "https://sputniknews.cn/20261128/1074389770.html",
-   "desc": "俄罗斯卫星通讯社班加西11月28日电 利比亚东部政府外交部长阿卜杜勒哈迪·哈维吉向卫星通讯社表示，利比亚将就班加西港遇袭一事向乌克兰索要赔偿。",
-   "published": "2026-11-28T10:45:00+00:00"
   },
   {
    "source": "Haaretz",
@@ -1080,19 +1080,19 @@
    "source": "JerusalemPost",
    "side": "B",
    "tier": "P3",
-   "title": "Foreign ministers from eight countries urge Palestinian Authority to hold elections by early 2027",
-   "link": "https://www.jpost.com/middle-east/article-916397",
-   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3064,w_4596/738102' alt='Palestinian President Mahmoud Abbas speaks during the foundation stone ceremony of the Innovation and Excellence Compound in the West Bank city of Ramallah on September 9, 2026; illustrative (photo credit: Zain JAAFAR / AFP via Getty Images)' title='Palestinian Pres",
-   "published": "2026-11-28T22:14:15+00:00"
+   "title": "Israel Police chief Danny Levy to attend Interpol assembly despite Ben-Gvir’s objections",
+   "link": "https://www.jpost.com/israel-news/article-916406",
+   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4774,w_7158/723383' alt='Police Chief Daniel Levy seen at Damascus Gate in Jerusalem's Old City during Jerusalem Day. May 14, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)' title='Police Chief Daniel Levy seen at Damascus Gate in Jerusalem's Old City during Jerusalem Day. May 14, 2026. (phot",
+   "published": "2026-11-29T02:04:03+00:00"
   },
   {
    "source": "JerusalemPost",
    "side": "B",
    "tier": "P3",
-   "title": "Israel built the Iron Dome - now, it needs to build its own AI - opinion",
-   "link": "https://www.jpost.com/opinion/article-916185",
-   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2658,w_4472/726655' alt='An illustrative image of the Israeli flag covered in computer pieces and the words \"Artificial Intelligence.\" (photo credit: SHUTTERSTOCK)' title='An illustrative image of the Israeli flag covered in computer pieces and the words \"Artificial Intelligence.\" (photo cr",
-   "published": "2026-11-28T22:02:20+00:00"
+   "title": "Russian-Palestinian dual citizen killed in IDF strike on Khan Yunis hospital, says TASS - report",
+   "link": "https://www.jpost.com/international/article-916405",
+   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3655,w_5500/746371' alt='A Palestinian man inspects damage inside a building at Nasser Hospital following an Israeli airstrike in Khan Yunis, in the southern Gaza Strip, November 12, 2026. (photo credit: REUTERS/Ramadan Abed)' title='A Palestinian man inspects damage inside a building at Na",
+   "published": "2026-11-29T01:33:42+00:00"
   },
   {
    "source": "JerusalemPost",
@@ -1161,19 +1161,10 @@
    "source": "JerusalemPost",
    "side": "B",
    "tier": "P3",
-   "title": "First Arab-Jewish tennis doubles tournament debuts in Haifa, promoting unity through sports",
-   "link": "https://www.jpost.com/israel-news/sports/article-916400",
-   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1036,w_1554/748307' alt='The inaugural Tennis Together Doubles Open, organized by the Freddie Krivine Initiative, concluded on Saturday at the Israel Tennis Center in Haifa. (photo credit: Courtesy Freddie Krivine Initiative)' title='The inaugural Tennis Together Doubles Open, organized by ",
-   "published": "2026-11-28T22:49:39+00:00"
-  },
-  {
-   "source": "JerusalemPost",
-   "side": "B",
-   "tier": "P3",
-   "title": "How Israel can balance a final US aid pact with domestic weapons independence - opinion",
-   "link": "https://www.jpost.com/opinion/article-916403",
-   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2009,w_3013/746712' alt='Israel’s procurement of American-made aircraft and weapons systems channels US military assistance back into the American defense industry, supporting manufacturing and technological development. (photo credit: Leon Neal/Getty Images)' title='Israel’s procurement of",
-   "published": "2026-11-28T23:58:03+00:00"
+   "title": "We cannot understand our Jewish identity without knowing Tanach - opinion",
+   "link": "https://www.jpost.com/opinion/article-916091",
+   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5220,w_7830/742572' alt='Jewish yeshiva students study at the Kamenitz Yeshiva, in Jerusalem on August 19, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)' title='Jewish yeshiva students study at the Kamenitz Yeshiva, in Jerusalem on August 19, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)' /><",
+   "published": "2026-11-29T00:56:20+00:00"
   },
   {
    "source": "JerusalemPost",
@@ -1183,6 +1174,15 @@
    "link": "https://www.jpost.com/american-politics/article-916380",
    "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3333,w_5000/748288' alt='Former U.S. Secretary of State Mike Pompeo speaks during an event at the Italian Institute for International Studies (ISPI), as he marks the publication of the Italian edition of his memoir, \"Never Give an Inch: Fighting for the America I Love.\" on February 09, 2026",
    "published": "2026-11-28T14:36:01+00:00"
+  },
+  {
+   "source": "JerusalemPost",
+   "side": "B",
+   "tier": "P3",
+   "title": "How Israel can balance a final US aid pact with domestic weapons independence - opinion",
+   "link": "https://www.jpost.com/opinion/article-916403",
+   "desc": "<img align='right' src='https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2009,w_3013/746712' alt='Israel’s procurement of American-made aircraft and weapons systems channels US military assistance back into the American defense industry, supporting manufacturing and technological development. (photo credit: Leon Neal/Getty Images)' title='Israel’s procurement of",
+   "published": "2026-11-28T23:58:03+00:00"
   },
   {
    "source": "DefenseNews",
@@ -1845,15 +1845,6 @@
    "source": "CBSNews",
    "side": "C",
    "tier": "P3",
-   "title": "Los Angeles hit by 5.0 magnitude earthquake",
-   "link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
-   "desc": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
-   "published": "2026-11-28T23:05:57+00:00"
-  },
-  {
-   "source": "CBSNews",
-   "side": "C",
-   "tier": "P3",
    "title": "Saudi and Houthi forces continue to trade strikes",
    "link": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
    "desc": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
@@ -1908,15 +1899,6 @@
    "source": "CBSNews",
    "side": "C",
    "tier": "P3",
-   "title": "Building community with board games",
-   "link": "https://www.cbsnews.com/video/building-community-with-board-games/",
-   "desc": "Loneliness rates are up among U.S. adults. In Denver, a board game social group is working to build friendships and bring a community together.",
-   "published": "2026-11-28T16:52:29+00:00"
-  },
-  {
-   "source": "CBSNews",
-   "side": "C",
-   "tier": "P3",
    "title": "Inside a police operation cracking down on train robberies",
    "link": "https://www.cbsnews.com/video/inside-a-police-operation-cracking-down-on-train-robberies/",
    "desc": "Federal law enforcement is cracking down on train heists. Ash-har Quraishi has more.",
@@ -1944,6 +1926,15 @@
    "source": "CBSNews",
    "side": "C",
    "tier": "P3",
+   "title": "College student finds golf ball-sized brain tumor: \"There's no way\"",
+   "link": "https://www.cbsnews.com/news/brain-tumor-cleveland-clinic-university-of-pittsburgh-panthers/",
+   "desc": "A scan of Niko Pitinii's heart, lungs and stomach found a rare brain tumor.",
+   "published": "2026-11-28T13:00:08+00:00"
+  },
+  {
+   "source": "CBSNews",
+   "side": "C",
+   "tier": "P3",
    "title": "U.S. Air Force cloud platform breached by hackers, report says",
    "link": "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/",
    "desc": "The alleged incident follows a series of breaches and outages that have been reported at federal agencies this month.",
@@ -1966,6 +1957,15 @@
    "link": "https://www.cbsnews.com/news/allstate-roiled-tech-outage-thanksgiving-week/",
    "desc": "The insurer's systems are out of commission during the busiest road travel period of the year, leaving customers unable to access roadside assistance.",
    "published": "2026-11-27T15:06:52+00:00"
+  },
+  {
+   "source": "Fortune",
+   "side": "C",
+   "tier": "P2",
+   "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
+   "link": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+   "desc": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the movement that helped create it.",
+   "published": "2026-11-28T15:00:00+00:00"
   },
   {
    "source": "Fortune",
@@ -2011,15 +2011,6 @@
    "link": "https://fortune.com/2026/11/28/housing-market-outlook-zillow-30-year-fixed-mortgage-rates-7-percent-mid-2027/",
    "desc": "\"However, a slowdown elsewhere in the economy or faster progress on inflation would pull mortgage rates down sooner,\"",
    "published": "2026-11-28T16:27:15+00:00"
-  },
-  {
-   "source": "Fortune",
-   "side": "C",
-   "tier": "P2",
-   "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
-   "link": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
-   "desc": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the movement that helped create it.",
-   "published": "2026-11-28T15:00:00+00:00"
   },
   {
    "source": "Fortune",
@@ -2601,19 +2592,28 @@
    "source": "ScienceDaily",
    "side": "C",
    "tier": "P3",
-   "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-   "desc": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain",
-   "published": "2026-11-24T23:31:52+00:00"
-  },
-  {
-   "source": "ScienceDaily",
-   "side": "C",
-   "tier": "P3",
    "title": "Einstein’s 120-year-old theory may be missing something big about the Big Bang",
    "link": "https://www.sciencedaily.com/releases/2026/11/261121221119.htm",
    "desc": "A surprising discovery by MIT and UC Santa Barbara physicists reveals that Einstein’s famous theory of particle motion misses something important when particles travel near the speed of light. Their new calculations show that heavy quarks moving through an ultra-hot plasma experience rare but unusually powerful jolts that Einstein’s traditional model cannot fully explain.",
    "published": "2026-11-25T01:35:04+00:00"
+  },
+  {
+   "source": "Reuters-World",
+   "side": "C",
+   "tier": "P1",
+   "title": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5\" target=\"_blank\">Iran urges Iraq to reject US interference in cross-border trade</a>&nbsp;&nbsp;<font colo",
+   "published": "2026-11-28T19:33:26+00:00"
+  },
+  {
+   "source": "Reuters-World",
+   "side": "C",
+   "tier": "P1",
+   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5\" target=\"_blank\">Saudi Arabia intercepts missiles as Houthis claim attac",
+   "published": "2026-11-28T22:43:55+00:00"
   },
   {
    "source": "Reuters-World",
@@ -2646,15 +2646,6 @@
    "source": "Reuters-World",
    "side": "C",
    "tier": "P1",
-   "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5\" target=\"_blank\">Myanmar military airstrike on village school kil",
-   "published": "2026-11-28T12:31:09+00:00"
-  },
-  {
-   "source": "Reuters-World",
-   "side": "C",
-   "tier": "P1",
    "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5\" target=\"_blank\">Iran rial hits record low near 3 million per dollar as inflation, sanctions",
@@ -2673,19 +2664,19 @@
    "source": "Reuters-World",
    "side": "C",
    "tier": "P1",
-   "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5\" target=\"_blank\">Iran's flogging of singer was warning from anxious hardliners, insiders say",
-   "published": "2026-11-28T07:14:00+00:00"
+   "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5\" target=\"_blank\">Myanmar military airstrike on village school kil",
+   "published": "2026-11-28T12:31:09+00:00"
   },
   {
    "source": "Reuters-World",
    "side": "C",
    "tier": "P1",
-   "title": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5\" target=\"_blank\">Iran urges Iraq to reject US interference in cross-border trade</a>&nbsp;&nbsp;<font colo",
-   "published": "2026-11-28T19:33:26+00:00"
+   "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5\" target=\"_blank\">Iran's flogging of singer was warning from anxious hardliners, insiders say",
+   "published": "2026-11-28T07:14:00+00:00"
   },
   {
    "source": "Reuters-World",
@@ -2718,19 +2709,19 @@
    "source": "Reuters-World",
    "side": "C",
    "tier": "P1",
-   "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5\" target=\"_blank\">Ukraine's attack on Russian ship in Libya was not coordinate",
-   "published": "2026-11-28T09:38:10+00:00"
+   "title": "Ruling party makes gains in Taiwan local elections watched by China - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5\" target=\"_blank\">Ruling party makes gains in Taiwan local elections watched by China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+   "published": "2026-11-28T00:01:00+00:00"
   },
   {
    "source": "Reuters-World",
    "side": "C",
    "tier": "P1",
-   "title": "Ruling party makes gains in Taiwan local elections watched by China - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5\" target=\"_blank\">Ruling party makes gains in Taiwan local elections watched by China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "published": "2026-11-28T00:01:00+00:00"
+   "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5\" target=\"_blank\">Ukraine's attack on Russian ship in Libya was not coordinate",
+   "published": "2026-11-28T09:38:10+00:00"
   },
   {
    "source": "Reuters-World",
@@ -2787,7 +2778,7 @@
    "published": "2026-11-28T18:49:20+00:00"
   },
   {
-   "source": "Reuters-World",
+   "source": "Reuters-Business",
    "side": "C",
    "tier": "P1",
    "title": "Spain's Sanchez insists he will defy polls as election campaign wraps up - Reuters",
@@ -2803,24 +2794,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFZ5amdzZG00RTRadGk1NlNDb0JFeTNseGJid3dwNWtNTFBvaVQ1LVdnSUs1Rkk3Uy1tTlNDVVBmMkRkV1QxU3lGcHR2ZzU0bG9PMlM4OXphZHpVVVBXNS14WnRNX2xsWEZrSXV4TjRHUlZFWUlEYldEY1NFZlRqa2xjNUE2T0l5cWJ3MTU4aGo3Qk91WVcwdHdtZWdkTEZ2bWdnUGxrVHdOYmZ4ZDVMOGtWc2U5S2ZuM1FjRQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFZ5amdzZG00RTRadGk1NlNDb0JFeTNseGJid3dwNWtNTFBvaVQ1LVdnSUs1Rkk3Uy1tTlNDVVBmMkRkV1QxU3lGcHR2ZzU0bG9PMlM4OXphZHpVVVBXNS14WnRNX2xsWEZrSXV4TjRHUlZFWUlEYldEY1NFZlRqa2xjNUE2T0l5cWJ3MTU4aGo3Qk91WVcwdHdtZWdkTEZ2bWdnUGxrVHdOYmZ4ZDVMOGtWc2U5S2ZuM1FjRQ?oc=5\" target=\"_blank\">Norse Atlantic files for bankruptcy, halts flights as Iran war drives up ",
    "published": "2026-11-27T07:39:00+00:00"
-  },
-  {
-   "source": "Reuters-Business",
-   "side": "C",
-   "tier": "P1",
-   "title": "Russia says it downed 1,246 Ukrainian drones overnight - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5\" target=\"_blank\">Russia says it downed 1,246 Ukrainian drones overnight</a>&nbsp;&nbsp;<font colo",
-   "published": "2026-11-28T07:25:00+00:00"
-  },
-  {
-   "source": "Reuters-Business",
-   "side": "C",
-   "tier": "P1",
-   "title": "Alcaraz and Jodar fire Spain into Davis Cup final - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2dBZWhNa3FkR0xpZWpOV1BnUGpjT1lzWm9uTlJ1eE42OXJhVHVTLTVMZlRYNkpTcGd6ZHZfUjRFMzVTdGRMNFFjcENzZW1qUXBsOEVDSHEzOGNTZWFldTRERzVpYWZrTTI2WF8wcGMzMUJQQjdRMXVkeDVLWnhDcllKcGZ5elhqUlE5TWhOeHAyY2JNQlNkRGlIN015ZjY0Tm1sbE1R?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2dBZWhNa3FkR0xpZWpOV1BnUGpjT1lzWm9uTlJ1eE42OXJhVHVTLTVMZlRYNkpTcGd6ZHZfUjRFMzVTdGRMNFFjcENzZW1qUXBsOEVDSHEzOGNTZWFldTRERzVpYWZrTTI2WF8wcGMzMUJQQjdRMXVkeDVLWnhDcllKcGZ5elhqUlE5TWhOeHAyY2JNQlNkRGlIN015ZjY0Tm1sbE1R?oc=5\" target=\"_blank\">Alcaraz and Jodar fire Spain into Davis Cup final</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "published": "2026-11-28T18:00:58+00:00"
   },
   {
    "source": "Reuters-Business",
@@ -2862,6 +2835,24 @@
    "source": "Reuters-Business",
    "side": "C",
    "tier": "P1",
+   "title": "Russia says it downed 1,246 Ukrainian drones overnight - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5\" target=\"_blank\">Russia says it downed 1,246 Ukrainian drones overnight</a>&nbsp;&nbsp;<font colo",
+   "published": "2026-11-28T07:25:00+00:00"
+  },
+  {
+   "source": "Reuters-Business",
+   "side": "C",
+   "tier": "P1",
+   "title": "Alcaraz and Jodar fire Spain into Davis Cup final - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2dBZWhNa3FkR0xpZWpOV1BnUGpjT1lzWm9uTlJ1eE42OXJhVHVTLTVMZlRYNkpTcGd6ZHZfUjRFMzVTdGRMNFFjcENzZW1qUXBsOEVDSHEzOGNTZWFldTRERzVpYWZrTTI2WF8wcGMzMUJQQjdRMXVkeDVLWnhDcllKcGZ5elhqUlE5TWhOeHAyY2JNQlNkRGlIN015ZjY0Tm1sbE1R?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2dBZWhNa3FkR0xpZWpOV1BnUGpjT1lzWm9uTlJ1eE42OXJhVHVTLTVMZlRYNkpTcGd6ZHZfUjRFMzVTdGRMNFFjcENzZW1qUXBsOEVDSHEzOGNTZWFldTRERzVpYWZrTTI2WF8wcGMzMUJQQjdRMXVkeDVLWnhDcllKcGZ5elhqUlE5TWhOeHAyY2JNQlNkRGlIN015ZjY0Tm1sbE1R?oc=5\" target=\"_blank\">Alcaraz and Jodar fire Spain into Davis Cup final</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+   "published": "2026-11-28T18:00:58+00:00"
+  },
+  {
+   "source": "Reuters-Business",
+   "side": "C",
+   "tier": "P1",
    "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5\" target=\"_blank\">Bukele wins fans but few results a month into El Salvador's deployment to",
@@ -2889,10 +2880,28 @@
    "source": "Reuters-Business",
    "side": "C",
    "tier": "P1",
+   "title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5\" target=\"_blank\">Weather, supply uncertainties may accelerate India inflation, report says</",
+   "published": "2026-11-28T09:05:43+00:00"
+  },
+  {
+   "source": "Reuters-Business",
+   "side": "C",
+   "tier": "P1",
    "title": "Spanish airline Plus Ultra to lay off entire workforce, union says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjdmUEhLOU5mc1d3Ylg3T1EydW5ndjFTSWFUQTN1T0ktVzM4RDhJMnFDeU9XaFQyQmtYVFpnbFNOd3Z5ai1aUmVrS0ttd09rSmN1cU16LUtkbnNzX1pkSlAzaHNaNENpV3lWWFBHc0E3YUhsejlkWHhoY0xYSFlGcVFzdEtleW51dkdubTNUcFlHci1HTDNieGZXeEp2NU1ESEVwbzlxWjF2aTlQV25ZdENiX0xBUQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjdmUEhLOU5mc1d3Ylg3T1EydW5ndjFTSWFUQTN1T0ktVzM4RDhJMnFDeU9XaFQyQmtYVFpnbFNOd3Z5ai1aUmVrS0ttd09rSmN1cU16LUtkbnNzX1pkSlAzaHNaNENpV3lWWFBHc0E3YUhsejlkWHhoY0xYSFlGcVFzdEtleW51dkdubTNUcFlHci1HTDNieGZXeEp2NU1ESEVwbzlxWjF2aTlQV25ZdENiX0xBUQ?oc=5\" target=\"_blank\">Spanish airline Plus Ultra to lay off entire workforce, union says</a>&nbsp;&nbsp",
    "published": "2026-11-27T14:16:08+00:00"
+  },
+  {
+   "source": "Reuters-Business",
+   "side": "C",
+   "tier": "P1",
+   "title": "Former government chief of China's Guangxi sentenced to death with reprieve over graft - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXpEaENJRlIwSHl4dEZuT0pwQTVreDduek1JSVNKVTB4UkJFMDZUZFBtQUYtYVlHYVZSdklGNXNsbU1vWHc3cS02NkFGSnlSa3Z4a0dybGlwWHpXYW9TUGwyLTJjSmFNNDIzOE5iRlRCS3JBYUpFcVhxOUQwR1dNem5EZm15akU4YV9uc21tYUVwa0tXRmRkdmFuZ2FmeGlScEd6MTljM0RrSXhpazNJSVV4WVVJRDhXc1l1RHdyUWZpVEdmQkE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXpEaENJRlIwSHl4dEZuT0pwQTVreDduek1JSVNKVTB4UkJFMDZUZFBtQUYtYVlHYVZSdklGNXNsbU1vWHc3cS02NkFGSnlSa3Z4a0dybGlwWHpXYW9TUGwyLTJjSmFNNDIzOE5iRlRCS3JBYUpFcVhxOUQwR1dNem5EZm15akU4YV9uc21tYUVwa0tXRmRkdmFuZ2FmeGlScEd6MTljM0RrSXhpazNJSVV4WVVJRDhXc1l1RHdyUWZpVEdmQkE?oc=5\" target=\"_blank\">Former government chief of China's Guangxi sentenced to deat",
+   "published": "2026-11-27T10:01:23+00:00"
   },
   {
    "source": "Reuters-Business",
@@ -2925,28 +2934,10 @@
    "source": "Reuters-Business",
    "side": "C",
    "tier": "P1",
-   "title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5\" target=\"_blank\">Weather, supply uncertainties may accelerate India inflation, report says</",
-   "published": "2026-11-28T09:05:43+00:00"
-  },
-  {
-   "source": "Reuters-Business",
-   "side": "C",
-   "tier": "P1",
    "title": "UK's Princess Kate climbs mountains, fights cancer in intimate documentary - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQTF5YVJuNUoxSzFjMFZuSk1neXZ6YUJUZ1JzOThGLTlHODdXZkhBYkhlVjMwTTJZMG1xd2FnU2pLQWZKSFpTZVc5QzBoTkdoNG9LN0VTaGJSSFpuYkJQdGtGNlc4VmlxaGdBVW9FVV9EeFhLb3VpWUh5eWFpNGwtdllCVzJSSmEyUDc4b2FRTkZKN0F0X1F6dTJfUFczVE5jRnRRMDd5cGV2U1l2ZU5pdDJIVi0?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQTF5YVJuNUoxSzFjMFZuSk1neXZ6YUJUZ1JzOThGLTlHODdXZkhBYkhlVjMwTTJZMG1xd2FnU2pLQWZKSFpTZVc5QzBoTkdoNG9LN0VTaGJSSFpuYkJQdGtGNlc4VmlxaGdBVW9FVV9EeFhLb3VpWUh5eWFpNGwtdllCVzJSSmEyUDc4b2FRTkZKN0F0X1F6dTJfUFczVE5jRnRRMDd5cGV2U1l2ZU5pdDJIVi0?oc=5\" target=\"_blank\">UK's Princess Kate climbs mountains, fights cancer in intimate documentary</a>&nbsp;",
    "published": "2026-11-27T23:27:00+00:00"
-  },
-  {
-   "source": "Reuters-Business",
-   "side": "C",
-   "tier": "P1",
-   "title": "Former government chief of China's Guangxi sentenced to death with reprieve over graft - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXpEaENJRlIwSHl4dEZuT0pwQTVreDduek1JSVNKVTB4UkJFMDZUZFBtQUYtYVlHYVZSdklGNXNsbU1vWHc3cS02NkFGSnlSa3Z4a0dybGlwWHpXYW9TUGwyLTJjSmFNNDIzOE5iRlRCS3JBYUpFcVhxOUQwR1dNem5EZm15akU4YV9uc21tYUVwa0tXRmRkdmFuZ2FmeGlScEd6MTljM0RrSXhpazNJSVV4WVVJRDhXc1l1RHdyUWZpVEdmQkE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXpEaENJRlIwSHl4dEZuT0pwQTVreDduek1JSVNKVTB4UkJFMDZUZFBtQUYtYVlHYVZSdklGNXNsbU1vWHc3cS02NkFGSnlSa3Z4a0dybGlwWHpXYW9TUGwyLTJjSmFNNDIzOE5iRlRCS3JBYUpFcVhxOUQwR1dNem5EZm15akU4YV9uc21tYUVwa0tXRmRkdmFuZ2FmeGlScEd6MTljM0RrSXhpazNJSVV4WVVJRDhXc1l1RHdyUWZpVEdmQkE?oc=5\" target=\"_blank\">Former government chief of China's Guangxi sentenced to deat",
-   "published": "2026-11-27T10:01:23+00:00"
   },
   {
    "source": "Reuters-Business",
@@ -2967,13 +2958,13 @@
    "published": "2026-11-27T14:26:30+00:00"
   },
   {
-   "source": "Reuters-Business",
+   "source": "Bloomberg-Markets",
    "side": "C",
    "tier": "P1",
-   "title": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFRwQWxfcmJJYjdURlh4dEJ6bHRBMXdvZUt3Ry0wMGRmMDduc2N0NXVleHBaSWtFbENkbzVkSjRCMDNrUlp5LTdtdHd1WHBfZ044QllESlc1eTdRLTZCQ1NOTHo0aDVJX2xoeDRxOVZPSGxhdVYyOEZPT2w1eDBkZ0RlWUowdC1DWW52Wl85eEYtTHhNb1ZkMENTVmdzdHRTcEluMTZnSU9QSFF2c19rQ3Z0QXBoS3RoS3AtYy0yUQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFRwQWxfcmJJYjdURlh4dEJ6bHRBMXdvZUt3Ry0wMGRmMDduc2N0NXVleHBaSWtFbENkbzVkSjRCMDNrUlp5LTdtdHd1WHBfZ044QllESlc1eTdRLTZCQ1NOTHo0aDVJX2xoeDRxOVZPSGxhdVYyOEZPT2w1eDBkZ0RlWUowdC1DWW52Wl85eEYtTHhNb1ZkMENTVmdzdHRTcEluMTZnSU9QSFF2c19rQ3Z0QXBoS3RoS3AtYy0yUQ?oc=5\" target=\"_blank\">Brazilian markets rally after Lula taps Bradesco chairman for finance",
-   "published": "2026-11-27T21:10:41+00:00"
+   "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+   "desc": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+   "published": "2026-11-28T23:40:22+00:00"
   },
   {
    "source": "Bloomberg-Markets",
@@ -3600,87 +3591,6 @@
    "source": "联合早报-中国",
    "side": "C",
    "tier": "P2",
-   "title": "Hsieh Kuo-liang declares victory, retaining Keelung for KMT - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlZZVl9sY3d0QURYTGFKaFRMdjVVaUNueFMtSFlWS0NJUXJQZk85b2xYaWNSMXBTRklwblFQR1pMQUVGWXlwVUJ5NzFEaVA5RlZQSnI5eGtjOTVoLXZ6U3ctLVQtamdhaTBGb1ZhVktGdDZKMDZndVNPd3VHQVVjcklIdG54NDVrMnVMdFVoTjkyNzMwZ0dvbjVMY2lXbEpqZ0dweU1mNTZkX2t1Smxma21uMGU3dw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlZZVl9sY3d0QURYTGFKaFRMdjVVaUNueFMtSFlWS0NJUXJQZk85b2xYaWNSMXBTRklwblFQR1pMQUVGWXlwVUJ5NzFEaVA5RlZQSnI5eGtjOTVoLXZ6U3ctLVQtamdhaTBGb1ZhVktGdDZKMDZndVNPd3VHQVVjcklIdG54NDVrMnVMdFVoTjkyNzMwZ0dvbjVMY2lXbEpqZ0dweU1mNTZkX2t1Smxma21uMGU3dw?oc=5\" target=\"_blank\">Hsieh Kuo-liang declares victory, retaining Keelung for KMT</a>&nbsp;&nbsp;<font ",
-   "published": "2026-11-28T10:32:38+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "Clashes erupt again at Albania’s Independence Day protests - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamhBZ3pQZkJGRzk2SFVySWtBUnlGdlMtQ2JTTmc5Tl80ZHRpUFdmSzNKUGxGWGpWRV9wQjFoWkktSzR5ZXY1SFd0S0tjcE9aUGJJTEhHYXpDZ0JFTUdxUEcxMWZna0g0Y0dVNVg1c09pOXdjS2tjNmxyZGo0RGxIU1R5SkJTeDl2MFFpaWxWN2N0LWtSZl92RENR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNamhBZ3pQZkJGRzk2SFVySWtBUnlGdlMtQ2JTTmc5Tl80ZHRpUFdmSzNKUGxGWGpWRV9wQjFoWkktSzR5ZXY1SFd0S0tjcE9aUGJJTEhHYXpDZ0JFTUdxUEcxMWZna0g0Y0dVNVg1c09pOXdjS2tjNmxyZGo0RGxIU1R5SkJTeDl2MFFpaWxWN2N0LWtSZl92RENR?oc=5\" target=\"_blank\">Clashes erupt again at Albania’s Independence Day protests</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-28T15:00:16+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "S&P cuts France’s outlook to “negative” amid political turmoil and recession - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0RGbkl6NThuSUNaZGFqSFNYMUxDTFBkTG5abEMxRWNPWEd0SnB2OG1TVlp5SEFOTlNtR1k3SW8zUG9vRVNsVU1SM19RVGlUaGcxZnlsdXhBcjloREJjV3k1SzdNOGpza2R3TVhsVHdRWDdqN2hUYjA4ckJncDlNblFKaU8xTk9WZm95M0tDMnlxbXZZeFVKRy1WSlE4eU1iZ0Q3UFI0eHdkYnFwdmc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0RGbkl6NThuSUNaZGFqSFNYMUxDTFBkTG5abEMxRWNPWEd0SnB2OG1TVlp5SEFOTlNtR1k3SW8zUG9vRVNsVU1SM19RVGlUaGcxZnlsdXhBcjloREJjV3k1SzdNOGpza2R3TVhsVHdRWDdqN2hUYjA4ckJncDlNblFKaU8xTk9WZm95M0tDMnlxbXZZeFVKRy1WSlE4eU1iZ0Q3UFI0eHdkYnFwdmc?oc=5\" target=\"_blank\">S&P cuts France’s outlook to “negative” amid political turmoil and recession</a>&nbsp;&nbsp;",
-   "published": "2026-11-28T13:36:29+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "AirAsia delays payday to preserve cash flow amid financial difficulties - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW1TRHBSSWN6c1k5SmxwQXJmQ3dmMU0tcEllRUZkMmdfeFhZazdNSmthUFVMdEZFOXJfQTlHV0VaQTlMR3diUXVfYS1NcUpyQkQzbDZLYTBJU3pQS0RPaGdoQXNfRWN0cnVRT0ZELV82WWJ2c3NMamZOS09OYUFmRzA4UlZBc1lOSVQ4cnl0UDJwaERxNWprelo0LU94bEptVkNvMllzNFI5dw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW1TRHBSSWN6c1k5SmxwQXJmQ3dmMU0tcEllRUZkMmdfeFhZazdNSmthUFVMdEZFOXJfQTlHV0VaQTlMR3diUXVfYS1NcUpyQkQzbDZLYTBJU3pQS0RPaGdoQXNfRWN0cnVRT0ZELV82WWJ2c3NMamZOS09OYUFmRzA4UlZBc1lOSVQ4cnl0UDJwaERxNWprelo0LU94bEptVkNvMllzNFI5dw?oc=5\" target=\"_blank\">AirAsia delays payday to preserve cash flow amid financial difficulties</a>&nbsp;&nbsp;<font colo",
-   "published": "2026-11-28T09:01:17+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "UK airbase hosting US forces repelled six drones: British media - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1VIdFJINGxPaXA2NEFZbXkwUko3LTF1Z0JCWkN2N20xblc3Y0NrRTNBSkMxejZhS3lMWG51c0ZyT25uVVIyX3pLLU55aVhIMWxwSjNOaGNuV05WQmJpM0o1T1o0dHNva1hSS3M1VjNzQVhjMVBXTkdGUHZ1UDNHODIzdlltWWVmcjA1bW96M0MwZGNQT1daS0d5NGE3SWE4RXBiZw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1VIdFJINGxPaXA2NEFZbXkwUko3LTF1Z0JCWkN2N20xblc3Y0NrRTNBSkMxejZhS3lMWG51c0ZyT25uVVIyX3pLLU55aVhIMWxwSjNOaGNuV05WQmJpM0o1T1o0dHNva1hSS3M1VjNzQVhjMVBXTkdGUHZ1UDNHODIzdlltWWVmcjA1bW96M0MwZGNQT1daS0d5NGE3SWE4RXBiZw?oc=5\" target=\"_blank\">UK airbase hosting US forces repelled six drones: British media</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报",
-   "published": "2026-11-28T07:09:40+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "Tengah opens first allotment garden, with plots available for rent - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObmRsZkFGWEU0ajRmTUYtZ2dJRWM3TFQtT0paTEVRblVPTTRtbmZsS2dONkhjeDJIamJLRlk0ckJSMmZmcUxNMGVLdWo5TUItUnNWR2xxT2p0UjJ0a2pTc05ib2FwMnp5dl9VQXdoV1lKa0VnQ25pWDdDSjdCME9XWFMtSzNSUzZydGNKOGthU040Y2J5YmhoTS1Pak43RjVBZHZEOEJIY0pkZDR4aUo5b1VfVGNGVkRqQUNITU1B?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxObmRsZkFGWEU0ajRmTUYtZ2dJRWM3TFQtT0paTEVRblVPTTRtbmZsS2dONkhjeDJIamJLRlk0ckJSMmZmcUxNMGVLdWo5TUItUnNWR2xxT2p0UjJ0a2pTc05ib2FwMnp5dl9VQXdoV1lKa0VnQ25pWDdDSjdCME9XWFMtSzNSUzZydGNKOGthU040Y2J5YmhoTS1Pak43RjVBZHZEOEJIY0pkZDR4aUo5b1VfVGNGVkRqQUNITU1B?oc=5\" target=\"_blank\">Tengah opens first allotment garden, with plots available for rent</a>&",
-   "published": "2026-11-28T15:57:45+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "China’s market regulator summons 15 electric bicycle makers for talks - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0JOYTlDcnpvUjJNLXdyMXZxYkZMdnp5ZTFDZm53UktKMmlpdjJKQmNGdUY1eHFDNm92RHN5dTF4TFF1dU9qNUZNQTBkNlBPaS1nczZSVHBxdkhHSHFhc0RtZHRHM1AtTWh3WkxGNjZLVlFQM0lmUEk5dG5vaGFsRkczcFhpcDRSQWMyN0pEaXVUQThmZjMzV3lmc0Y0LUhGdDJmRUNqemNkR0NWVzRBTWYzMUd0TlpXWS15a3NsY2EtaEk?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0JOYTlDcnpvUjJNLXdyMXZxYkZMdnp5ZTFDZm53UktKMmlpdjJKQmNGdUY1eHFDNm92RHN5dTF4TFF1dU9qNUZNQTBkNlBPaS1nczZSVHBxdkhHSHFhc0RtZHRHM1AtTWh3WkxGNjZLVlFQM0lmUEk5dG5vaGFsRkczcFhpcDRSQWMyN0pEaXVUQThmZjMzV3lmc0Y0LUhGdDJmRUNqemNkR0NWVzRBTWYzMUd0TlpXWS15a3NsY2EtaEk?oc=5\" target=\"_blank\">China’s market regulator summons 15 electric bicycle makers for ",
-   "published": "2026-11-28T06:01:11+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "Tan Thiam Lye re-elected president as Taoist Federation’s 19th council takes office, pledges closer temple cooperation - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdThNaVVoODFBbC1kUEVDM3Q4SmZDcFVPbWxVS29UZ1hFbU5zRzl6cmV2bENmYjhjVGhNbWFDRGlvOVlYQ05KbngtTVd3MnNPNFNIRTg2RkkzUHV2eURNRXJRSkVjNnZVOEpsV01Xc3B3bTFIbHJfTnNQcDN1clRIQlE0NVpRdEJhVkF4VnBLdnphanJyWmJHSGpNalE2NXNrMlJsWGFMSjlBRjRLV2NKMkE1MGR2enVNdTZCbE1oVHNoQjlUUzFDN1pfWFBsSEFHaXNXTQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdThNaVVoODFBbC1kUEVDM3Q4SmZDcFVPbWxVS29UZ1hFbU5zRzl6cmV2bENmYjhjVGhNbWFDRGlvOVlYQ05KbngtTVd3MnNPNFNIRTg2RkkzUHV2eURNRXJRSkVjNnZVOEpsV01Xc3B3bTFIbHJfTnNQcDN1clRIQlE0NVpRdEJhVkF4VnBLdnphanJyWmJHSGpNalE2NXNrMlJsWGFMSjlBRjRLV2NKMkE1MGR2enVNdTZCbE1oVHNoQjlUUzFDN1pfWFBsSEFHaXNXTQ?oc=5\" target=\"_blank\">Tan Thiam Lye re-elected president as Tao",
-   "published": "2026-11-28T04:39:41+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "Lai Ching-te: Vote for the life you want most - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2cweUhHcTd1VFBGaEEyU0lkZGNHcHpIRDJzNGdZbFhzOUwxS3dGeWpXb1NyX0tJekhmb0owNmRGdWVRUnpIOVp5NElXel9Kdlg0bU9qRzZqTGZMclI3cDlSdmxDeVB2R3p1Unk0Y2VVOVRGMi1KQlFBb0VQU0tKXzZ3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2cweUhHcTd1VFBGaEEyU0lkZGNHcHpIRDJzNGdZbFhzOUwxS3dGeWpXb1NyX0tJekhmb0owNmRGdWVRUnpIOVp5NElXel9Kdlg0bU9qRzZqTGZMclI3cDlSdmxDeVB2R3p1Unk0Y2VVOVRGMi1KQlFBb0VQU0tKXzZ3?oc=5\" target=\"_blank\">Lai Ching-te: Vote for the life you want most</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-28T04:39:10+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
    "title": "Taipei at a crossroads, I will not give an inch: Chiang Wan-an at election-eve rally - 联合早报",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmtxS1UyNXY0eklUSHFzVGdMQ3dZcFNFelktZG9veFhodjIyRFNOZmZvMndzUjBNblZYd2s1RG9YaG8wUXRmZUxFaXRfdEYwWkw0b0JPVFlBWWJoNTBtUmxBRzVRRGlkRGt3VzM0bElDTXJZN2JvM0tUdm0wbUFsUzBDRHRNbHZ4SmVqSC1MdzUzS1lncHJXdWZqdlBYcWRpaTRuN2tqcFBiUUtH?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmtxS1UyNXY0eklUSHFzVGdMQ3dZcFNFelktZG9veFhodjIyRFNOZmZvMndzUjBNblZYd2s1RG9YaG8wUXRmZUxFaXRfdEYwWkw0b0JPVFlBWWJoNTBtUmxBRzVRRGlkRGt3VzM0bElDTXJZN2JvM0tUdm0wbUFsUzBDRHRNbHZ4SmVqSC1MdzUzS1lncHJXdWZqdlBYcWRpaTRuN2tqcFBiUUtH?oc=5\" target=\"_blank\">Taipei at a crossroads, I will not give an inch: Chiang Wan-an at election-eve rally</a>&nbsp;&",
@@ -3690,10 +3600,10 @@
    "source": "联合早报-中国",
    "side": "C",
    "tier": "P2",
-   "title": "Seniors hooked on AI short dramas may be socially isolated - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHdfczZHQ0djX2xFbllOcWVfY0tyM2dJZWFnenFTRGotYldfZWJZMkpKdnAtbnd1czNRRTM0TVotYWFlZTlPOW1rQS1xTUx2cEF2YXgwV25DOGIxRGZOTTY1cGk5dndRUy1lVkpDY2lNUEQ0UElCRTZPRUh1eHdrTjdSbzZsQjRwSkNGS3hINlNHODQ3XzJuRFJWaFdmRVdq?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHdfczZHQ0djX2xFbllOcWVfY0tyM2dJZWFnenFTRGotYldfZWJZMkpKdnAtbnd1czNRRTM0TVotYWFlZTlPOW1rQS1xTUx2cEF2YXgwV25DOGIxRGZOTTY1cGk5dndRUy1lVkpDY2lNUEQ0UElCRTZPRUh1eHdrTjdSbzZsQjRwSkNGS3hINlNHODQ3XzJuRFJWaFdmRVdq?oc=5\" target=\"_blank\">Seniors hooked on AI short dramas may be socially isolated</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-28T08:03:53+00:00"
+   "title": "Proposed US tariffs to affect S$9.4 billion of Singapore goods; DPM Gan surprised by US comments on CPF scheme - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDlRUEtEZmZSaEFYYlNYT0J5ekxZaUFNNTU5bTNwbjJsR0t3ckZWeUF5cFJJWmdCM2ZId3pRSHBpZWV4dnJ3UDcwMzdaS1p0aWwxQWhHSmc1SF93UlFDWHBfcE1RLXR0TU5LRVd1dXFpZzVMdDJ1a0hLaEg5UXBQY2Yzc2lUTHE1N3ZSbHZ1VDVNNi14eUltbmt4YThvRlhaRTYzQjRmMHU5ZzA1WUFHWTFJeko1cVFqSGxhYXp4cmFLb2FLby1IZ0RPLTRJWjR2N0ZYeDNGdzUtbjg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDlRUEtEZmZSaEFYYlNYT0J5ekxZaUFNNTU5bTNwbjJsR0t3ckZWeUF5cFJJWmdCM2ZId3pRSHBpZWV4dnJ3UDcwMzdaS1p0aWwxQWhHSmc1SF93UlFDWHBfcE1RLXR0TU5LRVd1dXFpZzVMdDJ1a0hLaEg5UXBQY2Yzc2lUTHE1N3ZSbHZ1VDVNNi14eUltbmt4YThvRlhaRTYzQjRmMHU5ZzA1WUFHWTFJeko1cVFqSGxhYXp4cmFLb2FLby1IZ0RPLTRJWjR2N0ZYeDNGdzUtbjg?oc=5\" target=\"_blank\">Proposed US tariffs to affect S$",
+   "published": "2026-11-27T03:00:44+00:00"
   },
   {
    "source": "联合早报-中国",
@@ -3708,28 +3618,10 @@
    "source": "联合早报-中国",
    "side": "C",
    "tier": "P2",
-   "title": "Putin attends commissioning of Russia’s new nuclear-powered submarine Perm - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzhBc0dVeVU4a2tzUTU2eUF2cGpSbWx0b0t4cENXNUFaWWZJa0JMelFaVzVMeWg2RGlvcHRUQ210R05COW4yU1hvVE8zVFVsbUF4eEltcVExUTVtV2RwdzlOZWh4SElLTEZMOUkxZGhvVVl5eXBRcWZWd0w3Vmo1VnFBY1Z3dkZDYXMzN2VMaWVJdG11SndoM1FtR0RuaHIxRm53SUloNkFOZDUwOE53?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzhBc0dVeVU4a2tzUTU2eUF2cGpSbWx0b0t4cENXNUFaWWZJa0JMelFaVzVMeWg2RGlvcHRUQ210R05COW4yU1hvVE8zVFVsbUF4eEltcVExUTVtV2RwdzlOZWh4SElLTEZMOUkxZGhvVVl5eXBRcWZWd0w3Vmo1VnFBY1Z3dkZDYXMzN2VMaWVJdG11SndoM1FtR0RuaHIxRm53SUloNkFOZDUwOE53?oc=5\" target=\"_blank\">Putin attends commissioning of Russia’s new nuclear-powered submarine Perm</a>&nbsp;&nbsp;<",
-   "published": "2026-11-28T00:52:28+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "Voting begins in Taiwan’s nine-in-one local elections - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk9GcmlvLXkyWHBVWUpiRE9tRE00QTR3R3pDcFVKVUZ5MmpqTGpxdlJ0SERXN242akdpSVVDT1RMaWpTOFdXUE5GNmFjaHdocXZIcEtzLWk1aG9FcWZVVTVvaXl1dEtGeldwX0syM21WMmNoT2huUjVQbEhQeV9GMG04XzVHdTU0bHdZVklmTQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk9GcmlvLXkyWHBVWUpiRE9tRE00QTR3R3pDcFVKVUZ5MmpqTGpxdlJ0SERXN242akdpSVVDT1RMaWpTOFdXUE5GNmFjaHdocXZIcEtzLWk1aG9FcWZVVTVvaXl1dEtGeldwX0syM21WMmNoT2huUjVQbEhQeV9GMG04XzVHdTU0bHdZVklmTQ?oc=5\" target=\"_blank\">Voting begins in Taiwan’s nine-in-one local elections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-28T00:10:20+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "Taichung election commission: Voters may wear PUMA sportswear to vote - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmNJYkkwSlQ1Zk9Bdkk1MmJ5bldOQm9nTEl2RkFWdWVwSmlvRGkzV2VpblRhbzZqRW9lS0FQTmt3X0psU2tIb1oyOGxXWDczS2ZvODV4Mml5WGgzZVRkY2xkVVJpb0VOVzU0d2Q4TGFOVWVJNmhRVXoxVTNDMl82STY5dnVqQldzT3pqdjdEeUVxU190MlVFRTZoZ3dzUml3N2M1R2ZTaWY?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmNJYkkwSlQ1Zk9Bdkk1MmJ5bldOQm9nTEl2RkFWdWVwSmlvRGkzV2VpblRhbzZqRW9lS0FQTmt3X0psU2tIb1oyOGxXWDczS2ZvODV4Mml5WGgzZVRkY2xkVVJpb0VOVzU0d2Q4TGFOVWVJNmhRVXoxVTNDMl82STY5dnVqQldzT3pqdjdEeUVxU190MlVFRTZoZ3dzUml3N2M1R2ZTaWY?oc=5\" target=\"_blank\">Taichung election commission: Voters may wear PUMA sportswear to vote</a>&nbsp;&nbsp;<font color=\"#6",
-   "published": "2026-11-28T00:50:46+00:00"
+   "title": "Hsieh Kuo-liang declares victory, retaining Keelung for KMT - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlZZVl9sY3d0QURYTGFKaFRMdjVVaUNueFMtSFlWS0NJUXJQZk85b2xYaWNSMXBTRklwblFQR1pMQUVGWXlwVUJ5NzFEaVA5RlZQSnI5eGtjOTVoLXZ6U3ctLVQtamdhaTBGb1ZhVktGdDZKMDZndVNPd3VHQVVjcklIdG54NDVrMnVMdFVoTjkyNzMwZ0dvbjVMY2lXbEpqZ0dweU1mNTZkX2t1Smxma21uMGU3dw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlZZVl9sY3d0QURYTGFKaFRMdjVVaUNueFMtSFlWS0NJUXJQZk85b2xYaWNSMXBTRklwblFQR1pMQUVGWXlwVUJ5NzFEaVA5RlZQSnI5eGtjOTVoLXZ6U3ctLVQtamdhaTBGb1ZhVktGdDZKMDZndVNPd3VHQVVjcklIdG54NDVrMnVMdFVoTjkyNzMwZ0dvbjVMY2lXbEpqZ0dweU1mNTZkX2t1Smxma21uMGU3dw?oc=5\" target=\"_blank\">Hsieh Kuo-liang declares victory, retaining Keelung for KMT</a>&nbsp;&nbsp;<font ",
+   "published": "2026-11-28T10:32:38+00:00"
   },
   {
    "source": "联合早报-中国",
@@ -3744,28 +3636,10 @@
    "source": "联合早报-中国",
    "side": "C",
    "tier": "P2",
-   "title": "Son of Hamas’s top leader survives deadly Israeli air strike - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDVWZVZaYk1XSlBWVi01Vl90UXBhbndZNEg4ZEZjWHpXeXdOMU9ic1F4SEdqM24zQzFhTHd6TWVwM1lqR1NIV25fT1FMemJXVG9MYXFVY1ZCY1pfZkZnc1N1UlhGblVrNlJnZFBkV3gzOEc0eGVCcjNkU2FfTHY4alhOSmhiNDRVbU9adkZLVEU0UE1nTHFfV2FFZGc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDVWZVZaYk1XSlBWVi01Vl90UXBhbndZNEg4ZEZjWHpXeXdOMU9ic1F4SEdqM24zQzFhTHd6TWVwM1lqR1NIV25fT1FMemJXVG9MYXFVY1ZCY1pfZkZnc1N1UlhGblVrNlJnZFBkV3gzOEc0eGVCcjNkU2FfTHY4alhOSmhiNDRVbU9adkZLVEU0UE1nTHFfV2FFZGc?oc=5\" target=\"_blank\">Son of Hamas’s top leader survives deadly Israeli air strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-28T00:52:35+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "[Perspective] Reading China’s economic divide in the comments section - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUtLUHQzejJpQWhIZnJBajdEY01kZ3cxSmRpcHJOYkY5TENDRjVBRHVqZ2RxdFZpa3NMU2pCQ190TXZLaUIyaU1MZDBZYURwZXM1dWZSMlVDOGd0Xy1PVjk5dEctUTgxMXpocXVVMV9CWWp3WDRBSkw3dE9OZkhIbzVYTTVROE9CSGZLQVlISHlhOUVpQUFFNkxZVmo4QnIx?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUtLUHQzejJpQWhIZnJBajdEY01kZ3cxSmRpcHJOYkY5TENDRjVBRHVqZ2RxdFZpa3NMU2pCQ190TXZLaUIyaU1MZDBZYURwZXM1dWZSMlVDOGd0Xy1PVjk5dEctUTgxMXpocXVVMV9CWWp3WDRBSkw3dE9OZkhIbzVYTTVROE9CSGZLQVlISHlhOUVpQUFFNkxZVmo4QnIx?oc=5\" target=\"_blank\">[Perspective] Reading China’s economic divide in the comments section</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报",
-   "published": "2026-11-28T08:14:04+00:00"
-  },
-  {
-   "source": "联合早报-中国",
-   "side": "C",
-   "tier": "P2",
-   "title": "China’s central bank pledges ample liquidity amid growing uncertainty - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlpFNEEyTXAzTmtnLUhuMlY1NE8zQW50dHlpSEpPYWpXUm8ybzdNOVQ4Y0x5RURUOThqVk1kVEEwdmRxelRMVWVlNERjMXpmLXJPN1k2bnc0THI1MUtHVGhNLThHR0pPc2xJWm5TUGpCNUNvZFJ3bF9xY2ZaYVBJQW4ybVJpMnNmUUR0M3EwUGtIMWhWRElPaUNLWTRaNjdVcFlkcllEakM1WjZH?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlpFNEEyTXAzTmtnLUhuMlY1NE8zQW50dHlpSEpPYWpXUm8ybzdNOVQ4Y0x5RURUOThqVk1kVEEwdmRxelRMVWVlNERjMXpmLXJPN1k2bnc0THI1MUtHVGhNLThHR0pPc2xJWm5TUGpCNUNvZFJ3bF9xY2ZaYVBJQW4ybVJpMnNmUUR0M3EwUGtIMWhWRElPaUNLWTRaNjdVcFlkcllEakM1WjZH?oc=5\" target=\"_blank\">China’s central bank pledges ample liquidity amid growing uncertainty</a>&nbsp;&nbsp;<font colo",
-   "published": "2026-11-27T15:01:02+00:00"
+   "title": "Clashes erupt again at Albania’s Independence Day protests - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamhBZ3pQZkJGRzk2SFVySWtBUnlGdlMtQ2JTTmc5Tl80ZHRpUFdmSzNKUGxGWGpWRV9wQjFoWkktSzR5ZXY1SFd0S0tjcE9aUGJJTEhHYXpDZ0JFTUdxUEcxMWZna0g0Y0dVNVg1c09pOXdjS2tjNmxyZGo0RGxIU1R5SkJTeDl2MFFpaWxWN2N0LWtSZl92RENR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNamhBZ3pQZkJGRzk2SFVySWtBUnlGdlMtQ2JTTmc5Tl80ZHRpUFdmSzNKUGxGWGpWRV9wQjFoWkktSzR5ZXY1SFd0S0tjcE9aUGJJTEhHYXpDZ0JFTUdxUEcxMWZna0g0Y0dVNVg1c09pOXdjS2tjNmxyZGo0RGxIU1R5SkJTeDl2MFFpaWxWN2N0LWtSZl92RENR?oc=5\" target=\"_blank\">Clashes erupt again at Albania’s Independence Day protests</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T15:00:16+00:00"
   },
   {
    "source": "联合早报-中国",
@@ -3775,6 +3649,132 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkVqbF9ZUkstTlhNbjBFSWl3ZmROeFFON3pMSUkxeThIellLcE1tVEwyZFhzNldNTnp5SVA0QjF1OXBHS01URUNoNzh2SHRKdF9iSE8xY3BDQ1FEd1JxTmQtMzZkT0s3Nks4SlBxQkh4di13VzJEMzNFNFh1REJWZWl1Z2dkWnFjbXFSTw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkVqbF9ZUkstTlhNbjBFSWl3ZmROeFFON3pMSUkxeThIellLcE1tVEwyZFhzNldNTnp5SVA0QjF1OXBHS01URUNoNzh2SHRKdF9iSE8xY3BDQ1FEd1JxTmQtMzZkT0s3Nks4SlBxQkh4di13VzJEMzNFNFh1REJWZWl1Z2dkWnFjbXFSTw?oc=5\" target=\"_blank\">IHH third-quarter net profit rises 10%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
    "published": "2026-11-27T13:48:13+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Voting begins in Taiwan’s nine-in-one local elections - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk9GcmlvLXkyWHBVWUpiRE9tRE00QTR3R3pDcFVKVUZ5MmpqTGpxdlJ0SERXN242akdpSVVDT1RMaWpTOFdXUE5GNmFjaHdocXZIcEtzLWk1aG9FcWZVVTVvaXl1dEtGeldwX0syM21WMmNoT2huUjVQbEhQeV9GMG04XzVHdTU0bHdZVklmTQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk9GcmlvLXkyWHBVWUpiRE9tRE00QTR3R3pDcFVKVUZ5MmpqTGpxdlJ0SERXN242akdpSVVDT1RMaWpTOFdXUE5GNmFjaHdocXZIcEtzLWk1aG9FcWZVVTVvaXl1dEtGeldwX0syM21WMmNoT2huUjVQbEhQeV9GMG04XzVHdTU0bHdZVklmTQ?oc=5\" target=\"_blank\">Voting begins in Taiwan’s nine-in-one local elections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T00:10:20+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Tan Thiam Lye re-elected president as Taoist Federation’s 19th council takes office, pledges closer temple cooperation - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdThNaVVoODFBbC1kUEVDM3Q4SmZDcFVPbWxVS29UZ1hFbU5zRzl6cmV2bENmYjhjVGhNbWFDRGlvOVlYQ05KbngtTVd3MnNPNFNIRTg2RkkzUHV2eURNRXJRSkVjNnZVOEpsV01Xc3B3bTFIbHJfTnNQcDN1clRIQlE0NVpRdEJhVkF4VnBLdnphanJyWmJHSGpNalE2NXNrMlJsWGFMSjlBRjRLV2NKMkE1MGR2enVNdTZCbE1oVHNoQjlUUzFDN1pfWFBsSEFHaXNXTQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdThNaVVoODFBbC1kUEVDM3Q4SmZDcFVPbWxVS29UZ1hFbU5zRzl6cmV2bENmYjhjVGhNbWFDRGlvOVlYQ05KbngtTVd3MnNPNFNIRTg2RkkzUHV2eURNRXJRSkVjNnZVOEpsV01Xc3B3bTFIbHJfTnNQcDN1clRIQlE0NVpRdEJhVkF4VnBLdnphanJyWmJHSGpNalE2NXNrMlJsWGFMSjlBRjRLV2NKMkE1MGR2enVNdTZCbE1oVHNoQjlUUzFDN1pfWFBsSEFHaXNXTQ?oc=5\" target=\"_blank\">Tan Thiam Lye re-elected president as Tao",
+   "published": "2026-11-28T04:39:41+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Putin attends commissioning of Russia’s new nuclear-powered submarine Perm - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzhBc0dVeVU4a2tzUTU2eUF2cGpSbWx0b0t4cENXNUFaWWZJa0JMelFaVzVMeWg2RGlvcHRUQ210R05COW4yU1hvVE8zVFVsbUF4eEltcVExUTVtV2RwdzlOZWh4SElLTEZMOUkxZGhvVVl5eXBRcWZWd0w3Vmo1VnFBY1Z3dkZDYXMzN2VMaWVJdG11SndoM1FtR0RuaHIxRm53SUloNkFOZDUwOE53?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzhBc0dVeVU4a2tzUTU2eUF2cGpSbWx0b0t4cENXNUFaWWZJa0JMelFaVzVMeWg2RGlvcHRUQ210R05COW4yU1hvVE8zVFVsbUF4eEltcVExUTVtV2RwdzlOZWh4SElLTEZMOUkxZGhvVVl5eXBRcWZWd0w3Vmo1VnFBY1Z3dkZDYXMzN2VMaWVJdG11SndoM1FtR0RuaHIxRm53SUloNkFOZDUwOE53?oc=5\" target=\"_blank\">Putin attends commissioning of Russia’s new nuclear-powered submarine Perm</a>&nbsp;&nbsp;<",
+   "published": "2026-11-28T00:52:28+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "China’s market regulator summons 15 electric bicycle makers for talks - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0JOYTlDcnpvUjJNLXdyMXZxYkZMdnp5ZTFDZm53UktKMmlpdjJKQmNGdUY1eHFDNm92RHN5dTF4TFF1dU9qNUZNQTBkNlBPaS1nczZSVHBxdkhHSHFhc0RtZHRHM1AtTWh3WkxGNjZLVlFQM0lmUEk5dG5vaGFsRkczcFhpcDRSQWMyN0pEaXVUQThmZjMzV3lmc0Y0LUhGdDJmRUNqemNkR0NWVzRBTWYzMUd0TlpXWS15a3NsY2EtaEk?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0JOYTlDcnpvUjJNLXdyMXZxYkZMdnp5ZTFDZm53UktKMmlpdjJKQmNGdUY1eHFDNm92RHN5dTF4TFF1dU9qNUZNQTBkNlBPaS1nczZSVHBxdkhHSHFhc0RtZHRHM1AtTWh3WkxGNjZLVlFQM0lmUEk5dG5vaGFsRkczcFhpcDRSQWMyN0pEaXVUQThmZjMzV3lmc0Y0LUhGdDJmRUNqemNkR0NWVzRBTWYzMUd0TlpXWS15a3NsY2EtaEk?oc=5\" target=\"_blank\">China’s market regulator summons 15 electric bicycle makers for ",
+   "published": "2026-11-28T06:01:11+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Russian sabotage in Europe rises 16%: Think tank report - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGRwMWNrVXNnZEJNT2ttdjJoQmduTDlWeS1CQ3BKcDZ5VjhLT09vVXE5V3FHVkc2UVJBZVlXM0FlSnFzUWNBdEt4alo5eFpxVEFLR1BqQzVnTE5pX1VsOGZwX0h0STNNbThjc3RVXzhsUy0zNVdJUmVBeXhnV0YyV3ZOTGRQSVVSUERvdU1yaktLekNaVVhFQ3FaNmh5eFkwWGVhbXlIZE9KNWM5dEJiWg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGRwMWNrVXNnZEJNT2ttdjJoQmduTDlWeS1CQ3BKcDZ5VjhLT09vVXE5V3FHVkc2UVJBZVlXM0FlSnFzUWNBdEt4alo5eFpxVEFLR1BqQzVnTE5pX1VsOGZwX0h0STNNbThjc3RVXzhsUy0zNVdJUmVBeXhnV0YyV3ZOTGRQSVVSUERvdU1yaktLekNaVVhFQ3FaNmh5eFkwWGVhbXlIZE9KNWM5dEJiWg?oc=5\" target=\"_blank\">Russian sabotage in Europe rises 16%: Think tank report</a>&nbsp;&nbsp;<font color=\"#6f6f",
+   "published": "2026-11-27T09:17:52+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Lai Ching-te: Vote for the life you want most - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2cweUhHcTd1VFBGaEEyU0lkZGNHcHpIRDJzNGdZbFhzOUwxS3dGeWpXb1NyX0tJekhmb0owNmRGdWVRUnpIOVp5NElXel9Kdlg0bU9qRzZqTGZMclI3cDlSdmxDeVB2R3p1Unk0Y2VVOVRGMi1KQlFBb0VQU0tKXzZ3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2cweUhHcTd1VFBGaEEyU0lkZGNHcHpIRDJzNGdZbFhzOUwxS3dGeWpXb1NyX0tJekhmb0owNmRGdWVRUnpIOVp5NElXel9Kdlg0bU9qRzZqTGZMclI3cDlSdmxDeVB2R3p1Unk0Y2VVOVRGMi1KQlFBb0VQU0tKXzZ3?oc=5\" target=\"_blank\">Lai Ching-te: Vote for the life you want most</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T04:39:10+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "UK airbase hosting US forces repelled six drones: British media - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1VIdFJINGxPaXA2NEFZbXkwUko3LTF1Z0JCWkN2N20xblc3Y0NrRTNBSkMxejZhS3lMWG51c0ZyT25uVVIyX3pLLU55aVhIMWxwSjNOaGNuV05WQmJpM0o1T1o0dHNva1hSS3M1VjNzQVhjMVBXTkdGUHZ1UDNHODIzdlltWWVmcjA1bW96M0MwZGNQT1daS0d5NGE3SWE4RXBiZw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1VIdFJINGxPaXA2NEFZbXkwUko3LTF1Z0JCWkN2N20xblc3Y0NrRTNBSkMxejZhS3lMWG51c0ZyT25uVVIyX3pLLU55aVhIMWxwSjNOaGNuV05WQmJpM0o1T1o0dHNva1hSS3M1VjNzQVhjMVBXTkdGUHZ1UDNHODIzdlltWWVmcjA1bW96M0MwZGNQT1daS0d5NGE3SWE4RXBiZw?oc=5\" target=\"_blank\">UK airbase hosting US forces repelled six drones: British media</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报",
+   "published": "2026-11-28T07:09:40+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Taichung election commission: Voters may wear PUMA sportswear to vote - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmNJYkkwSlQ1Zk9Bdkk1MmJ5bldOQm9nTEl2RkFWdWVwSmlvRGkzV2VpblRhbzZqRW9lS0FQTmt3X0psU2tIb1oyOGxXWDczS2ZvODV4Mml5WGgzZVRkY2xkVVJpb0VOVzU0d2Q4TGFOVWVJNmhRVXoxVTNDMl82STY5dnVqQldzT3pqdjdEeUVxU190MlVFRTZoZ3dzUml3N2M1R2ZTaWY?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmNJYkkwSlQ1Zk9Bdkk1MmJ5bldOQm9nTEl2RkFWdWVwSmlvRGkzV2VpblRhbzZqRW9lS0FQTmt3X0psU2tIb1oyOGxXWDczS2ZvODV4Mml5WGgzZVRkY2xkVVJpb0VOVzU0d2Q4TGFOVWVJNmhRVXoxVTNDMl82STY5dnVqQldzT3pqdjdEeUVxU190MlVFRTZoZ3dzUml3N2M1R2ZTaWY?oc=5\" target=\"_blank\">Taichung election commission: Voters may wear PUMA sportswear to vote</a>&nbsp;&nbsp;<font color=\"#6",
+   "published": "2026-11-28T00:50:46+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Former Zhejiang financial affairs official Bao Chuntian turns himself in - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjNJX0xEMlA5c3RCdkdhdU14QUVMRTVmeVI5Tm9IY0s0c0Y0bDJGQW9QTHBoSmhWMlpDNENQNHNRZ0lrbk9hMl8zTWxmY0s4dkY0Tzl3bUtZM2NyUmJnZzhlMzItTFhOd1NnNVZ3OWVLNDRxcDh0OUVnLVhQSFc5d25JallucTZJdHp0WVNySjBSMEJYZ1JDNHA1cnphQXJ6MG1iUWQ2dU1rRlhsci1xR2dIR0plUk0xQ1hoU2Q0MG9rMzBudm1nZzhB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjNJX0xEMlA5c3RCdkdhdU14QUVMRTVmeVI5Tm9IY0s0c0Y0bDJGQW9QTHBoSmhWMlpDNENQNHNRZ0lrbk9hMl8zTWxmY0s4dkY0Tzl3bUtZM2NyUmJnZzhlMzItTFhOd1NnNVZ3OWVLNDRxcDh0OUVnLVhQSFc5d25JallucTZJdHp0WVNySjBSMEJYZ1JDNHA1cnphQXJ6MG1iUWQ2dU1rRlhsci1xR2dIR0plUk0xQ1hoU2Q0MG9rMzBudm1nZzhB?oc=5\" target=\"_blank\">Former Zhejiang financial affairs official Bao Chuntian",
+   "published": "2026-11-27T11:06:33+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Contracts signed for Singtel-backed Vietnam–Thailand–Singapore subsea cable | Lianhe Zaobao - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNjZkS2lYQlFJd0h1OXRVaHJfdXRIUnlySzZKd3NxWGRMVHNkZmk3dUhlTjl4UnZxMlBhRVNpY0tWOXZGazZtWnVCMXBKVTNHZnVKZXM5WHFrZV85MkFZSnBXZ2l0WGVvdTBEUmJLUWktTmhGRDZ0MXdWVE5oODFxU0h3Z3dxb3pBRFg1YU5PY2o2ekltUkFVU3pnZnp2WkdyZTZyZFRPXy1VeFJXZXBpUUE5aWFNNmw1S3pNckxEOXd6aVZCTXVySS1oMjNsWTJVN3lpZGJQVDJ3anY1Q2lwdm50Y0xCdW8tX0F4Ump5QlU4UWJs?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNjZkS2lYQlFJd0h1OXRVaHJfdXRIUnlySzZKd3NxWGRMVHNkZmk3dUhlTjl4UnZxMlBhRVNpY0tWOXZGazZtWnVCMXBKVTNHZnVKZXM5WHFrZV85MkFZSnBXZ2l0WGVvdTBEUmJLUWktTmhGRDZ0MXdWVE5oODFxU0h3Z3dxb3pBRFg1YU5PY2o2ekltUkFVU3pnZnp2WkdyZTZyZFRPXy1VeFJXZXBpUUE5aWFNNmw1S3pNckxEOXd6aVZCTXVySS1oMjNsWTJVN3lpZGJQVDJ3anY1Q2lwdm50Y0xCdW8tX0F4Ump5QlU4UWJs?oc=5\" target=\"_blank\"",
+   "published": "2026-11-27T07:08:41+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "AirAsia delays payday to preserve cash flow amid financial difficulties - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW1TRHBSSWN6c1k5SmxwQXJmQ3dmMU0tcEllRUZkMmdfeFhZazdNSmthUFVMdEZFOXJfQTlHV0VaQTlMR3diUXVfYS1NcUpyQkQzbDZLYTBJU3pQS0RPaGdoQXNfRWN0cnVRT0ZELV82WWJ2c3NMamZOS09OYUFmRzA4UlZBc1lOSVQ4cnl0UDJwaERxNWprelo0LU94bEptVkNvMllzNFI5dw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW1TRHBSSWN6c1k5SmxwQXJmQ3dmMU0tcEllRUZkMmdfeFhZazdNSmthUFVMdEZFOXJfQTlHV0VaQTlMR3diUXVfYS1NcUpyQkQzbDZLYTBJU3pQS0RPaGdoQXNfRWN0cnVRT0ZELV82WWJ2c3NMamZOS09OYUFmRzA4UlZBc1lOSVQ4cnl0UDJwaERxNWprelo0LU94bEptVkNvMllzNFI5dw?oc=5\" target=\"_blank\">AirAsia delays payday to preserve cash flow amid financial difficulties</a>&nbsp;&nbsp;<font colo",
+   "published": "2026-11-28T09:01:17+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "China prepares tailored space meals for Pakistani astronauts - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXkwTTZKdUZRRG9qM1RibmI2eWJSQ01oWWx1dVlaeHkyOVhETTFrWkpkQmdnSlJnV1czc1dlSkhwSzBHdWszUzg4VWc1Qi1sODVjRzRHYXlTRFp6ZHVkM1RBYk90QmJjU3FKaXNWOGRwTXZ0OGlQUnA1aU1oSmVuWU85UkZjZmFKWDdsYVEtUDd3NGEzb3BJdWJhbGU?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXkwTTZKdUZRRG9qM1RibmI2eWJSQ01oWWx1dVlaeHkyOVhETTFrWkpkQmdnSlJnV1czc1dlSkhwSzBHdWszUzg4VWc1Qi1sODVjRzRHYXlTRFp6ZHVkM1RBYk90QmJjU3FKaXNWOGRwTXZ0OGlQUnA1aU1oSmVuWU85UkZjZmFKWDdsYVEtUDd3NGEzb3BJdWJhbGU?oc=5\" target=\"_blank\">China prepares tailored space meals for Pakistani astronauts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-27T07:22:20+00:00"
+  },
+  {
+   "source": "联合早报-中国",
+   "side": "C",
+   "tier": "P2",
+   "title": "Son of Hamas’s top leader survives deadly Israeli air strike - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDVWZVZaYk1XSlBWVi01Vl90UXBhbndZNEg4ZEZjWHpXeXdOMU9ic1F4SEdqM24zQzFhTHd6TWVwM1lqR1NIV25fT1FMemJXVG9MYXFVY1ZCY1pfZkZnc1N1UlhGblVrNlJnZFBkV3gzOEc0eGVCcjNkU2FfTHY4alhOSmhiNDRVbU9adkZLVEU0UE1nTHFfV2FFZGc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDVWZVZaYk1XSlBWVi01Vl90UXBhbndZNEg4ZEZjWHpXeXdOMU9ic1F4SEdqM24zQzFhTHd6TWVwM1lqR1NIV25fT1FMemJXVG9MYXFVY1ZCY1pfZkZnc1N1UlhGblVrNlJnZFBkV3gzOEc0eGVCcjNkU2FfTHY4alhOSmhiNDRVbU9adkZLVEU0UE1nTHFfV2FFZGc?oc=5\" target=\"_blank\">Son of Hamas’s top leader survives deadly Israeli air strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T00:52:35+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "China’s central bank pledges ample liquidity amid growing uncertainty - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlpFNEEyTXAzTmtnLUhuMlY1NE8zQW50dHlpSEpPYWpXUm8ybzdNOVQ4Y0x5RURUOThqVk1kVEEwdmRxelRMVWVlNERjMXpmLXJPN1k2bnc0THI1MUtHVGhNLThHR0pPc2xJWm5TUGpCNUNvZFJ3bF9xY2ZaYVBJQW4ybVJpMnNmUUR0M3EwUGtIMWhWRElPaUNLWTRaNjdVcFlkcllEakM1WjZH?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlpFNEEyTXAzTmtnLUhuMlY1NE8zQW50dHlpSEpPYWpXUm8ybzdNOVQ4Y0x5RURUOThqVk1kVEEwdmRxelRMVWVlNERjMXpmLXJPN1k2bnc0THI1MUtHVGhNLThHR0pPc2xJWm5TUGpCNUNvZFJ3bF9xY2ZaYVBJQW4ybVJpMnNmUUR0M3EwUGtIMWhWRElPaUNLWTRaNjdVcFlkcllEakM1WjZH?oc=5\" target=\"_blank\">China’s central bank pledges ample liquidity amid growing uncertainty</a>&nbsp;&nbsp;<font colo",
+   "published": "2026-11-27T15:01:02+00:00"
   },
   {
    "source": "联合早报-财经",
@@ -3789,82 +3789,10 @@
    "source": "联合早报-财经",
    "side": "C",
    "tier": "P2",
-   "title": "Former Zhejiang financial affairs official Bao Chuntian turns himself in - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZHBiVWM3QWpINUFENVpoZTc5djFzQUY1VDhsUWhVcHpQYkhSOGgzZWpmN2U3NEV1U3R0bmRzV3ltYllkRlp1N01RSV9Belo3NU5iMkR6N0xwNmRhRl95M1NndHpCZlozSk5TWlg1RGtTZVoyRDJ5NU9WX19DMGdnWTJldm0zMlEycTgwVHVYWmJGOHZOc1JaanUyUnhiQ0RiT1FXOUpPWnVGUFdmaXc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNZHBiVWM3QWpINUFENVpoZTc5djFzQUY1VDhsUWhVcHpQYkhSOGgzZWpmN2U3NEV1U3R0bmRzV3ltYllkRlp1N01RSV9Belo3NU5iMkR6N0xwNmRhRl95M1NndHpCZlozSk5TWlg1RGtTZVoyRDJ5NU9WX19DMGdnWTJldm0zMlEycTgwVHVYWmJGOHZOc1JaanUyUnhiQ0RiT1FXOUpPWnVGUFdmaXc?oc=5\" target=\"_blank\">Former Zhejiang financial affairs official Bao Chuntian turns himself in</a>&nbsp;&nbsp;<fon",
-   "published": "2026-11-27T11:06:33+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "US tightens chip exports: Which Singapore firms face pressure and which are more resilient? - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaklVUC1abFo5SENUS0VYV1lzUGt3ekQyN2ZQS05kSkNORGxDOWVtQVEtWVdvYk9zNlZwdWJMM2lrUjhMQXB1ZUdsWm9TUW93b0F6a1gtN0lLd2lIeExNbTVnQjlTa1ctS29WVkVpWHFfRm42S3JZQ2hyTGZJTDlQM0VuWmRuZGwyX3h2blBPNHJyX3JKT3pXc1I1eUJYdXI3MDJoYW1UcVJHV3FQeFdwdmd0TkRjM2tiWi1uMzZRMmI5Uy01Z1J3azdHWGFmZzk4cHc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaklVUC1abFo5SENUS0VYV1lzUGt3ekQyN2ZQS05kSkNORGxDOWVtQVEtWVdvYk9zNlZwdWJMM2lrUjhMQXB1ZUdsWm9TUW93b0F6a1gtN0lLd2lIeExNbTVnQjlTa1ctS29WVkVpWHFfRm42S3JZQ2hyTGZJTDlQM0VuWmRuZGwyX3h2blBPNHJyX3JKT3pXc1I1eUJYdXI3MDJoYW1UcVJHV3FQeFdwdmd0TkRjM2tiWi1uMzZRMmI5Uy01Z1J3azdHWGFmZzk4cHc?oc=5\" target=\"_blank\">US tightens chip exports: Which Singapore fi",
-   "published": "2026-11-27T11:49:09+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "Russian sabotage in Europe rises 16%: Think tank report - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajVoazhZUDVjaVNsajh5T2Z6SjhNeHlGLVZrM0hjRzN6RmNQWjBqdmZmZ1M4cVVFZE1vaFdzU3N1ZGNzeWNRYTRjdDRnUXp5bGJSZTQteW1NZXFGNzJ5dTVlMGRlUFBwallQSS02U1lMUzB4WnFvNGR1a2tFekhhdlN5anByck56dWVPSTVuVi1uZkRT?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOajVoazhZUDVjaVNsajh5T2Z6SjhNeHlGLVZrM0hjRzN6RmNQWjBqdmZmZ1M4cVVFZE1vaFdzU3N1ZGNzeWNRYTRjdDRnUXp5bGJSZTQteW1NZXFGNzJ5dTVlMGRlUFBwallQSS02U1lMUzB4WnFvNGR1a2tFekhhdlN5anByck56dWVPSTVuVi1uZkRT?oc=5\" target=\"_blank\">Russian sabotage in Europe rises 16%: Think tank report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-27T09:17:52+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "CCS study: AI could fuel fake reviews and price collusion - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDhBTmhrODhpUkM5NkJsWjB4b3o2MUtJS1pyVW1SQkZnTnlBLWRzenYtd3BKZm4wenRmamVDME9TM1Q3VkVlVGlLcWVTMHJ4RjRQYlNqUWM3V2FTVUdsa1E3Rk5wUG5yUGZsS25OeTJNMmpnb2RuQWd3LWJNelV5dU5xMG44ZlBsVnFSSmJ0VG42SmpQY3JkRHJuM2QxR29teHc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDhBTmhrODhpUkM5NkJsWjB4b3o2MUtJS1pyVW1SQkZnTnlBLWRzenYtd3BKZm4wenRmamVDME9TM1Q3VkVlVGlLcWVTMHJ4RjRQYlNqUWM3V2FTVUdsa1E3Rk5wUG5yUGZsS25OeTJNMmpnb2RuQWd3LWJNelV5dU5xMG44ZlBsVnFSSmJ0VG42SmpQY3JkRHJuM2QxR29teHc?oc=5\" target=\"_blank\">CCS study: AI could fuel fake reviews and price collusion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-27T09:21:57+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "AI attacks leave less time to patch vulnerabilities, could mean more service disruptions: OCBC’s CEO - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT2ZObFlxSDBkREdrT3RZb0hDMTR5MkxXRU03VTg0TEcyaGZUYkd1ZUZ1ZGlHQXI4eU42OEFBNVB4enFjQ2ZHTXphX3h2ZWg1cU1XZWE1Qm9Pcm41aTNsd2RsM3Y0OTlQNVZ3VEgtZjJ5OHh3Yll4aDVzZVlXcS11eG8zRUp3SU5mTkYxQ0k2OGNrT0R1RnFWZnFfY3lDUVlHN3hnS2xuTFRxOWZOSkJIVkk5SEpqVlQzY21oM3NmbmxGZTZqd3FPOXJjck5iaXVJN3JIMGlkSXQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT2ZObFlxSDBkREdrT3RZb0hDMTR5MkxXRU03VTg0TEcyaGZUYkd1ZUZ1ZGlHQXI4eU42OEFBNVB4enFjQ2ZHTXphX3h2ZWg1cU1XZWE1Qm9Pcm41aTNsd2RsM3Y0OTlQNVZ3VEgtZjJ5OHh3Yll4aDVzZVlXcS11eG8zRUp3SU5mTkYxQ0k2OGNrT0R1RnFWZnFfY3lDUVlHN3hnS2xuTFRxOWZOSkJIVkk5SEpqVlQzY21oM3NmbmxGZTZqd3FPOXJjck5iaXVJN3JIMGlkSXQ?oc=5\" target=\"_blank\">AI attacks leave less time to patch ",
-   "published": "2026-11-27T08:30:55+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "[Opinion] The Jensen Huang affair and ‘ethics-centrism’ - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWndGRmkxN1NYWlBiQUZrZmhXNUwwa1RaOUJjVklPcG5KZHFnRkZtVXB1aFNUa1h5SWpMbnE2Zk5TTVVINVptZV9paEl1Vkh2OV9KZl9RRnphenM3SFlHRzlSeXBYLXYzS09RbVNpVk1XVFgxY2Fzb183UzFCM2ltTG13OXNqVl9RcV9SWGQ2Z2hMQQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPWndGRmkxN1NYWlBiQUZrZmhXNUwwa1RaOUJjVklPcG5KZHFnRkZtVXB1aFNUa1h5SWpMbnE2Zk5TTVVINVptZV9paEl1Vkh2OV9KZl9RRnphenM3SFlHRzlSeXBYLXYzS09RbVNpVk1XVFgxY2Fzb183UzFCM2ltTG13OXNqVl9RcV9SWGQ2Z2hMQQ?oc=5\" target=\"_blank\">[Opinion] The Jensen Huang affair and ‘ethics-centrism’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-27T09:19:43+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "China prepares tailored space meals for Pakistani astronauts - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXkwTTZKdUZRRG9qM1RibmI2eWJSQ01oWWx1dVlaeHkyOVhETTFrWkpkQmdnSlJnV1czc1dlSkhwSzBHdWszUzg4VWc1Qi1sODVjRzRHYXlTRFp6ZHVkM1RBYk90QmJjU3FKaXNWOGRwTXZ0OGlQUnA1aU1oSmVuWU85UkZjZmFKWDdsYVEtUDd3NGEzb3BJdWJhbGU?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXkwTTZKdUZRRG9qM1RibmI2eWJSQ01oWWx1dVlaeHkyOVhETTFrWkpkQmdnSlJnV1czc1dlSkhwSzBHdWszUzg4VWc1Qi1sODVjRzRHYXlTRFp6ZHVkM1RBYk90QmJjU3FKaXNWOGRwTXZ0OGlQUnA1aU1oSmVuWU85UkZjZmFKWDdsYVEtUDd3NGEzb3BJdWJhbGU?oc=5\" target=\"_blank\">China prepares tailored space meals for Pakistani astronauts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-27T07:22:20+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "Contracts signed for Singtel-backed Vietnam–Thailand–Singapore subsea cable | Lianhe Zaobao - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaWhDWVVoaGRSWTJONWxocERlX0RTOHBwME1tU0pFd0tZdEdXOEwyVW1qMkNreDNkMDhOZ2dLdzBzb2R4eUxHMlZHYjJxY1Z0el85Q0Y1em5ZTjk2V1VIdHNwaEFJc3FVOXJhZWhCYWxEUFJMZzlTQ0I4ODdsZUxEYW1fRjhzMkxwbi1XMjdqem8yckt5eGs5Wlp3UVEyaTZvSzhqTEl6UzIwbWE4UENpZkZCTXZienFmd1I3dy1MY1VaS1o0ZmQ5Nk5qekx0SElyUDVBV0ZzTG8?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaWhDWVVoaGRSWTJONWxocERlX0RTOHBwME1tU0pFd0tZdEdXOEwyVW1qMkNreDNkMDhOZ2dLdzBzb2R4eUxHMlZHYjJxY1Z0el85Q0Y1em5ZTjk2V1VIdHNwaEFJc3FVOXJhZWhCYWxEUFJMZzlTQ0I4ODdsZUxEYW1fRjhzMkxwbi1XMjdqem8yckt5eGs5Wlp3UVEyaTZvSzhqTEl6UzIwbWE4UENpZkZCTXZienFmd1I3dy1MY1VaS1o0ZmQ5Nk5qekx0SElyUDVBV0ZzTG8?oc=5\" target=\"_blank\">Contracts signed for Singtel-backed ",
-   "published": "2026-11-27T07:08:41+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
-   "title": "China’s A-shares surge after State Council signals market support - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUJwZi1zU3ZYZGRVaWhlaXl6WGxobDF2MmRGelVFd281ZlR3cDJUQ1dDZjd6eHpIR09nY1hPbzlJRld6aGVlaDRSUDNNYnJUTnBzN1hTUG5RNkVsbFNMRUc2MlkxN25ETFQ1Mi1XTjNDdE9hdm9NM0JZSExKM0Fva1k0UGFMd1owUW02Z1VxZWY3cDJRNVl0SUNLZ08zRmxCZUZXNg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxObUJwZi1zU3ZYZGRVaWhlaXl6WGxobDF2MmRGelVFd281ZlR3cDJUQ1dDZjd6eHpIR09nY1hPbzlJRld6aGVlaDRSUDNNYnJUTnBzN1hTUG5RNkVsbFNMRUc2MlkxN25ETFQ1Mi1XTjNDdE9hdm9NM0JZSExKM0Fva1k0UGFMd1owUW02Z1VxZWY3cDJRNVl0SUNLZ08zRmxCZUZXNg?oc=5\" target=\"_blank\">China’s A-shares surge after State Council signals market support</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合",
-   "published": "2026-11-27T07:17:42+00:00"
+   "title": "S&P cuts France’s outlook to “negative” amid political turmoil and recession - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0RGbkl6NThuSUNaZGFqSFNYMUxDTFBkTG5abEMxRWNPWEd0SnB2OG1TVlp5SEFOTlNtR1k3SW8zUG9vRVNsVU1SM19RVGlUaGcxZnlsdXhBcjloREJjV3k1SzdNOGpza2R3TVhsVHdRWDdqN2hUYjA4ckJncDlNblFKaU8xTk9WZm95M0tDMnlxbXZZeFVKRy1WSlE4eU1iZ0Q3UFI0eHdkYnFwdmc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0RGbkl6NThuSUNaZGFqSFNYMUxDTFBkTG5abEMxRWNPWEd0SnB2OG1TVlp5SEFOTlNtR1k3SW8zUG9vRVNsVU1SM19RVGlUaGcxZnlsdXhBcjloREJjV3k1SzdNOGpza2R3TVhsVHdRWDdqN2hUYjA4ckJncDlNblFKaU8xTk9WZm95M0tDMnlxbXZZeFVKRy1WSlE4eU1iZ0Q3UFI0eHdkYnFwdmc?oc=5\" target=\"_blank\">S&P cuts France’s outlook to “negative” amid political turmoil and recession</a>&nbsp;&nbsp;",
+   "published": "2026-11-28T13:36:29+00:00"
   },
   {
    "source": "联合早报-财经",
@@ -3879,19 +3807,64 @@
    "source": "联合早报-财经",
    "side": "C",
    "tier": "P2",
-   "title": "Proposed US tariffs to affect S$9.4 billion of Singapore goods; DPM Gan surprised by US comments on CPF scheme - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDlRUEtEZmZSaEFYYlNYT0J5ekxZaUFNNTU5bTNwbjJsR0t3ckZWeUF5cFJJWmdCM2ZId3pRSHBpZWV4dnJ3UDcwMzdaS1p0aWwxQWhHSmc1SF93UlFDWHBfcE1RLXR0TU5LRVd1dXFpZzVMdDJ1a0hLaEg5UXBQY2Yzc2lUTHE1N3ZSbHZ1VDVNNi14eUltbmt4YThvRlhaRTYzQjRmMHU5ZzA1WUFHWTFJeko1cVFqSGxhYXp4cmFLb2FLby1IZ0RPLTRJWjR2N0ZYeDNGdzUtbjg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDlRUEtEZmZSaEFYYlNYT0J5ekxZaUFNNTU5bTNwbjJsR0t3ckZWeUF5cFJJWmdCM2ZId3pRSHBpZWV4dnJ3UDcwMzdaS1p0aWwxQWhHSmc1SF93UlFDWHBfcE1RLXR0TU5LRVd1dXFpZzVMdDJ1a0hLaEg5UXBQY2Yzc2lUTHE1N3ZSbHZ1VDVNNi14eUltbmt4YThvRlhaRTYzQjRmMHU5ZzA1WUFHWTFJeko1cVFqSGxhYXp4cmFLb2FLby1IZ0RPLTRJWjR2N0ZYeDNGdzUtbjg?oc=5\" target=\"_blank\">Proposed US tariffs to affect S$",
-   "published": "2026-11-27T03:00:44+00:00"
+   "title": "Seniors hooked on AI short dramas may be socially isolated - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHdfczZHQ0djX2xFbllOcWVfY0tyM2dJZWFnenFTRGotYldfZWJZMkpKdnAtbnd1czNRRTM0TVotYWFlZTlPOW1rQS1xTUx2cEF2YXgwV25DOGIxRGZOTTY1cGk5dndRUy1lVkpDY2lNUEQ0UElCRTZPRUh1eHdrTjdSbzZsQjRwSkNGS3hINlNHODQ3XzJuRFJWaFdmRVdq?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHdfczZHQ0djX2xFbllOcWVfY0tyM2dJZWFnenFTRGotYldfZWJZMkpKdnAtbnd1czNRRTM0TVotYWFlZTlPOW1rQS1xTUx2cEF2YXgwV25DOGIxRGZOTTY1cGk5dndRUy1lVkpDY2lNUEQ0UElCRTZPRUh1eHdrTjdSbzZsQjRwSkNGS3hINlNHODQ3XzJuRFJWaFdmRVdq?oc=5\" target=\"_blank\">Seniors hooked on AI short dramas may be socially isolated</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T08:03:53+00:00"
   },
   {
    "source": "联合早报-财经",
    "side": "C",
    "tier": "P2",
-   "title": "Think tank warns escalating Russian sabotage in Europe could cause mass casualties - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHBrdEhGZEltUkJUaUJoOXhDOGVHaW16eTV6SERsSUFDWEpGUzR0UWVQLTZLbFgwaERwaXlyYWdhckl6VkZRcm9nQTAtQ2JWcmJEQ1ZEazA5RXg5MWlxWjduTTBnbF9pbWxpd2tnaG83YXRUek5ldGVLUm92TVFueld0aTBVZlpUTndhY1czYU1UZ3ozOU9QUUdYaDRJVllsU0Z1Yk9KTHRnamtuTy11Ql9HbXJfT3MybmtZ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHBrdEhGZEltUkJUaUJoOXhDOGVHaW16eTV6SERsSUFDWEpGUzR0UWVQLTZLbFgwaERwaXlyYWdhckl6VkZRcm9nQTAtQ2JWcmJEQ1ZEazA5RXg5MWlxWjduTTBnbF9pbWxpd2tnaG83YXRUek5ldGVLUm92TVFueld0aTBVZlpUTndhY1czYU1UZ3ozOU9QUUdYaDRJVllsU0Z1Yk9KTHRnamtuTy11Ql9HbXJfT3MybmtZ?oc=5\" target=\"_blank\">Think tank warns escalating Russian sabotage in Europe could cause mass cas",
-   "published": "2026-11-26T23:50:12+00:00"
+   "title": "China’s A-shares surge after State Council signals market support - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUJwZi1zU3ZYZGRVaWhlaXl6WGxobDF2MmRGelVFd281ZlR3cDJUQ1dDZjd6eHpIR09nY1hPbzlJRld6aGVlaDRSUDNNYnJUTnBzN1hTUG5RNkVsbFNMRUc2MlkxN25ETFQ1Mi1XTjNDdE9hdm9NM0JZSExKM0Fva1k0UGFMd1owUW02Z1VxZWY3cDJRNVl0SUNLZ08zRmxCZUZXNg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxObUJwZi1zU3ZYZGRVaWhlaXl6WGxobDF2MmRGelVFd281ZlR3cDJUQ1dDZjd6eHpIR09nY1hPbzlJRld6aGVlaDRSUDNNYnJUTnBzN1hTUG5RNkVsbFNMRUc2MlkxN25ETFQ1Mi1XTjNDdE9hdm9NM0JZSExKM0Fva1k0UGFMd1owUW02Z1VxZWY3cDJRNVl0SUNLZ08zRmxCZUZXNg?oc=5\" target=\"_blank\">China’s A-shares surge after State Council signals market support</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合",
+   "published": "2026-11-27T07:17:42+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "US tightens chip exports: Which Singapore firms face pressure and which are more resilient? - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaklVUC1abFo5SENUS0VYV1lzUGt3ekQyN2ZQS05kSkNORGxDOWVtQVEtWVdvYk9zNlZwdWJMM2lrUjhMQXB1ZUdsWm9TUW93b0F6a1gtN0lLd2lIeExNbTVnQjlTa1ctS29WVkVpWHFfRm42S3JZQ2hyTGZJTDlQM0VuWmRuZGwyX3h2blBPNHJyX3JKT3pXc1I1eUJYdXI3MDJoYW1UcVJHV3FQeFdwdmd0TkRjM2tiWi1uMzZRMmI5Uy01Z1J3azdHWGFmZzk4cHc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaklVUC1abFo5SENUS0VYV1lzUGt3ekQyN2ZQS05kSkNORGxDOWVtQVEtWVdvYk9zNlZwdWJMM2lrUjhMQXB1ZUdsWm9TUW93b0F6a1gtN0lLd2lIeExNbTVnQjlTa1ctS29WVkVpWHFfRm42S3JZQ2hyTGZJTDlQM0VuWmRuZGwyX3h2blBPNHJyX3JKT3pXc1I1eUJYdXI3MDJoYW1UcVJHV3FQeFdwdmd0TkRjM2tiWi1uMzZRMmI5Uy01Z1J3azdHWGFmZzk4cHc?oc=5\" target=\"_blank\">US tightens chip exports: Which Singapore fi",
+   "published": "2026-11-27T11:49:09+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "DPP retains Tainan as KMT’s Hsieh Lung-chieh concedes defeat - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzQtOGY0dG5lZzRIajBqUC13THYtMDVLVUtMSVZ1RTlrMmtTMWJreWg3RWlETHNzZlMxaHB1VzVIbnBIM1BlOE1ONnhSRll5UDlab20xV0tXS1RmWE9vM2lQYW0tT2ZwaVhVa3RtMktNYnp5T0dlRGllNHhWUWVOaWxtUzdkUU1CYXNwTTV0OE1MUFZUSEhfTUw3UE4?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzQtOGY0dG5lZzRIajBqUC13THYtMDVLVUtMSVZ1RTlrMmtTMWJreWg3RWlETHNzZlMxaHB1VzVIbnBIM1BlOE1ONnhSRll5UDlab20xV0tXS1RmWE9vM2lQYW0tT2ZwaVhVa3RtMktNYnp5T0dlRGllNHhWUWVOaWxtUzdkUU1CYXNwTTV0OE1MUFZUSEhfTUw3UE4?oc=5\" target=\"_blank\">DPP retains Tainan as KMT’s Hsieh Lung-chieh concedes defeat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T11:39:22+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "Tengah opens first allotment garden, with plots available for rent - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUE0UjRzUHZBWERGTzdmTU44VGFKUUZoNE5sM0pLcGt5VUROY0tvczFCY2x4SzBEbnZNUEY1em9EMm55U3lNNVlqVGRhMmxKbHRGMElOeVpEX0I1YlNiX3Z0bGdwODB1cUFFRjhkMk9ZeUVmaF9YQXlHZEczNDdWTTVyZ1FmLWVmREFTVXdKeWlSMkdfdXZfZ0ZpbnV3V1JfR0E?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUE0UjRzUHZBWERGTzdmTU44VGFKUUZoNE5sM0pLcGt5VUROY0tvczFCY2x4SzBEbnZNUEY1em9EMm55U3lNNVlqVGRhMmxKbHRGMElOeVpEX0I1YlNiX3Z0bGdwODB1cUFFRjhkMk9ZeUVmaF9YQXlHZEczNDdWTTVyZ1FmLWVmREFTVXdKeWlSMkdfdXZfZ0ZpbnV3V1JfR0E?oc=5\" target=\"_blank\">Tengah opens first allotment garden, with plots available for rent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报",
+   "published": "2026-11-28T15:57:45+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "[Perspective] Reading China’s economic divide in the comments section - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUtLUHQzejJpQWhIZnJBajdEY01kZ3cxSmRpcHJOYkY5TENDRjVBRHVqZ2RxdFZpa3NMU2pCQ190TXZLaUIyaU1MZDBZYURwZXM1dWZSMlVDOGd0Xy1PVjk5dEctUTgxMXpocXVVMV9CWWp3WDRBSkw3dE9OZkhIbzVYTTVROE9CSGZLQVlISHlhOUVpQUFFNkxZVmo4QnIx?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUtLUHQzejJpQWhIZnJBajdEY01kZ3cxSmRpcHJOYkY5TENDRjVBRHVqZ2RxdFZpa3NMU2pCQ190TXZLaUIyaU1MZDBZYURwZXM1dWZSMlVDOGd0Xy1PVjk5dEctUTgxMXpocXVVMV9CWWp3WDRBSkw3dE9OZkhIbzVYTTVROE9CSGZLQVlISHlhOUVpQUFFNkxZVmo4QnIx?oc=5\" target=\"_blank\">[Perspective] Reading China’s economic divide in the comments section</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报",
+   "published": "2026-11-28T08:14:04+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "[Opinion] The Jensen Huang affair and ‘ethics-centrism’ - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWndGRmkxN1NYWlBiQUZrZmhXNUwwa1RaOUJjVklPcG5KZHFnRkZtVXB1aFNUa1h5SWpMbnE2Zk5TTVVINVptZV9paEl1Vkh2OV9KZl9RRnphenM3SFlHRzlSeXBYLXYzS09RbVNpVk1XVFgxY2Fzb183UzFCM2ltTG13OXNqVl9RcV9SWGQ2Z2hMQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPWndGRmkxN1NYWlBiQUZrZmhXNUwwa1RaOUJjVklPcG5KZHFnRkZtVXB1aFNUa1h5SWpMbnE2Zk5TTVVINVptZV9paEl1Vkh2OV9KZl9RRnphenM3SFlHRzlSeXBYLXYzS09RbVNpVk1XVFgxY2Fzb183UzFCM2ltTG13OXNqVl9RcV9SWGQ2Z2hMQQ?oc=5\" target=\"_blank\">[Opinion] The Jensen Huang affair and ‘ethics-centrism’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-27T09:19:43+00:00"
   },
   {
    "source": "联合早报-财经",
@@ -3906,28 +3879,73 @@
    "source": "联合早报-财经",
    "side": "C",
    "tier": "P2",
-   "title": "Russia-Ukraine war - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ucmtLX3NmQ2ZnNnFhTFNHcWdkdkZ0aVJaal9MMTMxSjJOWDB0NVhLeF9GQXhWZlJYNU9YN0R0bTVCc1ZMcXVCN1hoT1kxblZoS1FHc3ctQk13R2dPSjU0SFdYY053dFB0QlN2VUhzUVQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9ucmtLX3NmQ2ZnNnFhTFNHcWdkdkZ0aVJaal9MMTMxSjJOWDB0NVhLeF9GQXhWZlJYNU9YN0R0bTVCc1ZMcXVCN1hoT1kxblZoS1FHc3ctQk13R2dPSjU0SFdYY053dFB0QlN2VUhzUVQ?oc=5\" target=\"_blank\">Russia-Ukraine war</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-28T21:41:47+00:00"
-  },
-  {
-   "source": "联合早报-财经",
-   "side": "C",
-   "tier": "P2",
    "title": "Monkey raids Woodlands flats for fruit and biscuits, leaves eggs smashed - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmdVajdCOHAwb0JraVRuZzAwWHRHaWJxUGZWOURQMnRVQUxWbkh2R2J5dGhYcHItVi14ektSRTJwLVo5bDczajQ2Yjk5b2JsLUtZYm1WYS03eDlmdEZiek5wSDJCX3RMRFlJM2VXQjl4bjVpOW9MZzlYZ2dBdmV4dWhtQi1yTnVRamhTRmlkS0ZQQV9xQ3FHRno5cHBQcHg1YTFOM3RkQk1zQ2t1S3RDZDBmTkdNYl95VUFkcGV1bkstNTBUcUUzZHVQbTE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmdVajdCOHAwb0JraVRuZzAwWHRHaWJxUGZWOURQMnRVQUxWbkh2R2J5dGhYcHItVi14ektSRTJwLVo5bDczajQ2Yjk5b2JsLUtZYm1WYS03eDlmdEZiek5wSDJCX3RMRFlJM2VXQjl4bjVpOW9MZzlYZ2dBdmV4dWhtQi1yTnVRamhTRmlkS0ZQQV9xQ3FHRno5cHBQcHg1YTFOM3RkQk1zQ2t1S3RDZDBmTkdNYl95VUFkcGV1bkstNTBUcUUzZHVQbTE?oc=5\" target=\"_blank\">Monkey raids Woodlands flats for fruit and biscuits,",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3d2YlUyOFZmWmw1cWNqeWg5a3FIQVItUDRUOHctLWNiLXhNN2dhdEV1LTFMTnVVR2xSc01ES3F2TS1RakxsRjNXSjBvT3RqYW5PN1RkeUZLVUx6ZHM0OFZSUlBacmRuUktMWUQ4SFU5UHoteXFqMkRwbDdaWGtpbm5hdm5JbmNPcUE1Ulltb2Q0UWpZT2pLTm9ZX1B0bHBfQkNkV2dMOE5CN1VJaTFWeg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3d2YlUyOFZmWmw1cWNqeWg5a3FIQVItUDRUOHctLWNiLXhNN2dhdEV1LTFMTnVVR2xSc01ES3F2TS1RakxsRjNXSjBvT3RqYW5PN1RkeUZLVUx6ZHM0OFZSUlBacmRuUktMWUQ4SFU5UHoteXFqMkRwbDdaWGtpbm5hdm5JbmNPcUE1Ulltb2Q0UWpZT2pLTm9ZX1B0bHBfQkNkV2dMOE5CN1VJaTFWeg?oc=5\" target=\"_blank\">Monkey raids Woodlands flats for fruit and biscuits, leaves eggs smashed</a>&nbsp;&nbsp;<",
    "published": "2026-11-28T04:39:51+00:00"
   },
   {
    "source": "联合早报-财经",
    "side": "C",
    "tier": "P2",
-   "title": "Chip - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tQy1zcmZHRUV6ekFuT1BPY1lmbk5OTGNmVUVjOGpLS2ZLdFg4YVhLSTlDa2NYTGU2OVFLaTNqYjg1WEphZWM5UVY4djlSUU5qaHl6c0Y1bGJRWFJMcmc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tQy1zcmZHRUV6ekFuT1BPY1lmbk5OTGNmVUVjOGpLS2ZLdFg4YVhLSTlDa2NYTGU2OVFLaTNqYjg1WEphZWM5UVY4djlSUU5qaHl6c0Y1bGJRWFJMcmc?oc=5\" target=\"_blank\">Chip</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-11-27T15:00:47+00:00"
+   "title": "Vote counting begins across Taiwan as polls close in nine-in-one local elections - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVBiVGdtTG9KUHdzWmpoZ3RCRGNlVnhvZjdBUFBqdllRYk11X3pJMkdzYUlYV2dKN2l1aEQ3VGtGZWg4M2ZzQ3Z3THQ3bjduQ1RZakxFbFlRdjNCblhxZzJjVEJ5OGlocjl2T1I4MTYxTXQ3WmNyWEFtcDRxQ1FGb0gxcEVZQ2VFRHJ0UUVNUzktVkVIUVNKbXdQWlo5eGF3SzhXYnptSC13algxWTFKWQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVBiVGdtTG9KUHdzWmpoZ3RCRGNlVnhvZjdBUFBqdllRYk11X3pJMkdzYUlYV2dKN2l1aEQ3VGtGZWg4M2ZzQ3Z3THQ3bjduQ1RZakxFbFlRdjNCblhxZzJjVEJ5OGlocjl2T1I4MTYxTXQ3WmNyWEFtcDRxQ1FGb0gxcEVZQ2VFRHJ0UUVNUzktVkVIUVNKbXdQWlo5eGF3SzhXYnptSC13algxWTFKWQ?oc=5\" target=\"_blank\">Vote counting begins across Taiwan as polls close in nine-in-one local elections</a>&nbsp",
+   "published": "2026-11-28T08:04:06+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "DPP’s Puma Shen concedes defeat, says Taiwan’s democracy is the winner - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xMXNLMVl6NVJCNjNYVU8xR2JYTGZya3M2WXZmb1ZVeTJ1MzFiUDhBVU5vcDNBRl81bUpKSEZYV1MzNkZObWxfblBTR3FUS203SU56cWVRNTF6Y0ZIdWcxSEN0U3I3M3hybld3RkYwemI0VGc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE8xMXNLMVl6NVJCNjNYVU8xR2JYTGZya3M2WXZmb1ZVeTJ1MzFiUDhBVU5vcDNBRl81bUpKSEZYV1MzNkZObWxfblBTR3FUS203SU56cWVRNTF6Y0ZIdWcxSEN0U3I3M3hybld3RkYwemI0VGc?oc=5\" target=\"_blank\">DPP’s Puma Shen concedes defeat, says Taiwan’s democracy is the winner</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T11:51:36+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "Asia-Pacific stocks rebound as AI concerns ease; STI gains 32.59 points - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkEzQkhMeTFCYnVkNnBfT296Tms1dV9jUThDU0pFWEFSdnl1ak9KYzVFOTJDTDlsWE05QUlYdmVMTi1xdmFrTmVraFJwR01vUk8zc3VHM09UM3EwNlBybG9Ba2tJZVZnaG5PNUJRRy1yYXktNXQ1dnhGaml0d1daSlRVMGl4OWxDSHdJaVZ5b2ptSXhoSGdmRmdzSkJ1ejlobFdZSGJJbEY3OFFiLWN6UmhSSGc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkEzQkhMeTFCYnVkNnBfT296Tms1dV9jUThDU0pFWEFSdnl1ak9KYzVFOTJDTDlsWE05QUlYdmVMTi1xdmFrTmVraFJwR01vUk8zc3VHM09UM3EwNlBybG9Ba2tJZVZnaG5PNUJRRy1yYXktNXQ1dnhGaml0d1daSlRVMGl4OWxDSHdJaVZ5b2ptSXhoSGdmRmdzSkJ1ejlobFdZSGJJbEY3OFFiLWN6UmhSSGc?oc=5\" target=\"_blank\">Asia-Pacific stocks rebound as AI concerns ease; STI gains 32.59 points</a>&nbsp;&nb",
+   "published": "2026-11-27T10:37:12+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "Lai Ka-ying’s journey home from space sows seeds of science in Hong Kong - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTk4VFVJbU5tZ1NMRlM5ak1zcE9ESVVPSFQ4NGctZEpxaTYzSURzRDdyakV1R05TNGg3eHpyMkRGRzh4QWFuYVo4VWJET3Q1NGJhUmc2OUFLXzlNV0xVUmtrX0x2WW0ybm4tSUp0TlNfc0lhQzZHMVBtcU9CLWxhVU0zWjRIQ29lb0dfQ2F0OG1pSXA5bDVFbGg1Rk90VWZTeWc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTk4VFVJbU5tZ1NMRlM5ak1zcE9ESVVPSFQ4NGctZEpxaTYzSURzRDdyakV1R05TNGg3eHpyMkRGRzh4QWFuYVo4VWJET3Q1NGJhUmc2OUFLXzlNV0xVUmtrX0x2WW0ybm4tSUp0TlNfc0lhQzZHMVBtcU9CLWxhVU0zWjRIQ29lb0dfQ2F0OG1pSXA5bDVFbGg1Rk90VWZTeWc?oc=5\" target=\"_blank\">Lai Ka-ying’s journey home from space sows seeds of science in Hong Kong</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
+   "published": "2026-11-28T00:22:42+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "DPP’s Ho Hsin-chun passes 500,000 votes in Taichung mayoral race - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGItV1RIMGNZZjRpQXY1X214THZ3Qmp3U0FCRk5LeWVZNGN1YjVwWTRGZTNIZ2IxZmpBSG5pZ0RGVkhVUVNVdjBxaXhNdW9HRVc4c25qcl9PSWRsV1NDck1SUWhkWUJEejExME0tZDFSOEw4MTFqRGxyXzhnalcwY0t4dEVpMVpkYnZtZ0hlNGVFbmpjYVpJbThZRTc4bTRn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGItV1RIMGNZZjRpQXY1X214THZ3Qmp3U0FCRk5LeWVZNGN1YjVwWTRGZTNIZ2IxZmpBSG5pZ0RGVkhVUVNVdjBxaXhNdW9HRVc4c25qcl9PSWRsV1NDck1SUWhkWUJEejExME0tZDFSOEw4MTFqRGxyXzhnalcwY0t4dEVpMVpkYnZtZ0hlNGVFbmpjYVpJbThZRTc4bTRn?oc=5\" target=\"_blank\">DPP’s Ho Hsin-chun passes 500,000 votes in Taichung mayoral race</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</fon",
+   "published": "2026-11-28T11:51:27+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "Chiang Wan-an leads Puma Shen in tight Taipei mayoral race - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZXljR1ZyUjAtSW5PSHdfSF9GeVVwSGFEX1dZci1DRDNkaFpqQ0NFaTdhckxfUXVFZ3IzTEJmUmY0TTJ4N0cxd3VreEh5X2ZubUZuZjBKUkJ6TVZzWXBPUnBNSWtZTWkyS1FjaGk1TzU2U0NEOHJFYkR3Um9fSkg1d0U0M0M3NVZaalRoTXdUT2RkM09mMG9z?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOZXljR1ZyUjAtSW5PSHdfSF9GeVVwSGFEX1dZci1DRDNkaFpqQ0NFaTdhckxfUXVFZ3IzTEJmUmY0TTJ4N0cxd3VreEh5X2ZubUZuZjBKUkJ6TVZzWXBPUnBNSWtZTWkyS1FjaGk1TzU2U0NEOHJFYkR3Um9fSkg1d0U0M0M3NVZaalRoTXdUT2RkM09mMG9z?oc=5\" target=\"_blank\">Chiang Wan-an leads Puma Shen in tight Taipei mayoral race</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T09:00:14+00:00"
+  },
+  {
+   "source": "联合早报-财经",
+   "side": "C",
+   "tier": "P2",
+   "title": "Chen Su-yueh wins Changhua, ending eight years of KMT rule - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlRjU3hWNzdROGZkLTZJeUpNTGtDVTdkY19hZ3FIdmlGNVg1WEhYS3BCeFY1cEVGNXBWTk5uNndPWUphbnVRelhRSndndVhEZ2lQWG14SnJFMHBsZjZwaXVVNUwtdm5WdEhPMWJuNEtJcXFEdkNLa2V3dzhhR1VSS1NiaFpQM2xpQzFJMmkxdElvajg5SkRaQXRR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlRjU3hWNzdROGZkLTZJeUpNTGtDVTdkY19hZ3FIdmlGNVg1WEhYS3BCeFY1cEVGNXBWTk5uNndPWUphbnVRelhRSndndVhEZ2lQWG14SnJFMHBsZjZwaXVVNUwtdm5WdEhPMWJuNEtJcXFEdkNLa2V3dzhhR1VSS1NiaFpQM2xpQzFJMmkxdElvajg5SkRaQXRR?oc=5\" target=\"_blank\">Chen Su-yueh wins Changhua, ending eight years of KMT rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-11-28T11:38:02+00:00"
   },
   {
    "source": "StraitsTimes-Biz",
@@ -4113,6 +4131,15 @@
    "source": "CNA-Asia",
    "side": "C",
    "tier": "P2",
+   "title": "Spain heads to polls with far right in sight of power",
+   "link": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151",
+   "desc": "",
+   "published": "2026-11-29T00:23:50+00:00"
+  },
+  {
+   "source": "CNA-Asia",
+   "side": "C",
+   "tier": "P2",
    "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
    "link": "https://www.channelnewsasia.com/sport/kabayel-makes-quick-work-hysa-retain-wbc-heavyweight-belt-6590016",
    "desc": "",
@@ -4180,6 +4207,24 @@
    "link": "https://www.channelnewsasia.com/sport/russell-takes-qatar-pole-ahead-frustrated-antonelli-6589811",
    "desc": "",
    "published": "2026-11-28T19:10:53+00:00"
+  },
+  {
+   "source": "JapanTimes",
+   "side": "C",
+   "tier": "P2",
+   "title": "Iran used Starlink in attacks on U.S. forces, report says",
+   "link": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+   "desc": "SpaceX CEO Elon Musk became enraged upon learning of two unauthorized uses of Starlink.",
+   "published": "2026-11-28T23:18:00+00:00"
+  },
+  {
+   "source": "JapanTimes",
+   "side": "C",
+   "tier": "P2",
+   "title": "Earthquake and multiple aftershocks rattle Los Angeles",
+   "link": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+   "desc": "The quake triggered car alarms, shattered windows at the airport and sent smoke billowing from a refinery as automated safety procedures activated.",
+   "published": "2026-11-28T23:18:00+00:00"
   },
   {
    "source": "JapanTimes",
@@ -4335,22 +4380,31 @@
    "published": "2026-11-27T23:39:00+00:00"
   },
   {
-   "source": "JapanTimes",
+   "source": "AlJazeera",
    "side": "C",
    "tier": "P2",
-   "title": "Suzuki to domestically produce rare metal-free EV batteries",
-   "link": "https://www.japantimes.co.jp/business/2026/11/27/companies/suzuki-rare-metal-free-batteries/",
-   "desc": "By making rare metal-free batteries, the company aims to curb procurement risks for materials for which Japan relies on imports.",
-   "published": "2026-11-27T08:25:00+00:00"
+   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+   "desc": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+   "published": "2026-11-29T00:25:48+00:00"
   },
   {
-   "source": "JapanTimes",
+   "source": "AlJazeera",
    "side": "C",
    "tier": "P2",
-   "title": "A documentarian’s painstaking portrait of Bunyo Ishikawa, the ‘Battlefield Bohemian’",
-   "link": "https://www.japantimes.co.jp/culture/2026/11/27/film/bunyo-ishikawa-documentary-atsunori-kawamura-interview/",
-   "desc": "Former NHK director Atsunori Kawamura spent seven years making his documentary about a photojournalist on the front lines.",
-   "published": "2026-11-27T07:45:00+00:00"
+   "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+   "desc": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+   "published": "2026-11-29T00:00:47+00:00"
+  },
+  {
+   "source": "AlJazeera",
+   "side": "C",
+   "tier": "P2",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "desc": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+   "published": "2026-11-28T23:57:47+00:00"
   },
   {
    "source": "AlJazeera",
@@ -4423,51 +4477,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
    "desc": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
    "published": "2026-11-28T15:59:08+00:00"
-  },
-  {
-   "source": "AlJazeera",
-   "side": "C",
-   "tier": "P2",
-   "title": "Albania police, protesters clash as thousands rally against the government",
-   "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-   "desc": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
-   "published": "2026-11-28T14:50:01+00:00"
-  },
-  {
-   "source": "AlJazeera",
-   "side": "C",
-   "tier": "P2",
-   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-   "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-   "desc": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-   "published": "2026-11-28T13:42:53+00:00"
-  },
-  {
-   "source": "AlJazeera",
-   "side": "C",
-   "tier": "P2",
-   "title": "Putin unveils new nuclear submarine",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-   "desc": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-   "published": "2026-11-28T13:32:51+00:00"
-  },
-  {
-   "source": "AlJazeera",
-   "side": "C",
-   "tier": "P2",
-   "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-   "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-   "desc": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.",
-   "published": "2026-11-28T13:24:24+00:00"
-  },
-  {
-   "source": "AlJazeera",
-   "side": "C",
-   "tier": "P2",
-   "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-   "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-   "desc": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-   "published": "2026-11-28T13:12:56+00:00"
   },
   {
    "source": "IRNA-EN",
@@ -4752,6 +4761,15 @@
    "source": "ArabNews",
    "side": "C",
    "tier": "P2",
+   "title": "Iran’s flogging of singer was warning from anxious hard-liners, insiders say - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHkxcmJGZWk3TjIxRUw1NE1SUHdOc2w3M2xnaks4YXdGc0hsZHJpT3dxNmZuemdDSmRscl9aOGVsTmxLRFJLRTdJbUtaQVRGUDlKUVpKY0t0X1A5Y042ZnR0S3I2dENQamtmR1h4WlpyaEYySGtBdk90eUVFSTJyNWZ3OTRrN044MGVWd1l0SHlkc0J0ajdOU2dwNkdZNDhLa2U5LUc2bmFWbHpRb1NTZVVNVlN1MVpKYjFB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHkxcmJGZWk3TjIxRUw1NE1SUHdOc2w3M2xnaks4YXdGc0hsZHJpT3dxNmZuemdDSmRscl9aOGVsTmxLRFJLRTdJbUtaQVRGUDlKUVpKY0t0X1A5Y042ZnR0S3I2dENQamtmR1h4WlpyaEYySGtBdk90eUVFSTJyNWZ3OTRrN044MGVWd1l0SHlkc0J0ajdOU2dwNkdZNDhLa2U5LUc2bmFWbHpRb1NTZVVNVlN1MVpKYjFB?oc=5\" target=\"_blank\">Iran’s flogging of singer was warning from anxious hard-liners, insiders sa",
+   "published": "2026-11-28T08:41:13+00:00"
+  },
+  {
+   "source": "ArabNews",
+   "side": "C",
+   "tier": "P2",
    "title": "Syria security forces suffer four deaths in separate attacks in Deir Ezzor, Daraa - Arab News",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDhPbGhxdzJYWW5lbmNiTmVmUDlPUUxldlFRRTNfcDlxZzhSd2ExOE5SNkZDOHJ2eks5LTkzQ0tySk9CbFpFenI1cHNmdGpfY2czWnp6dktJMm84Sjdyc21oMFpoaG9BVVNyeFZOanZSekZFdzg4aG4wUWpSTk5tT3VHbEJxdkRhV0dzWEVoWDRYeVFuWm5nZU15TkhRWENZM1AtOWpmZGdjUHptUDhfWGc0RG9aY3RNVS1QcXJYc3RvVFk?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDhPbGhxdzJYWW5lbmNiTmVmUDlPUUxldlFRRTNfcDlxZzhSd2ExOE5SNkZDOHJ2eks5LTkzQ0tySk9CbFpFenI1cHNmdGpfY2czWnp6dktJMm84Sjdyc21oMFpoaG9BVVNyeFZOanZSekZFdzg4aG4wUWpSTk5tT3VHbEJxdkRhV0dzWEVoWDRYeVFuWm5nZU15TkhRWENZM1AtOWpmZGdjUHptUDhfWGc0RG9aY3RNVS1QcXJYc3RvVFk?oc=5\" target=\"_blank\">Syria security forces suffer four deaths in separate attacks in ",
@@ -4765,15 +4783,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQU44UzRsN2oxTFdEY09pM1pSNkk0cXpOQWFJdlJka2Zib0dkZEVmSmRGdXRNbUZfZGlrNnZSc2JWZmhKRTkyajktNXVZNEtQTjRGd3ZseUtoUEJ0b0NtVDQxcVlnWjFLWjQxSGRpenRxeGQzN1IybGk1aEQ2T0dIVnAtekZjNXdtXzJBV1NGZlU2cnhyNmd3cTBR?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQU44UzRsN2oxTFdEY09pM1pSNkk0cXpOQWFJdlJka2Zib0dkZEVmSmRGdXRNbUZfZGlrNnZSc2JWZmhKRTkyajktNXVZNEtQTjRGd3ZseUtoUEJ0b0NtVDQxcVlnWjFLWjQxSGRpenRxeGQzN1IybGk1aEQ2T0dIVnAtekZjNXdtXzJBV1NGZlU2cnhyNmd3cTBR?oc=5\" target=\"_blank\">14 found dead on migrant boat off Spain’s Canary Islands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
    "published": "2026-11-28T01:26:20+00:00"
-  },
-  {
-   "source": "ArabNews",
-   "side": "C",
-   "tier": "P2",
-   "title": "Families of slain Filipinos seek justice as Duterte’s ICC trial set to start - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1hLZEJxVmtKZDhpZVNSRGp1cXBLOE9XVHlweEJnN3Ywcno0VU5LUTdUQ0dUUEFrcEVlQmdHTnd0dlJMWGhCWFhUOVl6d2l0cXNVVTNfM2V1b2UxVy16Ykh3c1BVYmRDc2RYV3pMMS1JN2ExQ0s3dmVQUGI2RUxhdUlRQVhOZUZaNmxrVWk3cjJLZWZGWEw5MnFzSnlBX0hzTUhZeU9RalZsdFAwa2tpV29BU3c?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1hLZEJxVmtKZDhpZVNSRGp1cXBLOE9XVHlweEJnN3Ywcno0VU5LUTdUQ0dUUEFrcEVlQmdHTnd0dlJMWGhCWFhUOVl6d2l0cXNVVTNfM2V1b2UxVy16Ykh3c1BVYmRDc2RYV3pMMS1JN2ExQ0s3dmVQUGI2RUxhdUlRQVhOZUZaNmxrVWk3cjJLZWZGWEw5MnFzSnlBX0hzTUhZeU9RalZsdFAwa2tpV29BU3c?oc=5\" target=\"_blank\">Families of slain Filipinos seek justice as Duterte’s ICC trial set to start</a>&nbs",
-   "published": "2026-11-27T00:46:32+00:00"
   },
   {
    "source": "ArabNews",
@@ -4824,10 +4833,10 @@
    "source": "ArabNews",
    "side": "C",
    "tier": "P2",
-   "title": "EU leaders split over budget spending and a $49 billion loan to Ukraine - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnZtaTFRcTF2c2dDWkhQV0cxOGxmODlVaGRZWDdrTnV6TTZVUUVqc0ZncS1HZTNpa2R1Rjl3dHk1UzEyMjI4Y2lzS3lKbzAxZV94dWZ1M0YyYzZTbG83cG54SEZjc3lMeTUxUlBWZkRqcW5zamFpSi1ZMmdWRFZuU29XdjhwNjhaRGQyQ1FUT0NSNFJDQ1ZpWWN3dFFIcmo4OTVRUWJRMmU4Z1RUb2c?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnZtaTFRcTF2c2dDWkhQV0cxOGxmODlVaGRZWDdrTnV6TTZVUUVqc0ZncS1HZTNpa2R1Rjl3dHk1UzEyMjI4Y2lzS3lKbzAxZV94dWZ1M0YyYzZTbG83cG54SEZjc3lMeTUxUlBWZkRqcW5zamFpSi1ZMmdWRFZuU29XdjhwNjhaRGQyQ1FUT0NSNFJDQ1ZpWWN3dFFIcmo4OTVRUWJRMmU4Z1RUb2c?oc=5\" target=\"_blank\">EU leaders split over budget spending and a $49 billion loan to Ukraine</a>&nbsp;&nbsp;<font",
-   "published": "2026-11-26T23:20:37+00:00"
+   "title": "Siddique leads Sharjah Warriorz to first ILT20 win with seven-wicket victory over Dubai Capitals - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWdIdHhrLTBJNmszV2ttMlhtRzkwX1FoQ1Zmbkp4ZVhLTVNDNzU5QzdVdEJERVg3TmtEVGJwVHlNYUktTTdLZWpSSl9wb2xIb3RPRkUtQV83c3I4MHRWMUlCMk5Qa0ZjajY4ZW1pcnlkQmJNYzlRNVR1dTBseXVTMWlia2h3ZlNRT1dkZF9zUENqcUkxYTZjZUtRYnRZZGtGbEIxQTktYjRTVkNBOUVZLTRNUnJqNFRiWnp0WWptM2RvcTBBRUp4ZWFBWTc2VHd2cTVF?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMWdIdHhrLTBJNmszV2ttMlhtRzkwX1FoQ1Zmbkp4ZVhLTVNDNzU5QzdVdEJERVg3TmtEVGJwVHlNYUktTTdLZWpSSl9wb2xIb3RPRkUtQV83c3I4MHRWMUlCMk5Qa0ZjajY4ZW1pcnlkQmJNYzlRNVR1dTBseXVTMWlia2h3ZlNRT1dkZF9zUENqcUkxYTZjZUtRYnRZZGtGbEIxQTktYjRTVkNBOUVZLTRNUnJqNFRiWnp0WWptM2RvcTBBRUp4ZWFBWTc2VHd2cTVF?oc=5\" target=\"_blank\">Siddique leads Sharjah Warriorz to first IL",
+   "published": "2026-11-27T21:45:04+00:00"
   },
   {
    "source": "GulfNews",
@@ -4995,19 +5004,19 @@
    "source": "GulfNews",
    "side": "C",
    "tier": "P2",
-   "title": "Huawei is reshaping China's car market, and it doesn't build a single vehicle - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2laX19PMFBVZTVmenQyWGZheTkzSEh2NVBRWjdsZlNzM1NFalNFN3ROR1g5WDd3cVVfNVljTk43Qk5jWEpQSnlvZ3hoeXNXVGJmMU50eFJBS3IwekdNVlZpSHFzOTVVZzhBVVhWSlBXV3hzVXJhTTBkMkdyZDJiNWtlWkNFVnh2V1J3RU90RUV1MDhVZjVSNG1ZYmY2ejNWY2FMa25BU2xlelE1bW5XRGFzaER3QdIBxgFBVV95cUxNN3Ftb1hieGlheFUzVnU3ZUlNZFI5c1laVVVQZHFvQlFqVDZuQ2JWZWdBUVRuaGVMaTlrS0NfM0g4YVpob1plYzI0MWtvSTR0empqLU9tZlRpVWxfUmxyX1hDWlEtTDZ4cFNQaDRJd1lvSHI2RTdQUHdabi1pTXJ5bG9KY2tYZHpqVmlqYkppVEpialpZQ080Wi1udGluOUxlRzZoUnlhcm1vcFJYd3FrVlgyWUh6b3hCNW8xU0RKQmRySS1iMUE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2laX19PMFBVZTVmenQyWGZheTkzSEh2NVBRWjdsZlNzM1NFalNFN3ROR1g5WDd3cVVfNVljTk43Qk5jWEpQSnlvZ3hoeXNXVGJmMU50eFJBS3IwekdNVlZpSHFzOTVVZzhBVVhWSlBXV3hzVXJhTTBkMkdyZDJiNWtlWkNFVnh2V1J3RU90RUV1MDhVZjVSNG1ZYmY2ejNWY2FMa25BU2xlelE1bW5XRGFzaER3QdIBxgFBVV95cUxNN3Ftb1hieGlheFUzVnU3ZUlNZFI5c1laVVVQZHFvQlFqVDZuQ2JWZWdBUVRuaGVMaTlrS0NfM0g4YVpob1plYzI0MW",
-   "published": "2026-11-28T13:37:39+00:00"
+   "title": "Al-Futtaim IKEA’s Al Wahda store doubles in size to offer the full IKEA experience - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3ZPSkFmSGNFYVVwa1ljelZGd25zMS1rX3UtMXc3cEUtaTdzQXdWOFhEdVpSRUxJUndwQTE5MlFDaGRYb1FMLTNlSmlvN1hnMmU0NTlpcW1ic1MzSFVsQXI5MWppU3cxT29vZ0NyM05iWE5VZTZ4TTFxRS0yUmFNOWpSdjNqLUNyT0U4c0U3WERsM3N1U2ZGdmtmR1p2bjNHR1I0V1lBUmFqeDVaMUl5OHB1RXJlbjBJeTgxZ3F4OGJoUkpaWXZvZG5R0gHKAUFVX3lxTE1ndk9KQWZIY0VhVXBrWWN6VkZ3bnMxLWtfdS0xdzdwRS1pN3NBd1Y4WER1WlJFTElSd3BBMTkyUUNoZFhvUUwtM2VKaW83WGcyZTQ1OWlxbWJzUzNIVWxBcjkxamlTdzFPb29nQ3IzTmJYTlVlNnhNMXFFLTJSYU05alJ2M2otQ3JPRThzRTdYRGwzc3VTZkZ2a2ZHWnZuM0dHUjRXWUFSYWp4NVoxSXk4cHVFcmVuMEl5ODFncXg4YmhSSlpZdm9kblE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3ZPSkFmSGNFYVVwa1ljelZGd25zMS1rX3UtMXc3cEUtaTdzQXdWOFhEdVpSRUxJUndwQTE5MlFDaGRYb1FMLTNlSmlvN1hnMmU0NTlpcW1ic1MzSFVsQXI5MWppU3cxT29vZ0NyM05iWE5VZTZ4TTFxRS0yUmFNOWpSdjNqLUNyT0U4c0U3WERsM3N1U2ZGdmtmR1p2bjNHR1I0V1lBUmFqeDVaMUl5OHB1RXJlbjBJeTgxZ3F4OGJoUkpaWXZvZG5R0gHKAUFVX3lxTE1ndk9KQWZIY0VhVXBrWWN6VkZ3bnMxLWtfdS0xdzdwRS1pN3NBd1Y4WER1WlJFTE",
+   "published": "2026-11-27T14:24:54+00:00"
   },
   {
    "source": "GulfNews",
    "side": "C",
    "tier": "P2",
-   "title": "VAT Accounting Services in UAE for Corporate Businesses - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeG8zUll4QWY4NE5BMXVyQWgwTmFjY0V3R3RzeFczUWQ1UGFuRDBPV1FuYzhOSVZkZ3VjLWtWaG5YTjdhcGxFWnByZ0piQnBnRkdXTFlQMEF1dVZMd3UwOW8xRG5WMmtqS2l3Q2VSTzVvSFEtUEE3V1ZwYk9WUEEyQmFCb3ZoV0VPcy1VWndGSGFTLTUyc2Jj?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOeG8zUll4QWY4NE5BMXVyQWgwTmFjY0V3R3RzeFczUWQ1UGFuRDBPV1FuYzhOSVZkZ3VjLWtWaG5YTjdhcGxFWnByZ0piQnBnRkdXTFlQMEF1dVZMd3UwOW8xRG5WMmtqS2l3Q2VSTzVvSFEtUEE3V1ZwYk9WUEEyQmFCb3ZoV0VPcy1VWndGSGFTLTUyc2Jj?oc=5\" target=\"_blank\">VAT Accounting Services in UAE for Corporate Businesses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulf News</font>",
-   "published": "2026-11-27T13:17:48+00:00"
+   "title": "Huawei is reshaping China's car market, and it doesn't build a single vehicle - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2laX19PMFBVZTVmenQyWGZheTkzSEh2NVBRWjdsZlNzM1NFalNFN3ROR1g5WDd3cVVfNVljTk43Qk5jWEpQSnlvZ3hoeXNXVGJmMU50eFJBS3IwekdNVlZpSHFzOTVVZzhBVVhWSlBXV3hzVXJhTTBkMkdyZDJiNWtlWkNFVnh2V1J3RU90RUV1MDhVZjVSNG1ZYmY2ejNWY2FMa25BU2xlelE1bW5XRGFzaER3QdIBxgFBVV95cUxNN3Ftb1hieGlheFUzVnU3ZUlNZFI5c1laVVVQZHFvQlFqVDZuQ2JWZWdBUVRuaGVMaTlrS0NfM0g4YVpob1plYzI0MWtvSTR0empqLU9tZlRpVWxfUmxyX1hDWlEtTDZ4cFNQaDRJd1lvSHI2RTdQUHdabi1pTXJ5bG9KY2tYZHpqVmlqYkppVEpialpZQ080Wi1udGluOUxlRzZoUnlhcm1vcFJYd3FrVlgyWUh6b3hCNW8xU0RKQmRySS1iMUE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2laX19PMFBVZTVmenQyWGZheTkzSEh2NVBRWjdsZlNzM1NFalNFN3ROR1g5WDd3cVVfNVljTk43Qk5jWEpQSnlvZ3hoeXNXVGJmMU50eFJBS3IwekdNVlZpSHFzOTVVZzhBVVhWSlBXV3hzVXJhTTBkMkdyZDJiNWtlWkNFVnh2V1J3RU90RUV1MDhVZjVSNG1ZYmY2ejNWY2FMa25BU2xlelE1bW5XRGFzaER3QdIBxgFBVV95cUxNN3Ftb1hieGlheFUzVnU3ZUlNZFI5c1laVVVQZHFvQlFqVDZuQ2JWZWdBUVRuaGVMaTlrS0NfM0g4YVpob1plYzI0MW",
+   "published": "2026-11-28T13:37:39+00:00"
   },
   {
    "source": "Zawya",
@@ -5256,6 +5265,15 @@
    "source": "KhaleejTimes",
    "side": "C",
    "tier": "P3",
+   "title": "Start your new year at Canadian University Dubai: Discover downtown campus life at Dubai’s #1 university - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXRpVS01OEt3c1otYVkzSTZhbEFpN0VIRC02UXUxWFpLdWUwS3RmR1N5dHNtN2dZMjgxeDl5dlUyRlJmakRsbFhWUHBsbnBUVDlLeEEyclNNUVV0VDdFQndQdU1fc2RxODE4cklhcmZiVWNzMGFVa2I4RkNiWVJkZ2I2LW5fTXQxTkIwWmw3RFJtSWwzbmpUeENvWW9PVnFqbU1JVDNKcDBRb3BIdVB3V2FtR2VkdkZOd1hhQlZtRmxUYWZZcHJORjNGMGdvbHVVTWdqUUNPR2pnQdIB4gFBVV95cUxPSUQyMG8weFViU2M2bHVNdEFpeElmVFZsRnItYnR4THZIUHZXNDExczRRLVZSa2ZuVno2YjRTMjNXUnFXZmhscXFhOUIxLUcwYWtWZWVMMWZTMnZPVzkzTS1sTmp5Wk93Y3pxQ0NuV3VoNlQ0Y0xRYTJPLWtPMlg1ZF9TSVNfblg3MGtvcGd1ZGs0UzVRVGZ4QTVKczBScWJ5Tm8zWGxWdVFDel90dmtSdHY4UDRLN3FCcGl2MERlQ0l6NTJ1OUtkTFpGZkhWOTdyMW9mVVJNYmJLa2hYSHBlTm9B?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXRpVS01OEt3c1otYVkzSTZhbEFpN0VIRC02UXUxWFpLdWUwS3RmR1N5dHNtN2dZMjgxeDl5dlUyRlJmakRsbFhWUHBsbnBUVDlLeEEyclNNUVV0VDdFQndQdU1fc2RxODE4cklhcmZiVWNzMGFVa2I4RkNiWVJkZ2I2LW5fTXQxTkIwWmw3RFJtSWwzbmpUeENvWW9PVnFqbU1JVDNKcDBRb3BIdVB3V2FtR2VkdkZOd1hhQlZtRmxUYWZZcHJORjNGMGdvbHVVTWdqUUNPR2pnQdIB4gFBVV95cUxPSUQyMG8weFViU2M2bHVNdEFpeElmVFZsRnItYnR4TH",
+   "published": "2026-11-27T06:51:43+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
    "title": "Is ‘food noise’ eating into your focus? Dubai dietitians explain the signs - Khaleej Times",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0h4MXZyd0pvQ0RHTFVMbGV1c0x5TEF4dnNlQXNfRjN6VmJqTzRUb1REQmZaRFlKQ095YTdoakpNZmwzZHpiaU1PemJLbjhEdjVrdms5ODZjUUg5RklVRlhnX0gzdzh0U3RBUmVmbHpWelBGR0FaVDV1dlY3cHZGYWhoTjNhX1pmTGhpSnFDLWJMRlIzOTQ2U1doOEljLUtEbjJ4NHBrdw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0h4MXZyd0pvQ0RHTFVMbGV1c0x5TEF4dnNlQXNfRjN6VmJqTzRUb1REQmZaRFlKQ095YTdoakpNZmwzZHpiaU1PemJLbjhEdjVrdms5ODZjUUg5RklVRlhnX0gzdzh0U3RBUmVmbHpWelBGR0FaVDV1dlY3cHZGYWhoTjNhX1pmTGhpSnFDLWJMRlIzOTQ2U1doOEljLUtEbjJ4NHBrdw?oc=5\" target=\"_blank\">Is ‘food noise’ eating into your focus? Dubai dietitians explain the signs</a>&nbsp;&nbsp;<font color",
@@ -5269,6 +5287,15 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWi1qU0lscmxHem1DcEVZTWhYZHRWalR3YVFsZThxd0dUMF9uYktoTkdLZWl1d0dFbkNYVzE5R29HNkUzelFrZENoMHRtYWh2c3RCWmdYWnk0bF8wRXJTTGI3Rk5kR2pNNDJsb0Q2TmRqOW9BN20xSnlaRHU4U0xRZGlXS3BOTEZEZDk40gGTAUFVX3lxTE1fS19DdndaWEpwYi1iV0QtdFRDdEFXVWtZU1FrOWNsYW01REZGMGZDNWJhU3JBSGk2YTZGbHh3RE11OUhTZGk5eVNkblhNYlM2ZkNUSVhRNzNEb2FqSXBlcHFqc296c2pZNG1RSTZ6VDV2U1YtOVZBQ1dtUGl2ZmFkLXU5NE9ob3d6akRFVnhfQzR4VQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWi1qU0lscmxHem1DcEVZTWhYZHRWalR3YVFsZThxd0dUMF9uYktoTkdLZWl1d0dFbkNYVzE5R29HNkUzelFrZENoMHRtYWh2c3RCWmdYWnk0bF8wRXJTTGI3Rk5kR2pNNDJsb0Q2TmRqOW9BN20xSnlaRHU4U0xRZGlXS3BOTEZEZDk40gGTAUFVX3lxTE1fS19DdndaWEpwYi1iV0QtdFRDdEFXVWtZU1FrOWNsYW01REZGMGZDNWJhU3JBSGk2YTZGbHh3RE11OUhTZGk5eVNkblhNYlM2ZkNUSVhRNzNEb2FqSXBlcHFqc296c2pZNG1RSTZ6VDV2U1YtOV",
    "published": "2026-11-27T04:36:34+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "Al Nahda Centre partners with Dubai Capitals for ILT20 Season 5, announces UAE’s 55th National Day celebration - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ1dYb2xWQVRMRVotcGRwQXRhdDVNaEVBdVJwc1JrYzBDQnV4OU1PQjFhaEY0Nm5BdzRyd0dmS1FQeUVXcEY2OHBMNkxLYXJpdnhkdFcxVkpicDJEQmRBcnZxQ1JnWHkwQmMzbk14dXRTeE1UbEluaTZoNHlSeC1qN1l5U2NYQlJIMGVFNy1ULWhpeGZLN2xQcTJGZ1ZVWWlyWjl4Z2NIb09EdU9raC0wSVlsaVpjVVItOXZxdVp1T2hfVEptVFBlb09RUUp5Tk9qcjI3ZVJPeERDd2hQMzVYNE82RdIB6wFBVV95cUxPOHU2ckk0RER1VFFJMGxvcW5iMnhHeDNlc0RkQWtZMHAwNWNPbGxudE1rQ3BlUmNWMThTMThMSGNGR3hWd3ktVUR4eE5oRDlHVGo2OGNxXy1qa0RzQjY3c0txd0JoeTU1em9zX2tfdEpQZGNmQ0pwS3otSmxJdm1WRlJqQ0g3YWxXZF80NlgydldJSk5xQzI2d3V1R0liaWt1SmNRLWJjRF84dXdJNFhlUDgxdU5uMHdMQmh0WE9DOWl6aDlmc1JvTVdkSE9Ec3dXY2RjSmFmNEI4dlhVRzRHX2VCZS1EeG1RR1M4?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ1dYb2xWQVRMRVotcGRwQXRhdDVNaEVBdVJwc1JrYzBDQnV4OU1PQjFhaEY0Nm5BdzRyd0dmS1FQeUVXcEY2OHBMNkxLYXJpdnhkdFcxVkpicDJEQmRBcnZxQ1JnWHkwQmMzbk14dXRTeE1UbEluaTZoNHlSeC1qN1l5U2NYQlJIMGVFNy1ULWhpeGZLN2xQcTJGZ1ZVWWlyWjl4Z2NIb09EdU9raC0wSVlsaVpjVVItOXZxdVp1T2hfVEptVFBlb09RUUp5Tk9qcjI3ZVJPeERDd2hQMzVYNE82RdIB6wFBVV95cUxPOHU2ckk0RER1VFFJMGxvcW5iMnhHeD",
+   "published": "2026-11-27T07:02:19+00:00"
   },
   {
    "source": "KhaleejTimes",
@@ -5350,24 +5377,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVRXRmZYUjlkSEkyWUZiVW4tampkeUw5cEM4TDAzU2U4X0oyUWJRcjdlTlZzVzJfVFpWeHExcXMxTWl5eGlnYTVRdFozUFZadVN0dzhMZmpTNG9rVG1SSWpxVzI5N2JIUFNzUlVwbUJjV2NTRW9hcE56NDhGZVM4YVlOTGJDcjhmdHhfcHltSnREekJsRWFR?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxObVRXRmZYUjlkSEkyWUZiVW4tampkeUw5cEM4TDAzU2U4X0oyUWJRcjdlTlZzVzJfVFpWeHExcXMxTWl5eGlnYTVRdFozUFZadVN0dzhMZmpTNG9rVG1SSWpxVzI5N2JIUFNzUlVwbUJjV2NTRW9hcE56NDhGZVM4YVlOTGJDcjhmdHhfcHltSnREekJsRWFR?oc=5\" target=\"_blank\">Worried about a teacher's behaviour? New KHDA rules tell Dubai parents what to do</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khal",
    "published": "2026-11-27T08:42:49+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "DefenseAI officially launches operations in UAE with team of over 100 engineers - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWdZZnFZWUNQWkthbHdVeldnMHpyMDZVTFhLVzlYMTA2amstemxfSWJ3YUR3WHc3dmd3ZUMyLXNPT0lFNlRCMTVTNGxaWTdxdEdHY3JvQjEzME1iVjBBdDhieGg0Tk4tQXU4d1g5RTU1eHcwV1UwNFNlUUh6ZHZCTWt5SzBDNjllNXExTEt4Smt3UzFmVjhIRXdiWlhPMHVod21peEJTTWV2SS1Sa0FxYU9R?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWdZZnFZWUNQWkthbHdVeldnMHpyMDZVTFhLVzlYMTA2amstemxfSWJ3YUR3WHc3dmd3ZUMyLXNPT0lFNlRCMTVTNGxaWTdxdEdHY3JvQjEzME1iVjBBdDhieGg0Tk4tQXU4d1g5RTU1eHcwV1UwNFNlUUh6ZHZCTWt5SzBDNjllNXExTEt4Smt3UzFmVjhIRXdiWlhPMHVod21peEJTTWV2SS1Sa0FxYU9R?oc=5\" target=\"_blank\">DefenseAI officially launches operations in UAE with team of over 100 engineers</a>&nbs",
-   "published": "2026-11-28T10:28:49+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "UAE launches Smart Corridor at Zayed International Airport to speed up departures - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWXN0THc3aVpGaHdSZS02aTJ5ci12bDc0NlM4cm1VQVhWYmdYYm5Wako2ZGktWUR3Z0VFaVZGVEt0dVdJUnNpajBhTFZqUF9SSkMxbGNpald3SkQ0VWdSQ3NwZzJzcWI4SUQ3QXV2LXFjekI3bUVoVUJIWGxYeGp6SmdlRENXQUJGbURBWlNfVnJ0MTRFS2Z3NDFxSElWc1BlUjBDVFNMTUliVnU0RF90NlJxbE0?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWXN0THc3aVpGaHdSZS02aTJ5ci12bDc0NlM4cm1VQVhWYmdYYm5Wako2ZGktWUR3Z0VFaVZGVEt0dVdJUnNpajBhTFZqUF9SSkMxbGNpald3SkQ0VWdSQ3NwZzJzcWI4SUQ3QXV2LXFjekI3bUVoVUJIWGxYeGp6SmdlRENXQUJGbURBWlNfVnJ0MTRFS2Z3NDFxSElWc1BlUjBDVFNMTUliVnU0RF90NlJxbE0?oc=5\" target=\"_blank\">UAE launches Smart Corridor at Zayed International Airport to speed up departures</a",
-   "published": "2026-11-28T17:54:42+00:00"
   },
   {
    "source": "TheDiplomat",
@@ -5494,6 +5503,15 @@
    "link": "https://thediplomat.com/2026/11/why-pakistani-dramas-are-winning-indian-hearts/",
    "desc": "Indian audiences are increasingly finding ways to look beyond the stereotypes fed to them.",
    "published": "2026-11-25T07:04:00+00:00"
+  },
+  {
+   "source": "AlMonitor",
+   "side": "C",
+   "tier": "P2",
+   "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+   "link": "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
+   "desc": "<p>SAN FRANCISCO, Nov 28 (Reuters) - Iran used SpaceX's Starlink satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, the Washington Post said in a report on Saturday, citing sources.</p><p>SpaceX CEO Elon Musk became enraged upon learning oftwo unauthorized uses of Starlink that his team concluded were related to Iran's efforts agai",
+   "published": "2026-11-28T19:46:26+00:00"
   },
   {
    "source": "AlMonitor",
@@ -5670,6 +5688,15 @@
    "source": "LeMonde-EN",
    "side": "C",
    "tier": "P2",
+   "title": "Netanyahu's party announces it will meet with Eisenkot on Sunday for negotiations",
+   "link": "https://www.lemonde.fr/en/international/article/2026/11/29/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer_6790885_4.html",
+   "desc": "Former military chief Gadi Eisenkot has been tasked with forming a government following the elections in late October, which failed to produce an absolute majority for either his side or that of caretaker Prime Minister Benjamin Netanyahu.",
+   "published": "2026-11-28T23:18:21+00:00"
+  },
+  {
+   "source": "LeMonde-EN",
+   "side": "C",
+   "tier": "P2",
    "title": "Bardella's defense over antisemitic messages falters, Le Pen offers tepid support",
    "link": "https://www.lemonde.fr/en/politics/article/2026/11/28/bardella-s-defense-over-antisemitic-messages-falters-le-pen-offers-tepid-support_6790491_5.html",
    "desc": "Asked about the details of the complaint Bardella filed against Mediapart for 'forgery,' his lawyer pointed to peripheral emails rather than addressing the exchanges at the heart of the controversy.",
@@ -5679,27 +5706,18 @@
    "source": "LeMonde-EN",
    "side": "C",
    "tier": "P2",
-   "title": "Sweden's barriers against the far right continue to crumble",
-   "link": "https://www.lemonde.fr/en/international/article/2026/11/28/sweden-s-barriers-against-the-far-right-continue-to-crumble_6790522_4.html",
-   "desc": "The Center Party had made its refusal to work with the Sweden Democrats a defining principle, choosing instead to sit in opposition since 2022. On Thursday, it abandoned that position.",
-   "published": "2026-11-28T13:20:04+00:00"
+   "title": "Switzerland's drone industry is constrained by neutrality",
+   "link": "https://www.lemonde.fr/en/economy/article/2026/11/29/switzerland-s-drone-industry-is-constrained-by-neutrality_6790918_19.html",
+   "desc": "Voters in Switzerland will decide on Sunday whether to relax the country's war materiel law, which currently restricts exports. The outcome of the vote is of particular interest to the 80 Swiss start-ups active in the drone sector, a field that has grown rapidly since Russia invaded Ukraine.",
+   "published": "2026-11-28T23:59:58+00:00"
   },
   {
    "source": "LeMonde-EN",
    "side": "C",
    "tier": "P2",
-   "title": "When work wears down and breaks bodies: 'The pain is excruciating, especially at night. It's like little stabs in my back, all the time'",
-   "link": "https://www.lemonde.fr/en/economy/article/2026/11/28/when-work-wears-down-and-breaks-bodies-the-pain-is-excruciating-especially-at-night-it-s-like-little-stabs-in-my-back-all-the-time_6790720_19.html",
-   "desc": "Among French workers, 60% of women and 54% of men report suffering from musculoskeletal disorders. These figures, which exclude civil servants and self-employed workers, are underestimated because people fear losing pay or being fired.",
-   "published": "2026-11-28T15:57:49+00:00"
-  },
-  {
-   "source": "LeMonde-EN",
-   "side": "C",
-   "tier": "P2",
-   "title": "Earthquake, multiple aftershocks rattle Los Angeles",
+   "title": "5.0 earthquake, numerous aftershocks rattle Los Angeles",
    "link": "https://www.lemonde.fr/en/environment/article/2026/11/28/earthquake-multiple-aftershocks-rattle-los-angeles_6790852_114.html",
-   "desc": "The Los Angeles Fire Department said it was in 'earthquake mode,' with crews from over 100 stations inspecting critical infrastructure by land, air and sea. The 5.0 quake, centered off Manhattan Beach, was followed by more than a dozen aftershocks, including a 4.6 tremor about two hours later in roughly the same location, according to the US Geological Survey.",
+   "desc": "The Los Angeles Fire Department said it was in 'earthquake mode,' with crews from over 100 stations inspecting critical infrastructure by land, air and sea. The quake, centered off Manhattan Beach, was followed by more than a dozen aftershocks, including a 4.6 tremor about two hours later in roughly the same location, according to the US Geological Survey.",
    "published": "2026-11-28T21:59:33+00:00"
   },
   {
@@ -5715,28 +5733,28 @@
    "source": "LeMonde-EN",
    "side": "C",
    "tier": "P2",
+   "title": "When work wears down and breaks bodies: 'The pain is excruciating, especially at night. It's like little stabs in my back, all the time'",
+   "link": "https://www.lemonde.fr/en/economy/article/2026/11/28/when-work-wears-down-and-breaks-bodies-the-pain-is-excruciating-especially-at-night-it-s-like-little-stabs-in-my-back-all-the-time_6790720_19.html",
+   "desc": "Among French workers, 60% of women and 54% of men report suffering from musculoskeletal disorders. These figures, which exclude civil servants and self-employed workers, are underestimated because people fear losing pay or being fired.",
+   "published": "2026-11-28T15:57:49+00:00"
+  },
+  {
+   "source": "LeMonde-EN",
+   "side": "C",
+   "tier": "P2",
+   "title": "Sweden's barriers against the far right continue to crumble",
+   "link": "https://www.lemonde.fr/en/international/article/2026/11/28/sweden-s-barriers-against-the-far-right-continue-to-crumble_6790522_4.html",
+   "desc": "The Center Party had made its refusal to work with the Sweden Democrats a defining principle, choosing instead to sit in opposition since 2022. On Thursday, it abandoned that position.",
+   "published": "2026-11-28T13:20:04+00:00"
+  },
+  {
+   "source": "LeMonde-EN",
+   "side": "C",
+   "tier": "P2",
    "title": "Spain's regionalist left hopes to gain ground in general election",
    "link": "https://www.lemonde.fr/en/international/article/2026/11/28/spain-s-regionalist-left-hopes-to-gain-ground-in-general-election_6790457_4.html",
    "desc": "Several radical, regionalist or pro-independence groups could significantly increase their number of MPs. Rivals to the Podemos and Broad Front parties, which have governed with the Socialists in recent years, these movements could reshape the Spanish left's political landscape.",
    "published": "2026-11-28T04:15:17+00:00"
-  },
-  {
-   "source": "LeMonde-EN",
-   "side": "C",
-   "tier": "P2",
-   "title": "UN-backed court rejects Argentine's bid to stop Falklands oil project",
-   "link": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
-   "desc": "Argentina had launched in September an arbitration process against London over the British-Israeli Sea Lion project off the disputed islands.",
-   "published": "2026-11-28T13:33:02+00:00"
-  },
-  {
-   "source": "LeMonde-EN",
-   "side": "C",
-   "tier": "P2",
-   "title": "Le Pen wants tougher penalties for journalists over investigative secrecy. What does French law say?",
-   "link": "https://www.lemonde.fr/en/france/article/2026/11/28/le-pen-wants-tougher-penalties-for-journalists-over-investigative-secrecy-what-does-french-law-say_6790588_7.html",
-   "desc": "Marine Le Pen vowed on Friday to increase penalties for journalists convicted of receiving information obtained through breaches of investigative secrecy.",
-   "published": "2026-11-28T14:44:20+00:00"
   },
   {
    "source": "Euronews-Biz",
@@ -5883,6 +5901,24 @@
    "published": "2026-11-27T22:14:46+00:00"
   },
   {
+   "source": "EFE-EN",
+   "side": "C",
+   "tier": "P3",
+   "title": "Paraguay prosecutors charge former minister with money laundering in Ueno Bank case - EFE - Agencia de noticias",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1drOFppbXdlWHZrdUd2QWtkb0l6RV9kM2RBTUswN0FtdDVoSWdFcXczY01Fd041SXdiaUJNQ1JZRExxc05tZWJKZWc1RXFqNUtLaHpqOS1YVDlna3AxZGNkZnl2ZFlld2prWXZTRThuWDM4b1ZHX1Y1X3htYWtweml2dmtTSGRsRk5HTkpwOHdWRDV1blloY0xTSjZSTEEwX2doa3B2ai1pVVF4ekE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1drOFppbXdlWHZrdUd2QWtkb0l6RV9kM2RBTUswN0FtdDVoSWdFcXczY01Fd041SXdiaUJNQ1JZRExxc05tZWJKZWc1RXFqNUtLaHpqOS1YVDlna3AxZGNkZnl2ZFlld2prWXZTRThuWDM4b1ZHX1Y1X3htYWtweml2dmtTSGRsRk5HTkpwOHdWRDV1blloY0xTSjZSTEEwX2doa3B2ai1pVVF4ekE?oc=5\" target=\"_blank\">Paraguay prosecutors charge former minister with money laundering in Ueno Bank case</a>&nbsp",
+   "published": "2026-11-28T23:41:23+00:00"
+  },
+  {
+   "source": "EconomicTimes",
+   "side": "C",
+   "tier": "P2",
+   "title": "AI slop on LinkedIn: Is credibility the cost?",
+   "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/ai-slop-on-linkedin-could-sharing-machine-made-content-cost-professionals-their-credibility/articleshow/136254302.cms",
+   "desc": "",
+   "published": "2026-11-29T00:00:00+00:00"
+  },
+  {
    "source": "EconomicTimes",
    "side": "C",
    "tier": "P2",
@@ -5985,24 +6021,6 @@
    "source": "EconomicTimes",
    "side": "C",
    "tier": "P2",
-   "title": "British tourist rates Indian train journey 10/10",
-   "link": "https://economictimes.indiatimes.com/news/new-updates/zero-complaints-10/10-british-tourist-travels-29-hours-from-mumbai-to-amritsar-praises-indian-railways/articleshow/136239780.cms",
-   "desc": "",
-   "published": "2026-11-28T05:57:39+00:00"
-  },
-  {
-   "source": "EconomicTimes",
-   "side": "C",
-   "tier": "P2",
-   "title": "Seoul monitoring signs of Kim Jong Un visit to China",
-   "link": "https://economictimes.indiatimes.com/news/international/world-news/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china/articleshow/136237319.cms",
-   "desc": "",
-   "published": "2026-11-28T03:40:03+00:00"
-  },
-  {
-   "source": "EconomicTimes",
-   "side": "C",
-   "tier": "P2",
    "title": "Infosys bucks US visa gloom as H-1B approvals soar",
    "link": "https://economictimes.indiatimes.com/nri/work/infosys-sees-eightfold-jump-in-us-h-1b-approvals-to-2088-in-fy26-as-texas-plans-to-lift-hiring-curbs-report/articleshow/136238970.cms",
    "desc": "Infosys recorded more than eightfold increase in approvals for new H-1B employment in the US in fiscal 2026, with the number rising to 2,088 from 257 in the previous financial year, according to federal immigration data cited in a report by The Dallas Express.The Indian IT major was among several employers in Texas that recorded an increase in new H-1B employment approvals during the period. Infos",
@@ -6033,7 +6051,7 @@
    "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
    "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
    "desc": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-   "published": "2026-11-28T21:49:44+00:00"
+   "published": "2026-11-28T23:27:13+00:00"
   },
   {
    "source": "NYT-World",
@@ -6392,7 +6410,7 @@
    "tier": "P2",
    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
    "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "desc": "<p>Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecaster warn of more rain</p><p>Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.</p><p>The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colomb",
+   "desc": "<p>Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain</p><p>Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.</p><p>The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colom",
    "published": "2026-11-28T21:47:53+00:00"
   },
   {
@@ -6480,19 +6498,28 @@
    "source": "Guardian-World",
    "side": "C",
    "tier": "P2",
-   "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-   "desc": "<p>Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a",
-   "published": "2026-11-28T13:31:11+00:00"
+   "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
+   "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "desc": "<ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-t",
+   "published": "2026-11-29T00:43:51+00:00"
   },
   {
    "source": "Guardian-World",
    "side": "C",
    "tier": "P2",
-   "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-   "desc": "<p>Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">dai",
-   "published": "2026-11-28T02:39:28+00:00"
+   "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+   "desc": "<p>Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast",
+   "published": "2026-11-28T23:36:34+00:00"
+  },
+  {
+   "source": "Guardian-World",
+   "side": "C",
+   "tier": "P2",
+   "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+   "desc": "<p>Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a",
+   "published": "2026-11-28T13:31:11+00:00"
   },
   {
    "source": "Guardian-World",
@@ -6511,15 +6538,6 @@
    "link": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
    "desc": "<p>Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’</p><p>A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels.</p><p>He was let go last year after being evacuated to Egypt but his redundancy payment was made to an account t",
    "published": "2026-11-28T06:00:34+00:00"
-  },
-  {
-   "source": "Guardian-World",
-   "side": "C",
-   "tier": "P2",
-   "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-   "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
-   "desc": "<p>I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death</p><p>One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise.</p><p>My colleagues and I had been working our way through more than 11m death certificates leaked from Rosstat, Russia’s state statistics agency, and<a href=\"https://w",
-   "published": "2026-11-28T05:00:30+00:00"
   },
   {
    "source": "BangkokPost",
@@ -7830,6 +7848,24 @@
    "source": "HackerNews",
    "side": "C",
    "tier": "P3",
+   "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+   "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+   "desc": "Comments",
+   "published": "2026-11-26T21:08:12+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "side": "C",
+   "tier": "P3",
+   "title": "Nightmare mode: simulating disk failures",
+   "link": "https://antithesis.com/blog/2026/nightmare-mode/",
+   "desc": "Comments",
+   "published": "2026-11-26T18:13:10+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "side": "C",
+   "tier": "P3",
    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
    "link": "https://trost.co/venndetta/",
    "desc": "Comments",
@@ -7839,10 +7875,10 @@
    "source": "HackerNews",
    "side": "C",
    "tier": "P3",
-   "title": "Connect to a livestream and make a robot toss balls",
-   "link": "https://balltoss.comma.ai/",
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
    "desc": "Comments",
-   "published": "2026-11-28T21:07:14+00:00"
+   "published": "2026-11-28T22:36:06+00:00"
   },
   {
    "source": "HackerNews",
@@ -7902,91 +7938,10 @@
    "source": "EurekAlert",
    "side": "C",
    "tier": "P2",
-   "title": "Preparing youth for an AI workforce - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdXQwa1FrenU4bzZ2cWtxRmp6N3dzWXF4enJ6Sjg0MkpBTzJGMUx4STNURTZIYVQ3a3F6Sms0d0FoN2ttSUluUUFuczhJMG80MUhiR3BVREVKdmNq?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdXQwa1FrenU4bzZ2cWtxRmp6N3dzWXF4enJ6Sjg0MkpBTzJGMUx4STNURTZIYVQ3a3F6Sms0d0FoN2ttSUluUUFuczhJMG80MUhiR3BVREVKdmNq?oc=5\" target=\"_blank\">Preparing youth for an AI workforce</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T02:57:36+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "UT San Antonio receives $7.6 million to expand national cybersecurity training - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYT0dHNEJ4ZFFJUE5IWUxLUWdTWVJEanY4azA5TWVweXJzOGROMkdCM0RkMlpNLUdZbkNJamlIcnVVMFpZTExicjdiY2NjeGRkREZkVWJvWlNrdWdQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYT0dHNEJ4ZFFJUE5IWUxLUWdTWVJEanY4azA5TWVweXJzOGROMkdCM0RkMlpNLUdZbkNJamlIcnVVMFpZTExicjdiY2NjeGRkREZkVWJvWlNrdWdQ?oc=5\" target=\"_blank\">UT San Antonio receives $7.6 million to expand national cybersecurity training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T13:50:31+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
    "title": "Why can’t the heart repair itself? CNIC study reveals a fundamental trade-off between beating and regeneration - EurekAlert!",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93cno2R2o0ZzJuMm5FdkQ0S1V3dTk5VGV4RXM4QXF2cGFoc1dxYlMzUmF6eEpRSFJZZkw0SUl6aXpGN3lDN21TYVhrUWdyVDF2QUNkUVdOTzJLTzVC?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE93cno2R2o0ZzJuMm5FdkQ0S1V3dTk5VGV4RXM4QXF2cGFoc1dxYlMzUmF6eEpRSFJZZkw0SUl6aXpGN3lDN21TYVhrUWdyVDF2QUNkUVdOTzJLTzVC?oc=5\" target=\"_blank\">Why can’t the heart repair itself? CNIC study reveals a fundamental trade-off between beating and regeneration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
    "published": "2026-11-27T10:35:49+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Smartphone app uses AI to identify illegal wildlife products - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zczIxOEg2dkVkLUhHcFlpRkp2ZXcxOWJrNmRVYjZDeHM1R2kyUFRtYWpsMDF0NXV2LXFuTklWTU5FVVFFbmRZMlZPX3RxSWVpbWs5d3RFckliQ2tC?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zczIxOEg2dkVkLUhHcFlpRkp2ZXcxOWJrNmRVYjZDeHM1R2kyUFRtYWpsMDF0NXV2LXFuTklWTU5FVVFFbmRZMlZPX3RxSWVpbWs5d3RFckliQ2tC?oc=5\" target=\"_blank\">Smartphone app uses AI to identify illegal wildlife products</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T21:58:54+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Quantum Leap (IMAGE) - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nLU44SDJJaE1YOXRqa0JkMFY4dEV5OExZbERQcE82SmxQUXAxTkNycWxCYzdfZ2d6TDFaR0pFWklvUmJWZkUxdkFlZWJUeXdHV25iUnYybDE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nLU44SDJJaE1YOXRqa0JkMFY4dEV5OExZbERQcE82SmxQUXAxTkNycWxCYzdfZ2d6TDFaR0pFWklvUmJWZkUxdkFlZWJUeXdHV25iUnYybDE?oc=5\" target=\"_blank\">Quantum Leap (IMAGE)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T16:43:01+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Swarm intelligence for surfaces: Miniature robots bring artificial skin to life - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WEtFcklXTnk4T3BsMHVhYUhfalVpM1ZmaDR4YzJfbWEyMXdSLWhLWmlpQ0s0cDdsaldueU11NjR3YUV1WU5MTnU0MGlDQzJnQ3JWTWgzNXlKaWpZ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WEtFcklXTnk4T3BsMHVhYUhfalVpM1ZmaDR4YzJfbWEyMXdSLWhLWmlpQ0s0cDdsaldueU11NjR3YUV1WU5MTnU0MGlDQzJnQ3JWTWgzNXlKaWpZ?oc=5\" target=\"_blank\">Swarm intelligence for surfaces: Miniature robots bring artificial skin to life</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T18:36:56+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Sustainable procurement in multinational corporations depends on people and the operating environment - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRmdpNXFGTHZGYUxLQjZZNERKTHVIOTZEWnhrX0x4YkFWcnVuTVVrNXBERHRPTkdSUW9BODVITEZZY29MTVZCcF9ZNnUxMXBRUXJlemhRMDVoMy1n?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRmdpNXFGTHZGYUxLQjZZNERKTHVIOTZEWnhrX0x4YkFWcnVuTVVrNXBERHRPTkdSUW9BODVITEZZY29MTVZCcF9ZNnUxMXBRUXJlemhRMDVoMy1n?oc=5\" target=\"_blank\">Sustainable procurement in multinational corporations depends on people and the operating environment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-26T00:39:48+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Nanoscale characterisation of stress in Si nanowires for semiconductor qubit fabrication - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NYTM0M2ppXzNNZ0tiSzJDOWxPWlUza0ViTUR2VUYtbUlzTk13QXhucjFObU9mTWlpNHFJd3E1WmNrNlJjckJmZW16dXRUQ21BeklxNWw5VmFTa0hV?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NYTM0M2ppXzNNZ0tiSzJDOWxPWlUza0ViTUR2VUYtbUlzTk13QXhucjFObU9mTWlpNHFJd3E1WmNrNlJjckJmZW16dXRUQ21BeklxNWw5VmFTa0hV?oc=5\" target=\"_blank\">Nanoscale characterisation of stress in Si nanowires for semiconductor qubit fabrication</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-26T02:54:49+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "KAIST discovers how protein quality control regulates circadian rhythms - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yekVSMEdXQTU2dGNYUW9GbGVyRjAzUldFZkJMQndDdmU2U1hUTU5jd09zTkRHX29jYVUwRUxFbGZBYlNZUFFvd0dNM24wc0JxVzJEbHpBR0Jrdl9i?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yekVSMEdXQTU2dGNYUW9GbGVyRjAzUldFZkJMQndDdmU2U1hUTU5jd09zTkRHX29jYVUwRUxFbGZBYlNZUFFvd0dNM24wc0JxVzJEbHpBR0Jrdl9i?oc=5\" target=\"_blank\">KAIST discovers how protein quality control regulates circadian rhythms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T02:41:25+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "Tackling the problem of time in quantum gravity - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14X21sOV9zaXhDdGJsbmlfWXdiS3VxcWhuS1BsU3RybzVmdU9YR1k3eFlNU3VlVlNYWm9wdE9rLXlUYUtNbTlaUmF5ZzNVMUZ3amZPOGRIdUdHRW5a?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE14X21sOV9zaXhDdGJsbmlfWXdiS3VxcWhuS1BsU3RybzVmdU9YR1k3eFlNU3VlVlNYWm9wdE9rLXlUYUtNbTlaUmF5ZzNVMUZ3amZPOGRIdUdHRW5a?oc=5\" target=\"_blank\">Tackling the problem of time in quantum gravity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-11-25T16:39:49+00:00"
   },
   {
    "source": "EurekAlert",
@@ -8001,10 +7956,55 @@
    "source": "EurekAlert",
    "side": "C",
    "tier": "P2",
-   "title": "Tight hip flexor muscles are associated with significantly worse balance and altered gait characteristics in older adults, in small study of sixty 65-75-year-olds - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IckJ1Y2lnTnRURjVtanJRYUdaQ0xuZkVrckdVRXB4TTNERlY0ZGJsazcxVW91RHR2bGg1eTk2WW1Ga2czVk9GSTZXY2dxa0hHbG5jUDZHanVNOUNH?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IckJ1Y2lnTnRURjVtanJRYUdaQ0xuZkVrckdVRXB4TTNERlY0ZGJsazcxVW91RHR2bGg1eTk2WW1Ga2czVk9GSTZXY2dxa0hHbG5jUDZHanVNOUNH?oc=5\" target=\"_blank\">Tight hip flexor muscles are associated with significantly worse balance and altered gait characteristics in older adults, in small study of sixty 65-75-year-olds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eur",
-   "published": "2026-11-26T02:37:41+00:00"
+   "title": "Artificial muscles give robots precise control - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zM1FhSTFMREtFSE9iend4ZS1wN0VwelJGUlp1VGxYN01QV1dFc2oyZ1ZTSTJKQ1ZsREd5NG11c3JfaTJVYjR0Z19manZmVk1QNkZkZFREMGNSR1My?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zM1FhSTFMREtFSE9iend4ZS1wN0VwelJGUlp1VGxYN01QV1dFc2oyZ1ZTSTJKQ1ZsREd5NG11c3JfaTJVYjR0Z19manZmVk1QNkZkZFREMGNSR1My?oc=5\" target=\"_blank\">Artificial muscles give robots precise control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T18:40:36+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Single vaping episode impairs vascular function - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xM3RGVHZuN25XLUtYNVFvTEJxa0k4MGZJTi1sUGJ0V294MEpjT2tPWVpuSk82bWxkVWdEdmhtTTB2Qk1qYWlPWVVZeUVGMXBnMzVXVkJDMzd0cmwz?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xM3RGVHZuN25XLUtYNVFvTEJxa0k4MGZJTi1sUGJ0V294MEpjT2tPWVpuSk82bWxkVWdEdmhtTTB2Qk1qYWlPWVVZeUVGMXBnMzVXVkJDMzd0cmwz?oc=5\" target=\"_blank\">Single vaping episode impairs vascular function</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T14:08:36+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Tiny wires could make computer chips more efficient - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWVdIZkFhQlNvUlZEbEtIWEJ0Yi1LZWJyTXFYN1FBUm5lcmUzOFdaNVJtSzkyNjFyZTYwQzJkWWdIZi1Xa0tRb1o5TV9aQTdPSnEwcXBJUlJZVmFH?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWVdIZkFhQlNvUlZEbEtIWEJ0Yi1LZWJyTXFYN1FBUm5lcmUzOFdaNVJtSzkyNjFyZTYwQzJkWWdIZi1Xa0tRb1o5TV9aQTdPSnEwcXBJUlJZVmFH?oc=5\" target=\"_blank\">Tiny wires could make computer chips more efficient</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T18:40:35+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Disliking AI doesn’t deter its influence - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKU2Y3ckZ6S05uRTdwcDZRSURIQ0RjMW16WHloWk5wZV9KZm45bDFWUnM1UkVXTWktZmROQ1pyMmo1YVN4NkpCMGxJY29oX011VHd4WlY4dXFCLWh6?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKU2Y3ckZ6S05uRTdwcDZRSURIQ0RjMW16WHloWk5wZV9KZm45bDFWUnM1UkVXTWktZmROQ1pyMmo1YVN4NkpCMGxJY29oX011VHd4WlY4dXFCLWh6?oc=5\" target=\"_blank\">Disliking AI doesn’t deter its influence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-26T00:33:09+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Free will is not an illusion but a control achievement of the brain, and it can be tested in machines - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzMVNJc0tIZ2k2UVNJdndLWHVQM1NGWnhDcV9uSlFXVl9tOVhzWHMtZXJDRXVBUEZZZFpUV25BajktN0d2alpmMkYzbFJ4SDlZNlFCanIyZDZ6OFlS?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzMVNJc0tIZ2k2UVNJdndLWHVQM1NGWnhDcV9uSlFXVl9tOVhzWHMtZXJDRXVBUEZZZFpUV25BajktN0d2alpmMkYzbFJ4SDlZNlFCanIyZDZ6OFlS?oc=5\" target=\"_blank\">Free will is not an illusion but a control achievement of the brain, and it can be tested in machines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-27T09:08:41+00:00"
+  },
+  {
+   "source": "EurekAlert",
+   "side": "C",
+   "tier": "P2",
+   "title": "Tiny robots deliver treatments to the brain - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3UTU4YTJHakVidHdRWUtzVGZhQlJRQm02TjNXZUhwYl80b25QWWZ3NmlMZXR3bl8xTVFoTGFUYk9ST21SWUZoYXJjQl9UM2NIcTZiNzBxUC04cDMx?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3UTU4YTJHakVidHdRWUtzVGZhQlJRQm02TjNXZUhwYl80b25QWWZ3NmlMZXR3bl8xTVFoTGFUYk9ST21SWUZoYXJjQl9UM2NIcTZiNzBxUC04cDMx?oc=5\" target=\"_blank\">Tiny robots deliver treatments to the brain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
+   "published": "2026-11-25T19:41:46+00:00"
   },
   {
    "source": "CEN-ACS",
@@ -8059,15 +8059,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeFhBRE5ZTEh1OGZkcENTNXUxOGpCZ1hxbHJrYmRlSDhUSjE2X3VYaFIwMndRMUJKbm01R3NKOGptZ3dNc0FkdkJ0X0lOcndEdmlqYkwwZnZxS0NvRUxMRUh0aXlnYXpxeEhFdEYtdF9xZjA4R3NsaXdsUlpVMzQyYzlWX3lRRE05UndIbHJJYnJ2TW5qeGQ2bTNXV1hQekNROEF5MF9YTG5tMHlQQkhmQkE4X2tqT0RpeUhKMXZIMUF2RDZ2VWZheGx3anpZX0ZhZ0QwZlFSTUpyN0xE?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeFhBRE5ZTEh1OGZkcENTNXUxOGpCZ1hxbHJrYmRlSDhUSjE2X3VYaFIwMndRMUJKbm01R3NKOGptZ3dNc0FkdkJ0X0lOcndEdmlqYkwwZnZxS0NvRUxMRUh0aXlnYXpxeEhFdEYtdF9xZjA4R3NsaXdsUlpVMzQyYzlWX3lRRE05UndIbHJJYnJ2TW5qeGQ2bTNXV1hQekNROEF5MF9YTG5tMHlQQkhmQkE4X2tqT0RpeUhKMXZIMUF2RDZ2VWZheGx3anpZX0ZhZ0QwZlFSTUpyN0xE?oc=5\" target=\"_blank\">Microsoft: Hackers in China, N ",
    "published": "2026-11-26T19:04:00+00:00"
-  },
-  {
-   "source": "TheRegister",
-   "side": "C",
-   "tier": "P3",
-   "title": "UK government rejects national consultation on AI datacenters - The Register",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb3ItR3IxcUFSZTNmQ3ljX1ZCYVV4NXZ3eVJfLVZrSTNISmhyUjFFYmk2VWtDVC1IeUt4MWRzTjJEWV9YSURPWnRUWlcyeFZNT2hnSW0wNDVJaEMwSnZ4NmZtOHhMZEVYc1o5aVAwY0QxRWE5SktCS0NMMHpSSDFnUUJLVkNkdHZmaldWSHg5ZXltZlZ6dUhlejhoaDNRMHlfVUwzcmlnblI4SkFUMWJ2cTNjVWVEMm5K?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb3ItR3IxcUFSZTNmQ3ljX1ZCYVV4NXZ3eVJfLVZrSTNISmhyUjFFYmk2VWtDVC1IeUt4MWRzTjJEWV9YSURPWnRUWlcyeFZNT2hnSW0wNDVJaEMwSnZ4NmZtOHhMZEVYc1o5aVAwY0QxRWE5SktCS0NMMHpSSDFnUUJLVkNkdHZmaldWSHg5ZXltZlZ6dUhlejhoaDNRMHlfVUwzcmlnblI4SkFUMWJ2cTNjVWVEMm5K?oc=5\" target=\"_blank\">UK government rejects national consultation on AI datacenters</a>&nbsp;&nbsp;<f",
-   "published": "2026-11-27T12:38:00+00:00"
   },
   {
    "source": "TheRegister",
@@ -8145,28 +8136,19 @@
    "source": "TheRegister",
    "side": "C",
    "tier": "P3",
+   "title": "UK government rejects national consultation on AI datacenters - The Register",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb3ItR3IxcUFSZTNmQ3ljX1ZCYVV4NXZ3eVJfLVZrSTNISmhyUjFFYmk2VWtDVC1IeUt4MWRzTjJEWV9YSURPWnRUWlcyeFZNT2hnSW0wNDVJaEMwSnZ4NmZtOHhMZEVYc1o5aVAwY0QxRWE5SktCS0NMMHpSSDFnUUJLVkNkdHZmaldWSHg5ZXltZlZ6dUhlejhoaDNRMHlfVUwzcmlnblI4SkFUMWJ2cTNjVWVEMm5K?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb3ItR3IxcUFSZTNmQ3ljX1ZCYVV4NXZ3eVJfLVZrSTNISmhyUjFFYmk2VWtDVC1IeUt4MWRzTjJEWV9YSURPWnRUWlcyeFZNT2hnSW0wNDVJaEMwSnZ4NmZtOHhMZEVYc1o5aVAwY0QxRWE5SktCS0NMMHpSSDFnUUJLVkNkdHZmaldWSHg5ZXltZlZ6dUhlejhoaDNRMHlfVUwzcmlnblI4SkFUMWJ2cTNjVWVEMm5K?oc=5\" target=\"_blank\">UK government rejects national consultation on AI datacenters</a>&nbsp;&nbsp;<f",
+   "published": "2026-11-27T12:38:00+00:00"
+  },
+  {
+   "source": "TheRegister",
+   "side": "C",
+   "tier": "P3",
    "title": "US Treasury financial crimes unit becomes latest fed breach victim - The Register",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON0JodkR6eWN2VVNaVWFKRWk2MjlWNGV1RXotZ1BHMXM5RzkwVDlZSE44bmM4VDQ5SEU0eHVlei1qbDRKUUI5ZHhlekp0TERscXBRc3JpOTMza2xMZ1ptRmNtaUJBNTdmWTYwTEYybEs1OUtBZGxCMUR3VTBQQmYxckhSaVhHM1pRMHVRUEZkSUtRTXY4dF9BekVWTEdKeHY0R3FPdEZrNTlvZThKQkNyZEpOTi1VeU1vY1BhaXhhQQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxON0JodkR6eWN2VVNaVWFKRWk2MjlWNGV1RXotZ1BHMXM5RzkwVDlZSE44bmM4VDQ5SEU0eHVlei1qbDRKUUI5ZHhlekp0TERscXBRc3JpOTMza2xMZ1ptRmNtaUJBNTdmWTYwTEYybEs1OUtBZGxCMUR3VTBQQmYxckhSaVhHM1pRMHVRUEZkSUtRTXY4dF9BekVWTEdKeHY0R3FPdEZrNTlvZThKQkNyZEpOTi1VeU1vY1BhaXhhQQ?oc=5\" target=\"_blank\">US Treasury financial crimes unit becomes latest fed breach victim</a",
    "published": "2026-11-25T16:40:16+00:00"
-  },
-  {
-   "source": "TheRegister",
-   "side": "C",
-   "tier": "P3",
-   "title": "HP sees premium-priced AI PCs as its meal ticket in a shrinking market - The Register Forums",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kOVA1bFEtclgwYmVJV3ZaeUpCdmJ1NjF4NGZHUC1GcDJraUxRY0RDMUpYTkk4c2pxa1dPMF9GbVZNcVhlUmplR3pCdG9vMVMwYUgyTTF5UVdCS2VYMElmWUh0SUpKNGtSWnNJ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9kOVA1bFEtclgwYmVJV3ZaeUpCdmJ1NjF4NGZHUC1GcDJraUxRY0RDMUpYTkk4c2pxa1dPMF9GbVZNcVhlUmplR3pCdG9vMVMwYUgyTTF5UVdCS2VYMElmWUh0SUpKNGtSWnNJ?oc=5\" target=\"_blank\">HP sees premium-priced AI PCs as its meal ticket in a shrinking market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Register Forums</font>",
-   "published": "2026-11-25T17:57:21+00:00"
-  },
-  {
-   "source": "TheRegister",
-   "side": "C",
-   "tier": "P3",
-   "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining - The Register Forums",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qZ0xZaEZvR05DYVEtOVU2enNlUlN3aW94akxRY2dUaXlrdTBnMUNIMGVpTTVPZi1DSFc4eVYxX1V3cWY0NElFbUE2Qy1XLWJEdlpQdnFFQXkzN3I3VDJhUloyU0xKSGhSWkE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9qZ0xZaEZvR05DYVEtOVU2enNlUlN3aW94akxRY2dUaXlrdTBnMUNIMGVpTTVPZi1DSFc4eVYxX1V3cWY0NElFbUE2Qy1XLWJEdlpQdnFFQXkzN3I3VDJhUloyU0xKSGhSWkE?oc=5\" target=\"_blank\">Europe's AI sovereignty push: Lots of cloud, not much silver lining</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Register Forums</font>",
-   "published": "2026-11-27T16:36:00+00:00"
   }
  ]
 }
