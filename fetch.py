@@ -18,6 +18,7 @@ import sys
 import urllib.request
 import urllib.error
 import urllib.parse
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -54,9 +55,24 @@ def load_feeds(path):
 
 
 def fetch(url, timeout=20):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read()
+    # Google News 限流较紧：请求前微延时 + 429 退避重试
+    if "news.google.com" in url:
+        time.sleep(0.2)
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+            break
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 429 and attempt < 2:
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise
+    else:
+        raise last
     for enc in ("utf-8", "gbk", "latin-1"):
         try:
             return raw.decode(enc)
