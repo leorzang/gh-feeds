@@ -90,7 +90,7 @@ feeds:
   - {name: WHO, url: "https://news.google.com/rss/search?q=site:who.int+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: IAEA, url: "https://www.iaea.org/feeds/news", side: C, tier: P0, nofilter: true, hours: 168}
   # ===== 经济数据/欧美股/联合国（国内不通 → gnews）=====
-  - {name: BLS, url: "https://news.google.com/rss/search?q=site:bls.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: BLS, url: "https://news.google.com/rss/search?q=site:bls.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 720, nofilter: true}
   - {name: Census, url: "https://news.google.com/rss/search?q=site:census.gov+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: OECD, url: "https://news.google.com/rss/search?q=site:oecd.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: UNCTAD, url: "https://news.google.com/rss/search?q=site:unctad.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
@@ -103,8 +103,6 @@ feeds:
   - {name: UNHCR, url: "https://news.google.com/rss/search?q=site:unhcr.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: WFP, url: "https://news.google.com/rss/search?q=site:wfp.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   # ===== 美国官方统计 RSS 直取（GH runner 海外，绕过国内403）=====
-  - {name: BLS-RSS, url: "https://www.bls.gov/feed/bls_latest.rss", side: C, tier: P0, hours: 168, nofilter: true}
-  - {name: Census-RSS, url: "https://www.census.gov/newsroom/press-releases.xml", side: C, tier: P0, hours: 168, nofilter: true}
   - {name: Reuters-World,   url: "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",                    side: C, tier: P1}
   - {name: Reuters-Business,url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+business+OR+economy)+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: Bloomberg-Markets, url: "https://feeds.bloomberg.com/markets/news.rss",                 side: C, tier: P1}
