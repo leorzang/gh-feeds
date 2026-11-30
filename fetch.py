@@ -169,7 +169,8 @@ def main():
             if kept >= a.per_feed:
                 break
             ts = parse_time(it["pub"])
-            if ts and ts < cutoff:
+            # nofilter: 低量/权威源(更新慢)不做时间过滤，避免旧文被误杀（FT中文等RSS日期旧）
+            if ts and ts < cutoff and not f.get("nofilter"):
                 continue
             # 过滤 Google News 站点占位标题（如 "Bureau of Labor Statistics (.gov)"）
             if re.search(r"\(\.[a-z]{2,6}\)\s*$", it["title"]):
@@ -202,3 +203,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
