@@ -160,12 +160,12 @@ feeds:
   - {name: BBC中文,         url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",           side: C, tier: P1}
   - {name: 德国之声中文,     url: "https://rss.dw.com/rdf/rss-chi-all",                        side: C, tier: P1}
   - {name: 纽约时报中文,     url: "https://cn.nytimes.com/rss/",                              side: C, tier: P2}
-  - {name: FT中文,          url: "http://www.ftchinese.com/rss/news",                        side: C, tier: P1}
+  - {name: FT中文,          url: "http://www.ftchinese.com/rss/news",                        side: C, tier: P1, hours: 168, nofilter: true}
   - {name: 端传媒,          url: "https://theinitium.com/feed/",                             side: C, tier: P2}
   # --- 境外中文（gnews 代理·反爬/动态站）---
   - {name: 华尔街日报中文,   url: "https://news.google.com/rss/search?q=site:cn.wsj.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
   - {name: 美国之音中文,     url: "https://news.google.com/rss/search?q=site:voachinese.com+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P2}
-  - {name: 自由亚洲,         url: "https://news.google.com/rss/search?q=site:rfa.org+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3}
+  - {name: 自由亚洲,         url: "https://news.google.com/rss/search?q=%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2+when:7d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3, hours: 168, nofilter: true}
   # --- 国内独立商业媒体（gnews 代理·独立于官方口径）---
   - {name: 财新,            url: "https://news.google.com/rss/search?q=site:caixin.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P1}
   - {name: 第一财经,         url: "https://news.google.com/rss/search?q=site:yicai.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P1}
