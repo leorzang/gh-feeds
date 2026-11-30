@@ -155,6 +155,24 @@ feeds:
   - {name: arXiv-AI,         url: "http://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=20",                             side: C, tier: P2, nofilter: true}
   - {name: 科学网,           url: "https://www.sciencenet.cn/xml/rss.aspx?type=news",               side: C, tier: P2}
 
+  # ===== 中文独立媒体（2026-11-30 新增：破中文池俄卫星/官方源主导，补 B/C 第三方视角）=====
+  # --- 境外中文（runner 直连·真第三方/对立视角）---
+  - {name: BBC中文,         url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",           side: C, tier: P1}
+  - {name: 德国之声中文,     url: "https://rss.dw.com/rdf/rss-chi-all",                        side: C, tier: P1}
+  - {name: 纽约时报中文,     url: "https://cn.nytimes.com/rss/",                              side: C, tier: P2}
+  - {name: FT中文,          url: "http://www.ftchinese.com/rss/news",                        side: C, tier: P1}
+  - {name: 端传媒,          url: "https://theinitium.com/feed/",                             side: C, tier: P2}
+  # --- 境外中文（gnews 代理·反爬/动态站）---
+  - {name: 华尔街日报中文,   url: "https://news.google.com/rss/search?q=site:cn.wsj.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
+  - {name: 美国之音中文,     url: "https://news.google.com/rss/search?q=site:voachinese.com+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P2}
+  - {name: 自由亚洲,         url: "https://news.google.com/rss/search?q=site:rfa.org+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3}
+  # --- 国内独立商业媒体（gnews 代理·独立于官方口径）---
+  - {name: 财新,            url: "https://news.google.com/rss/search?q=site:caixin.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P1}
+  - {name: 第一财经,         url: "https://news.google.com/rss/search?q=site:yicai.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P1}
+  - {name: 澎湃新闻,         url: "https://news.google.com/rss/search?q=site:thepaper.cn+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
+  - {name: 界面新闻,         url: "https://news.google.com/rss/search?q=site:jiemian.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
+  - {name: 财联社,           url: "https://news.google.com/rss/search?q=site:cls.cn+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P1}
+
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
   - {name: HackerNews,       url: "https://news.ycombinator.com/rss",                              side: C, tier: P3}
   - {name: ChemistryWorld,   url: "https://news.google.com/rss/search?q=site:chemistryworld.com+when:7d&hl=en-US&gl=US&ceid=US:en",                            side: C, tier: P2, hours: 168, nofilter: true}
