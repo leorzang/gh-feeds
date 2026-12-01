@@ -32,7 +32,21 @@ TOPICS = ["China", "Taiwan", "Iran", "tariff", "Ukraine", "Russia", "Middle East
           # 汇率/外汇专项（2026-11-29 补：此前无 FX 关键词，人民币相关报道被静默丢弃）
           "yuan", "renminbi", "CNY", "CNH", "PBOC", "People's Bank", "forex",
           "currency", "dollar index", "exchange rate", "capital flow",
-          "人民币", "汇率", "中间价", "结汇", "外汇", "美元指数", "资本流动"]
+          "人民币", "汇率", "中间价", "结汇", "外汇", "美元指数", "资本流动",
+          # 大宗商品/有色/贵金属（2026-12-01 补：白银人民币定价议题此前被静默丢弃）
+          "silver", "copper", "commodity", "commodities", "precious metal", "base metal",
+          "aluminium", "aluminum", "lithium", "nickel", "zinc",
+          "白银", "铜价", "大宗", "有色金属", "贵金属", "锂", "镍", "锌",
+          # 标准/规则/治理（2026-12-01 补：抢规则制定权议题此前无关键词）
+          "standard", "standards", "standard-setting", "rule-making", "benchmark",
+          "governance", "compliance", "certification",
+          "标准", "规则", "治理", "认证", "合规", "基准",
+          # 出口管制/战略资源（补全，rare earth 已有）
+          "export control", "strategic resource", "critical mineral",
+          "出口管制", "战略资源", "关键矿产",
+          # 供应链/产业政策
+          "supply chain", "industrial policy", "subsidy",
+          "供应链", "产业政策", "补贴"]
 
 
 def load_feeds(path):
