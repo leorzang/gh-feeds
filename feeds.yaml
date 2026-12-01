@@ -185,17 +185,17 @@ feeds:
   - {name: Reuters-Commodities, url: "https://news.google.com/rss/search?q=site:reuters.com+(commodities+OR+silver+OR+copper+OR+%22rare+earth%22+OR+%22base+metal%22)+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 96, nofilter: true}
   - {name: SMM-News, url: "https://news.google.com/rss/search?q=(site:news.metal.com+OR+site:smm.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: MiningCom, url: "https://www.mining.com/feed/", side: C, tier: P2, nofilter: true}
-  - {name: Kitco, url: "https://www.kitco.com/rss/KitcoNews.xml", side: C, tier: P2, nofilter: true}
+  - {name: Kitco, url: "https://news.google.com/rss/search?q=site:kitco.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, nofilter: true}
   - {name: Fastmarkets, url: "https://news.google.com/rss/search?q=site:fastmarkets.com+when:14d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 336, nofilter: true}
 
   # ===== 中国科技/产业政策分析（2026-12-01 新增：第三条路/AI治理需外方解读）=====
-  - {name: DigiChina, url: "https://news.google.com/rss/search?q=site:digichina.stanford.edu+when:30d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 720, nofilter: true}
+  - {name: DigiChina, url: "https://digichina.stanford.edu/feed/", side: C, tier: P1, hours: 720, nofilter: true}
   - {name: ChinaTalk, url: "https://www.chinatalk.media/feed", side: C, tier: P2, nofilter: true, hours: 336}
   - {name: TechNode, url: "https://technode.com/feed/", side: C, tier: P2, nofilter: true}
-  - {name: CaixinGlobal, url: "https://www.caixinglobal.com/rss/", side: C, tier: P1, nofilter: true, hours: 168}
+  - {name: CaixinGlobal, url: "https://news.google.com/rss/search?q=site:caixinglobal.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, nofilter: true, hours: 168}
 
   # ===== 中国官方英文（2026-12-01 新增：自身叙事基准，用于对照外方解读）=====
-  - {name: ChinaDaily, url: "https://www.chinadaily.com.cn/rss/china_rss.xml", side: C, tier: P1, nofilter: true}
+  - {name: ChinaDaily, url: "https://news.google.com/rss/search?q=site:chinadaily.com.cn+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, nofilter: true}
   - {name: GlobalTimes, url: "https://www.globaltimes.cn/rss/outbrain.xml", side: C, tier: P1, nofilter: true}
   - {name: CGTN, url: "https://news.google.com/rss/search?q=site:cgtn.com+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
   - {name: XinhuaEN, url: "https://news.google.com/rss/search?q=site:english.news.cn+when:2d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1}
