@@ -1,0 +1,32 @@
+name: retry-disabled
+
+# 每周复检 enabled:false 的源（辰星纪律：失效只标记不移除，通了自动恢复）
+on:
+  schedule:
+    - cron: "0 6 * * 0"   # 每周日 06:00 UTC = 14:00 北京
+  workflow_dispatch:
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 复检 disabled 源
+        run: python3 fetch.py --retry-disabled --out out/feeds.json
+      - name: 自动恢复有产出的源
+        run: python3 auto_recover.py
+      - name: Commit 恢复结果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet feeds.yaml; then
+            echo "no recovery"
+            exit 0
+          fi
+          git add feeds.yaml
+          git commit -m "chore: auto-recover disabled sources [skip ci]"
+          git -c http.version=HTTP/1.1 pull --no-rebase -X ours -q origin main || true
+          git -c http.version=HTTP/1.1 push || { sleep 5; git -c http.version=HTTP/1.1 pull --no-rebase -X ours -q origin main; git -c http.version=HTTP/1.1 push; }

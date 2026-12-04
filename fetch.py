@@ -162,6 +162,7 @@ def main():
     ap.add_argument("--all", action="store_true", help="不过滤关键词")
     ap.add_argument("--hours", type=int, default=96)
     ap.add_argument("--per-feed", type=int, default=20)
+    ap.add_argument("--retry-disabled", action="store_true", help="复检模式：也抓 enabled:false 的源，输出 out/retry_disabled.json")
     a = ap.parse_args()
 
     feeds = load_feeds(a.feeds)
@@ -169,7 +170,8 @@ def main():
 
     for f in feeds:
         # enabled:false = 保留渠道记录但暂不抓取（辰星纪律：失效只标记不移除，换网络环境后可复通）
-        if str(f.get("enabled", "true")).strip().lower() in ("false", "0", "no", "off"):
+        is_disabled = str(f.get("enabled", "true")).strip().lower() in ("false", "0", "no", "off")
+        if is_disabled and not a.retry_disabled:
             stats.append({"source": f.get("name", "?"), "ok": False, "skipped": True,
                           "got": 0, "kept": 0, "err": f.get("note", "disabled")})
             continue
@@ -270,6 +272,15 @@ def main():
     json.dump(hist, open(hp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     n_dis = sum(1 for x in stats if x.get("skipped"))
     print(f"[health] ok={len(stats)-len(dead)-len(warn)-n_dis} warn={len(warn)} dead={len(dead)} disabled={n_dis} -> {hp}")
+    # 复检模式：输出 disabled 源的本轮产出，供 auto_recover 判断是否恢复
+    if a.retry_disabled:
+        rp = os.path.join(os.path.dirname(a.out), "retry_disabled.json")
+        rep = {s["source"]: {"got": s["got"], "kept": s["kept"], "err": s["err"]}
+               for s in stats if s["source"] in {str(f.get("name")) for f in feeds
+                                                if str(f.get("enabled", "true")).strip().lower() in ("false","0","no","off")}}
+        json.dump(rep, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        hit = {k: v for k, v in rep.items() if v["got"] > 0}
+        print(f"[retry-disabled] 复检 {len(rep)} 个，有产出 {len(hit)} 个: {list(hit)}")
     for nm, cz, cf, err in dead:
         print(f"  DEAD {nm}: zero={cz} fail={cf} err={(err or '')[:50]}")
 

@@ -62,7 +62,7 @@ feeds:
   - {name: 中国军网-要闻, url: "http://www.81.cn/yw_208727/index.html", side: C, tier: P1, type: html, link_pat: "/yw_208727/", base: "http://www.81.cn", nofilter: true, hours: 168}
   # ===== 中国官方（JS壳/反爬 → gnews）=====
   - {name: 商务部, url: "https://news.google.com/rss/search?q=(site:mofcom.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
-  - {name: 证监会, url: "https://news.google.com/rss/search?q=(site:csrc.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true, enabled: false, note: "gnews 零收录+超时(2026-12-04)；待找官网替代渠道"}
+  - {name: 证监会, url: "https://news.google.com/rss/search?q=%E8%AF%81%E7%9B%91%E4%BC%9A+(%E5%8F%91%E5%B8%83+OR+%E6%94%BF%E7%AD%96+OR+%E7%AD%94%E8%AE%B0%E8%80%85%E9%97%AE)+when:7d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P0, hours: 168, nofilter: true, note: "2026-12-05 官网列表页停更于2021,改中文关键词gnews" }
   - {name: 国防部, url: "https://news.google.com/rss/search?q=(site:mod.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   # ===== 军事补充（直连 RSS 实测）=====
   - {name: DefenseOne, url: "https://www.defenseone.com/rss/all/", side: C, tier: P1, nofilter: true}
