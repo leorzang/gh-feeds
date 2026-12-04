@@ -207,7 +207,7 @@ feeds:
   # ===== 中文媒体补充（2026-12-04 新增：境内直连全被墙，Actions 境外 runner 抓）=====
   - {name: 中央社,     url: "https://news.google.com/rss/search?q=site:cna.com.tw+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",                       side: B, tier: P2, nofilter: true}
   - {name: 明报,       url: "https://news.google.com/rss/search?q=site:mingpao.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",                side: B, tier: P2, nofilter: true}
-  - {name: 日经中文,   url: "https://news.google.com/rss/search?q=site:cn.nikkei.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",                             side: B, tier: P1, nofilter: true}
+  - {name: 日经中文,   url: "https://news.google.com/rss/search?q=(%E6%97%A5%E7%BB%8F+OR+Nikkei)+%E4%B8%AD%E5%9B%BD+when:7d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",                             side: B, tier: P1, nofilter: true}
   - {name: 法广中文,   url: "https://www.rfi.fr/cn/rss",                                  side: B, tier: P1, nofilter: true}
   # Google News 代理兜底（直连 RSS 失效时用）
   - {name: BBC中文-gnews,     url: "https://news.google.com/rss/search?q=site:bbc.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
