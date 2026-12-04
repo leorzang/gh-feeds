@@ -6,6 +6,9 @@ on:
     - cron: "0 6 * * 0"   # 每周日 06:00 UTC = 14:00 北京
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   retry:
     runs-on: ubuntu-latest
