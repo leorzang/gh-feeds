@@ -220,6 +220,46 @@ def main():
         if not s["ok"]:
             print(f"  FAIL {s['source']}: {s['err']}")
 
+    # ===== 源健康度巡检（2026-12-04）=====
+    # 目的：源悄悄死了没人知道（今天 3 个源 404/403/HTML 靠肉眼才发现）
+    # 规则：连续 3 轮 0 条 或 连续 3 轮抓取失败 → status=dead；1-2 轮异常 → warn
+    hp = os.path.join(os.path.dirname(a.out), "source_health.json")
+    hist = {}
+    if os.path.exists(hp):
+        try:
+            hist = json.load(open(hp, encoding="utf-8"))
+        except Exception:
+            hist = {}
+    now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
+    dead, warn = [], []
+    for s in stats:
+        nm = s["source"]
+        h = hist.get(nm, {"consecutive_zero": 0, "consecutive_fail": 0, "last_ok_at": "", "first_seen": now_iso})
+        if not s["ok"]:
+            h["consecutive_fail"] = int(h.get("consecutive_fail", 0)) + 1
+            h["consecutive_zero"] = 0
+        elif s["got"] == 0:
+            h["consecutive_zero"] = int(h.get("consecutive_zero", 0)) + 1
+            h["consecutive_fail"] = 0
+        else:
+            h["consecutive_zero"] = 0
+            h["consecutive_fail"] = 0
+            h["last_ok_at"] = now_iso
+        h.update({"last_got": s["got"], "last_kept": s["kept"], "last_err": s["err"], "checked_at": now_iso})
+        if int(h["consecutive_zero"]) >= 3 or int(h["consecutive_fail"]) >= 3:
+            h["status"] = "dead"
+            dead.append((nm, h["consecutive_zero"], h["consecutive_fail"], s["err"]))
+        elif int(h["consecutive_zero"]) or int(h["consecutive_fail"]):
+            h["status"] = "warn"
+            warn.append(nm)
+        else:
+            h["status"] = "ok"
+        hist[nm] = h
+    json.dump(hist, open(hp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"[health] ok={len(stats)-len(dead)-len(warn)} warn={len(warn)} dead={len(dead)} -> {hp}")
+    for nm, cz, cf, err in dead:
+        print(f"  DEAD {nm}: zero={cz} fail={cf} err={(err or '')[:50]}")
+
 
 if __name__ == "__main__":
     sys.exit(main())
