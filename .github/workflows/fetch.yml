@@ -34,7 +34,8 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "chore: update feeds.json [skip ci]"
-            git pull --rebase origin main || true
-            git push || { git pull --rebase origin main; git push; }
+            git commit -m "chore: update feeds.json [skip ci]" || echo "no change"
+            # 并发 run 冲突：merge 时 -X ours 保留本次最新产出（rebase 会冲突中断）
+            git -c http.version=HTTP/1.1 pull --no-rebase -X ours -q origin main || true
+            git -c http.version=HTTP/1.1 push || { sleep 5; git -c http.version=HTTP/1.1 pull --no-rebase -X ours -q origin main; git -c http.version=HTTP/1.1 push; }
           fi
