@@ -165,7 +165,7 @@ def main():
     a = ap.parse_args()
 
     feeds = load_feeds(a.feeds)
-    items, stats, seen = [], [], set()
+    items, stats, seen, seen_titles = [], [], set(), set()
 
     for f in feeds:
         cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=int(f.get("hours", a.hours)))
@@ -196,6 +196,12 @@ def main():
             h = hashlib.sha1(it["link"].encode()).hexdigest()[:16]
             if h in seen:
                 continue
+            # 2026-12-04：标题归一化去重（防 gnews 兜底源与直连 RSS 同稿重复进池）
+            tk = re.sub(r"\W+", "", it.get("title", ""))[:40]
+            if tk and tk in seen_titles:
+                continue
+            if tk:
+                seen_titles.add(tk)
             seen.add(h)
             items.append({"source": f["name"], "side": f.get("side", "C"), "tier": f.get("tier", "P3"),
                           "title": it["title"], "link": it["link"], "desc": it["desc"],

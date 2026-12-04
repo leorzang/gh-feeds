@@ -203,3 +203,20 @@ feeds:
   # ===== AI治理/标准专项（2026-12-01 新增：乌镇AI倡议/标准互认议题零命中）=====
   - {name: AIGovernance, url: "https://news.google.com/rss/search?q=(%22AI+governance%22+OR+%22AI+standards%22+OR+%22AI+regulation%22+OR+%22AI+safety%22)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: StandardsWatch, url: "https://news.google.com/rss/search?q=(%22technical+standard%22+OR+%22standard-setting%22+OR+%22ISO+standard%22)+AND+(China+OR+Europe+OR+US)+when:14d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 336, nofilter: true}
+
+  # ===== 中文媒体补充（2026-12-04 新增：境内直连全被墙，Actions 境外 runner 抓）=====
+  - {name: 中央社,     url: "https://www.cna.com.tw/rss/aall.aspx",                       side: B, tier: P2, nofilter: true}
+  - {name: 明报,       url: "https://news.mingpao.com/rss/pns/s00001.xml",                side: B, tier: P2, nofilter: true}
+  - {name: 日经中文,   url: "https://cn.nikkei.com/rss.html",                             side: B, tier: P1, nofilter: true}
+  - {name: 法广中文,   url: "https://www.rfi.fr/cn/rss",                                  side: B, tier: P1, nofilter: true}
+  # Google News 代理兜底（直连 RSS 失效时用）
+  - {name: BBC中文-gnews,     url: "https://news.google.com/rss/search?q=site:bbc.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
+  - {name: 德国之声中文-gnews, url: "https://news.google.com/rss/search?q=site:dw.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
+  - {name: 纽约时报中文-gnews, url: "https://news.google.com/rss/search?q=site:cn.nytimes.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P1, nofilter: true}
+  - {name: 端传媒-gnews,       url: "https://news.google.com/rss/search?q=site:theinitium.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P2, nofilter: true}
+  - {name: 自由亚洲-gnews,     url: "https://news.google.com/rss/search?q=site:rfa.org+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",       side: B, tier: P2, nofilter: true}
+  - {name: 法广中文-gnews,     url: "https://news.google.com/rss/search?q=site:rfi.fr+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
+  # 境内可直连（保底）
+  - {name: 韩联社中文, url: "https://cn.yna.co.kr/RSS/news.xml",  side: C, tier: P1, nofilter: true}
+  - {name: 钛媒体,     url: "https://www.tmtpost.com/rss.xml",    side: C, tier: P2, nofilter: true}
+  - {name: 经济观察网, url: "http://www.eeo.com.cn/rss.xml",      side: C, tier: P2, nofilter: true}
