@@ -35,5 +35,6 @@ jobs:
             echo "no change"
           else
             git commit -m "chore: update feeds.json [skip ci]"
-            git push
+            git pull --rebase origin main || true
+            git push || { git pull --rebase origin main; git push; }
           fi
