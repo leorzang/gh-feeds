@@ -223,9 +223,9 @@ feeds:
 
   # ===== 华文媒体扩展（2026-12-04 新增：东南亚/香港/海外华人视角）=====
   - {name: 星洲日报,     url: "https://news.google.com/rss/search?q=site:sinchew.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P2, nofilter: true}
-  - {name: 南洋商报,     url: "https://news.google.com/rss/search?q=site:enanyang.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",    side: B, tier: P3, nofilter: true}
+  - {name: 南洋商报,     url: "https://news.google.com/rss/search?q=(site:enanyang.my+OR+site:enanyang.com)+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",    side: B, tier: P3, nofilter: true}
   - {name: 信报,         url: "https://news.google.com/rss/search?q=site:hkej.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",       side: B, tier: P2, nofilter: true}
   - {name: 香港01,       url: "https://news.google.com/rss/search?q=site:hk01.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",       side: B, tier: P3, nofilter: true}
   - {name: 香港经济日报, url: "https://news.google.com/rss/search?q=site:hket.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",       side: B, tier: P2, nofilter: true}
-  - {name: 世界日报,     url: "https://news.google.com/rss/search?q=site:worldjournal.com+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3, nofilter: true}
+  - {name: 世界日报,     url: "https://news.google.com/rss/search?q=(site:worldjournal.com+OR+%22%E4%B8%96%E7%95%8C%E6%97%A5%E6%8A%A5%22+%E7%BE%8E%E5%9B%BD)+when:3d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3, nofilter: true}
   - {name: 联合早报-东南亚, url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E4%B8%9C%E5%8D%97%E4%BA%9A+OR+%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A+OR+%E5%8D%B0%E5%B0%BC+OR+%E6%B3%B0%E5%9B%BD+OR+%E8%B6%8A%E5%8D%97)+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, hours: 168, nofilter: true}
