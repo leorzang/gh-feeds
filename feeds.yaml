@@ -241,7 +241,7 @@ feeds:
   # 恢复方式：把 enabled: false 改为 true（或删除该字段），下一轮即参与抓取
   - {name: 南洋商报,     url: "https://news.google.com/rss/search?q=(site:enanyang.my+OR+site:enanyang.com)+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
   - {name: 世界日报,     url: "https://news.google.com/rss/search?q=(site:worldjournal.com+OR+%22%E4%B8%96%E7%95%8C%E6%97%A5%E6%8A%A5%22+%E7%BE%8E%E5%9B%BD)+when:3d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
-  - {name: 中国报,       url: "https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  - {name: 中国报,       url: "https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: true, note: "gnews 零收录(2026-12-04实测)"}
   - {name: 东方日报马,   url: "https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
   - {name: 财经杂志,     url: "https://news.google.com/rss/search?q=site:caijing.com.cn+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
   - {name: 21财经,       url: "https://news.google.com/rss/search?q=site:21jingji.com+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
