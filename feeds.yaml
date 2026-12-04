@@ -236,3 +236,14 @@ feeds:
   - {name: 文汇报,       url: "https://news.google.com/rss/search?q=site:wenweipo.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",    side: C, tier: P2, nofilter: true}
   - {name: 星岛日报,     url: "https://news.google.com/rss/search?q=site:stheadline.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",  side: B, tier: P3, nofilter: true}
   - {name: 8world,       url: "https://news.google.com/rss/search?q=site:8world.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: C, tier: P2, nofilter: true}
+
+  # ===== 保留渠道·暂禁用（2026-12-04 辰星纪律：失效只标记不移除，换网络/端口后可复通）=====
+  # 恢复方式：把 enabled: false 改为 true（或删除该字段），下一轮即参与抓取
+  - {name: 南洋商报,     url: "https://news.google.com/rss/search?q=(site:enanyang.my+OR+site:enanyang.com)+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  - {name: 世界日报,     url: "https://news.google.com/rss/search?q=(site:worldjournal.com+OR+%22%E4%B8%96%E7%95%8C%E6%97%A5%E6%8A%A5%22+%E7%BE%8E%E5%9B%BD)+when:3d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  - {name: 中国报,       url: "https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  - {name: 东方日报马,   url: "https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  - {name: 财经杂志,     url: "https://news.google.com/rss/search?q=site:caijing.com.cn+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  - {name: 21财经,       url: "https://news.google.com/rss/search?q=site:21jingji.com+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true, enabled: false, note: "gnews 零收录(2026-12-04实测)"}
+  # 低产出但保留（有效但量少，不删）
+  - {name: 大公报,       url: "https://news.google.com/rss/search?q=site:takungpao.com.hk+when:3d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant", side: C, tier: P2, nofilter: true, note: "改域名后仅1条/轮，保留观察"}

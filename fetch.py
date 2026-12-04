@@ -168,6 +168,11 @@ def main():
     items, stats, seen, seen_titles = [], [], set(), set()
 
     for f in feeds:
+        # enabled:false = 保留渠道记录但暂不抓取（辰星纪律：失效只标记不移除，换网络环境后可复通）
+        if f.get("enabled", True) is False:
+            stats.append({"name": f.get("name", "?"), "ok": False, "skipped": True,
+                          "got": 0, "kept": 0, "err": f.get("note", "disabled")})
+            continue
         cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=int(f.get("hours", a.hours)))
         try:
             xml = fetch(f["url"])
@@ -234,6 +239,13 @@ def main():
     dead, warn = [], []
     for s in stats:
         nm = s["source"]
+        # 禁用源：保留渠道记录，health 标 disabled，不参与 dead/warn 累计
+        if s.get("skipped"):
+            h = hist.get(nm, {"consecutive_zero": 0, "consecutive_fail": 0, "last_ok_at": "", "first_seen": now_iso})
+            h.update({"status": "disabled", "last_got": 0, "last_kept": 0,
+                      "last_err": s.get("err", "disabled"), "checked_at": now_iso})
+            hist[nm] = h
+            continue
         h = hist.get(nm, {"consecutive_zero": 0, "consecutive_fail": 0, "last_ok_at": "", "first_seen": now_iso})
         if not s["ok"]:
             h["consecutive_fail"] = int(h.get("consecutive_fail", 0)) + 1
@@ -256,7 +268,8 @@ def main():
             h["status"] = "ok"
         hist[nm] = h
     json.dump(hist, open(hp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"[health] ok={len(stats)-len(dead)-len(warn)} warn={len(warn)} dead={len(dead)} -> {hp}")
+    n_dis = sum(1 for x in stats if x.get("skipped"))
+    print(f"[health] ok={len(stats)-len(dead)-len(warn)-n_dis} warn={len(warn)} dead={len(dead)} disabled={n_dis} -> {hp}")
     for nm, cz, cf, err in dead:
         print(f"  DEAD {nm}: zero={cz} fail={cf} err={(err or '')[:50]}")
 
