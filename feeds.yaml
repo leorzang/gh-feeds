@@ -62,7 +62,7 @@ feeds:
   - {name: 中国军网-要闻, url: "http://www.81.cn/yw_208727/index.html", side: C, tier: P1, type: html, link_pat: "/yw_208727/", base: "http://www.81.cn", nofilter: true, hours: 168}
   # ===== 中国官方（JS壳/反爬 → gnews）=====
   - {name: 商务部, url: "https://news.google.com/rss/search?q=(site:mofcom.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
-  - {name: 证监会, url: "https://news.google.com/rss/search?q=(site:csrc.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
+  - {name: 证监会, url: "https://news.google.com/rss/search?q=(site:csrc.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true, enabled: false, note: "gnews 零收录+超时(2026-12-04)；待找官网替代渠道"}
   - {name: 国防部, url: "https://news.google.com/rss/search?q=(site:mod.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   # ===== 军事补充（直连 RSS 实测）=====
   - {name: DefenseOne, url: "https://www.defenseone.com/rss/all/", side: C, tier: P1, nofilter: true}
@@ -189,7 +189,7 @@ feeds:
   - {name: Fastmarkets, url: "https://news.google.com/rss/search?q=site:fastmarkets.com+when:14d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 336, nofilter: true}
 
   # ===== 中国科技/产业政策分析（2026-12-01 新增：第三条路/AI治理需外方解读）=====
-  - {name: DigiChina, url: "https://digichina.stanford.edu/feed/", side: C, tier: P1, hours: 720, nofilter: true}
+  - {name: DigiChina, url: "https://digichina.stanford.edu/feed/", side: C, tier: P1, hours: 720, nofilter: true, enabled: false, note: "feed HTTP200 但 0 条(2026-12-04)，站点可能改版；保留渠道待复检"}
   - {name: ChinaTalk, url: "https://www.chinatalk.media/feed", side: C, tier: P2, nofilter: true, hours: 336}
   - {name: TechNode, url: "https://technode.com/feed/", side: C, tier: P2, nofilter: true}
   - {name: CaixinGlobal, url: "https://news.google.com/rss/search?q=site:caixinglobal.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, nofilter: true, hours: 168}
