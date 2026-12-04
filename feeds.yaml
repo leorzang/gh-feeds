@@ -227,3 +227,16 @@ feeds:
   - {name: 香港01,       url: "https://news.google.com/rss/search?q=site:hk01.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",       side: B, tier: P3, nofilter: true}
   - {name: 香港经济日报, url: "https://news.google.com/rss/search?q=site:hket.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",       side: B, tier: P2, nofilter: true}
   - {name: 联合早报-东南亚, url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E4%B8%9C%E5%8D%97%E4%BA%9A+OR+%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A+OR+%E5%8D%B0%E5%B0%BC+OR+%E6%B3%B0%E5%9B%BD+OR+%E8%B6%8A%E5%8D%97)+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, hours: 168, nofilter: true}
+
+  # ===== 华文媒体扩展二批（2026-12-04 晚：台/港/马/新/财经）=====
+  - {name: 中时新闻网,   url: "https://news.google.com/rss/search?q=site:chinatimes.com+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",   side: B, tier: P2, nofilter: true}
+  - {name: 工商时报,     url: "https://news.google.com/rss/search?q=site:ctee.com.tw+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",      side: B, tier: P2, nofilter: true}
+  - {name: 经济日报台,   url: "https://news.google.com/rss/search?q=site:money.udn.com+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",    side: B, tier: P2, nofilter: true}
+  - {name: 大公报,       url: "https://news.google.com/rss/search?q=site:takungpao.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",   side: C, tier: P2, nofilter: true}
+  - {name: 文汇报,       url: "https://news.google.com/rss/search?q=site:wenweipo.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",    side: C, tier: P2, nofilter: true}
+  - {name: 星岛日报,     url: "https://news.google.com/rss/search?q=site:stheadline.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",  side: B, tier: P3, nofilter: true}
+  - {name: 中国报,       url: "https://news.google.com/rss/search?q=site:chinapress.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true}
+  - {name: 东方日报马,   url: "https://news.google.com/rss/search?q=site:orientaldaily.com.my+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P3, nofilter: true}
+  - {name: 8world,       url: "https://news.google.com/rss/search?q=site:8world.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: C, tier: P2, nofilter: true}
+  - {name: 财经杂志,     url: "https://news.google.com/rss/search?q=site:caijing.com.cn+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",  side: C, tier: P2, nofilter: true}
+  - {name: 21财经,       url: "https://news.google.com/rss/search?q=site:21jingji.com+when:3d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",    side: C, tier: P2, nofilter: true}
