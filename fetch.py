@@ -169,7 +169,7 @@ def main():
 
     for f in feeds:
         # enabled:false = 保留渠道记录但暂不抓取（辰星纪律：失效只标记不移除，换网络环境后可复通）
-        if f.get("enabled", True) is False:
+        if str(f.get("enabled", "true")).strip().lower() in ("false", "0", "no", "off"):
             stats.append({"source": f.get("name", "?"), "ok": False, "skipped": True,
                           "got": 0, "kept": 0, "err": f.get("note", "disabled")})
             continue
@@ -238,9 +238,9 @@ def main():
     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
     dead, warn = [], []
     for s in stats:
+        nm = s["source"]
         # 禁用源：保留渠道记录，health 标 disabled，不参与 dead/warn 累计
         if s.get("skipped"):
-            nm = s["source"]
             h = hist.get(nm, {"consecutive_zero": 0, "consecutive_fail": 0, "last_ok_at": "", "first_seen": now_iso})
             h.update({"status": "disabled", "last_got": 0, "last_kept": 0,
                       "last_err": s.get("err", "disabled"), "checked_at": now_iso})
