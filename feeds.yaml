@@ -62,7 +62,7 @@ feeds:
   - {name: 中国军网-要闻, url: "http://www.81.cn/yw_208727/index.html", side: C, tier: P1, type: html, link_pat: "/yw_208727/", base: "http://www.81.cn", nofilter: true, hours: 168}
   # ===== 中国官方（JS壳/反爬 → gnews）=====
   - {name: 商务部, url: "https://news.google.com/rss/search?q=(site:mofcom.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
-  - {name: 证监会, url: "https://news.google.com/rss/search?q=%E8%AF%81%E7%9B%91%E4%BC%9A+when:7d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P0, hours: 168, nofilter: true, note: "2026-12-05 最简中文关键词(官网列表页停更2021)" , enabled: false, note: "gnews零收录(3种query均0)+官网列表页停更2021,待人工找渠道;政策信号现靠中继政府源+MX_SEARCH"}
+  - {name: 证监会, url: "https://news.google.com/rss/search?q=%E8%AF%81%E7%9B%91%E4%BC%9A+when:7d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P0, hours: 168, nofilter: true, note: "2026-12-05 最简中文关键词(官网列表页停更2021)" , enabled: true, note: "gnews零收录(3种query均0)+官网列表页停更2021,待人工找渠道;政策信号现靠中继政府源+MX_SEARCH"}
   - {name: 国防部, url: "https://news.google.com/rss/search?q=(site:mod.gov.cn)+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P0, hours: 168, nofilter: true}
   # ===== 军事补充（直连 RSS 实测）=====
   - {name: DefenseOne, url: "https://www.defenseone.com/rss/all/", side: C, tier: P1, nofilter: true}
@@ -161,7 +161,7 @@ feeds:
   - {name: 德国之声中文,     url: "https://rss.dw.com/rdf/rss-chi-all",                        side: C, tier: P1}
   - {name: 纽约时报中文,     url: "https://cn.nytimes.com/rss/",                              side: C, tier: P2}
   - {name: FT中文,          url: "http://www.ftchinese.com/rss/news",                        side: C, tier: P1, hours: 168, nofilter: true}
-  - {name: 端传媒,          url: "https://theinitium.com/feed/",                             side: C, tier: P2, enabled: false, note: "2026-12-06 实测RSS 0item(直连+gnews均空),疑似改版或限制,待复检"}
+  - {name: 端传媒,          url: "https://theinitium.com/feed/",                             side: C, tier: P2, enabled: true, note: "2026-12-06 实测RSS 0item(直连+gnews均空),疑似改版或限制,待复检"}
   # --- 境外中文（gnews 代理·反爬/动态站）---
   - {name: 华尔街日报中文,   url: "https://news.google.com/rss/search?q=site:cn.wsj.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
   - {name: 美国之音中文,     url: "https://news.google.com/rss/search?q=site:voachinese.com+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P2}
