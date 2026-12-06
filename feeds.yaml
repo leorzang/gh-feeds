@@ -161,7 +161,7 @@ feeds:
   - {name: 德国之声中文,     url: "https://rss.dw.com/rdf/rss-chi-all",                        side: C, tier: P1}
   - {name: 纽约时报中文,     url: "https://cn.nytimes.com/rss/",                              side: C, tier: P2}
   - {name: FT中文,          url: "http://www.ftchinese.com/rss/news",                        side: C, tier: P1, hours: 168, nofilter: true}
-  - {name: 端传媒,          url: "https://theinitium.com/feed/",                             side: C, tier: P2}
+  - {name: 端传媒,          url: "https://theinitium.com/feed/",                             side: C, tier: P2, enabled: false, note: "2026-12-06 实测RSS 0item(直连+gnews均空),疑似改版或限制,待复检"}
   # --- 境外中文（gnews 代理·反爬/动态站）---
   - {name: 华尔街日报中文,   url: "https://news.google.com/rss/search?q=site:cn.wsj.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
   - {name: 美国之音中文,     url: "https://news.google.com/rss/search?q=site:voachinese.com+when:2d&hl=zh-CN&gl=US&ceid=US:zh-Hans", side: B, tier: P2}
@@ -213,7 +213,7 @@ feeds:
   - {name: BBC中文-gnews,     url: "https://news.google.com/rss/search?q=site:bbc.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
   - {name: 德国之声中文-gnews, url: "https://news.google.com/rss/search?q=site:dw.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
   - {name: 纽约时报中文-gnews, url: "https://news.google.com/rss/search?q=site:cn.nytimes.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P1, nofilter: true}
-  - {name: 端传媒-gnews,       url: "https://news.google.com/rss/search?q=site:theinitium.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P2, nofilter: true}
+  - {name: 端传媒-gnews,       url: "https://news.google.com/rss/search?q=site:theinitium.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P2, nofilter: true, enabled: false, note: "2026-12-06 连续零产出,同直连源一并标记"}
   - {name: 自由亚洲-gnews,     url: "https://news.google.com/rss/search?q=site:rfa.org+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",       side: B, tier: P2, nofilter: true}
   - {name: 法广中文-gnews,     url: "https://news.google.com/rss/search?q=site:rfi.fr+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
   # 境内可直连（保底）
