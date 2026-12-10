@@ -187,16 +187,16 @@ feeds:
   - {name: 上海证券报-gnews, url: "https://news.google.com/rss/search?q=site:cnstock.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P1, nofilter: true}
 
   # --- 扩展批次（2026-12-10 二轮·境内权威/财经媒体，全部 gnews 代理）---
-  - {name: 人民网-gnews,     url: "https://news.google.com/rss/search?q=site:people.com.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P0, nofilter: true}
+  - {name: 人民网-gnews,     url: "https://news.google.com/rss/search?q=site%3Afinance.people.com.cn%20OR%20site%3Apolitics.people.com.cn%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P0, nofilter: true}
   - {name: 光明网-gnews,     url: "https://news.google.com/rss/search?q=site:gmw.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: A, tier: P0, nofilter: true}
   - {name: 经济日报-gnews,   url: "https://news.google.com/rss/search?q=site:ce.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",         side: A, tier: P0, nofilter: true}
-  - {name: 中国日报中文-gnews, url: "https://news.google.com/rss/search?q=site:cn.chinadaily.com.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P1, nofilter: true}
+  - {name: 中国日报中文-gnews, url: "https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%E6%97%A5%E6%8A%A5%20%E4%B8%AD%E6%96%87%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P1, nofilter: true}
   - {name: 环球网-gnews,     url: "https://news.google.com/rss/search?q=site:huanqiu.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",    side: A, tier: P1, nofilter: true}
-  - {name: 观察者网-gnews,   url: "https://news.google.com/rss/search?q=site:guancha.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",     side: C, tier: P2, nofilter: true}
+  - {name: 观察者网-gnews,   url: "https://news.google.com/rss/search?q=%E8%A7%82%E5%AF%9F%E8%80%85%E7%BD%91%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",     side: C, tier: P2, nofilter: true}
   - {name: 21财经-gnews,    url: "https://news.google.com/rss/search?q=site:21jingji.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",   side: C, tier: P1, nofilter: true}
-  - {name: 中国证券报-gnews, url: "https://news.google.com/rss/search?q=site:cs.com.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: C, tier: P1, nofilter: true}
-  - {name: 证券日报-gnews,   url: "https://news.google.com/rss/search?q=site:zqrb.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: C, tier: P1, nofilter: true}
-  - {name: 每日经济新闻-gnews, url: "https://news.google.com/rss/search?q=site:nbd.com.cn+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",   side: C, tier: P2, nofilter: true}
+  - {name: 中国证券报-gnews, url: "https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%88%B8%E6%8A%A5%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: C, tier: P1, nofilter: true}
+  - {name: 证券日报-gnews,   url: "https://news.google.com/rss/search?q=%E8%AF%81%E5%88%B8%E6%97%A5%E6%8A%A5%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: C, tier: P1, nofilter: true}
+  - {name: 每日经济新闻-gnews, url: "https://news.google.com/rss/search?q=%E6%AF%8F%E6%97%A5%E7%BB%8F%E6%B5%8E%E6%96%B0%E9%97%BB%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",   side: C, tier: P2, nofilter: true}
   - {name: 中新网-社会,     url: "https://www.chinanews.com.cn/rss/society.xml", side: A, tier: P1}
 
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
