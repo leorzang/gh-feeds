@@ -173,6 +173,19 @@ feeds:
   - {name: 界面新闻,         url: "https://news.google.com/rss/search?q=site:jiemian.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P2}
   - {name: 财联社,           url: "https://news.google.com/rss/search?q=site:cls.cn+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", side: C, tier: P1}
 
+  # ===== 境内中文一手源·直连 RSS（2026-12-10 新增·T-17：稀释俄卫星中文占比）=====
+  # 实测口径：HTTP 200 **且 pubDate 当日**才算可用（人民网 RSS 200 但停在 2025-06-05，已弃用）
+  # 走 TOPICS 关键词过滤（不加 nofilter，防单次 100 条灌池）
+  - {name: 中新网-滚动, url: "https://www.chinanews.com.cn/rss/scroll-news.xml", side: A, tier: P1}
+  - {name: 中新网-财经, url: "https://www.chinanews.com.cn/rss/finance.xml",     side: A, tier: P1}
+  - {name: 中新网-国内, url: "https://www.chinanews.com.cn/rss/china.xml",       side: A, tier: P1}
+  - {name: 中新网-国际, url: "https://www.chinanews.com.cn/rss/world.xml",       side: A, tier: P1}
+  # --- 以下为 gnews 代理（境内站反爬/无 RSS，靠境外 runner 抓；本地被墙无法验证）---
+  - {name: 新华网-gnews,   url: "https://news.google.com/rss/search?q=site:xinhuanet.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P0, nofilter: true}
+  - {name: 央视新闻-gnews, url: "https://news.google.com/rss/search?q=site:cctv.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",     side: A, tier: P0, nofilter: true}
+  - {name: 证券时报-gnews, url: "https://news.google.com/rss/search?q=site:stcn.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: A, tier: P1, nofilter: true}
+  - {name: 上海证券报-gnews, url: "https://news.google.com/rss/search?q=site:cnstock.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P1, nofilter: true}
+
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
   - {name: HackerNews,       url: "https://news.ycombinator.com/rss",                              side: C, tier: P3}
   - {name: ChemistryWorld,   url: "https://news.google.com/rss/search?q=site:chemistryworld.com+when:7d&hl=en-US&gl=US&ceid=US:en",                            side: C, tier: P2, hours: 168, nofilter: true}
