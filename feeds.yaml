@@ -183,7 +183,7 @@ feeds:
   # --- 以下为 gnews 代理（境内站反爬/无 RSS，靠境外 runner 抓；本地被墙无法验证）---
   - {name: 新华网-gnews,   url: "https://news.google.com/rss/search?q=site:xinhuanet.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P0, nofilter: true}
   - {name: 央视新闻-gnews, url: "https://news.google.com/rss/search?q=site:cctv.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",     side: A, tier: P0, nofilter: true}
-  - {name: 证券时报-gnews, url: "https://news.google.com/rss/search?q=site:stcn.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: A, tier: P1, nofilter: true}
+  - {name: 证券时报-gnews, url: "https://news.google.com/rss/search?q=site:stcn.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: A, tier: P1, nofilter: true, enabled: false, note: "2026-12-10 实测 gnews site:stcn.com got=0，索引缺失；待换 keyword query 或找替代源（保留行不复检不删）"}
   - {name: 上海证券报-gnews, url: "https://news.google.com/rss/search?q=site:cnstock.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P1, nofilter: true}
 
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
