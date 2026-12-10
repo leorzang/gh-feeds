@@ -199,6 +199,19 @@ feeds:
   - {name: 每日经济新闻-gnews, url: "https://news.google.com/rss/search?q=%E6%AF%8F%E6%97%A5%E7%BB%8F%E6%B5%8E%E6%96%B0%E9%97%BB%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",   side: C, tier: P2, nofilter: true, enabled: false, note: "2026-12-10 两轮实测(site+keyword)均 got=0，gnews 无收录；保留行待复检，勿删"}
   - {name: 中新网-社会,     url: "https://www.chinanews.com.cn/rss/society.xml", side: A, tier: P1}
 
+
+  # --- 三轮扩展（2026-12-10·行业垂直+政策理论+财经快讯）---
+  - {name: 集微网-gnews, url: "https://news.google.com/rss/search?q=site%3Ajiweinet.com%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P1, nofilter: true}
+  - {name: 半导体行业观察-gnews, url: "https://news.google.com/rss/search?q=site%3Adramx.com%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true}
+  - {name: 北极星电力-gnews, url: "https://news.google.com/rss/search?q=site%3Abjx.com.cn%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P1, nofilter: true}
+  - {name: 高工锂电-gnews, url: "https://news.google.com/rss/search?q=site%3Agg-lb.com%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true}
+  - {name: 中国信通院-gnews, url: "https://news.google.com/rss/search?q=site%3Acaict.ac.cn%20when%3A7d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P0, nofilter: true}
+  - {name: 中金研究-gnews, url: "https://news.google.com/rss/search?q=site%3Aresearch.cicc.com%20when%3A7d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P1, nofilter: true}
+  - {name: 求是网-gnews, url: "https://news.google.com/rss/search?q=site%3Aqstheory.cn%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: A, tier: P0, nofilter: true}
+  - {name: 华尔街见闻-gnews, url: "https://news.google.com/rss/search?q=site%3Awallstreetcn.com%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P1, nofilter: true}
+  - {name: 巴伦周刊中文-gnews, url: "https://news.google.com/rss/search?q=site%3Abarronschina.com.cn%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P2, nofilter: true}
+  - {name: 路透中文-gnews, url: "https://news.google.com/rss/search?q=site%3Acn.reuters.com%20when%3A2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: C, tier: P1, nofilter: true}
+
   # ===== 科技/科学期刊：境内不可达或已废弃 → 境外 runner 解锁 =====
   - {name: HackerNews,       url: "https://news.ycombinator.com/rss",                              side: C, tier: P3}
   - {name: ChemistryWorld,   url: "https://news.google.com/rss/search?q=site:chemistryworld.com+when:7d&hl=en-US&gl=US&ceid=US:en",                            side: C, tier: P2, hours: 168, nofilter: true}
