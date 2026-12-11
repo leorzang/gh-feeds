@@ -161,7 +161,8 @@ def main():
     ap.add_argument("--out", default=os.path.join(HERE, "out", "feeds.json"))
     ap.add_argument("--all", action="store_true", help="不过滤关键词")
     ap.add_argument("--hours", type=int, default=96)
-    ap.add_argument("--per-feed", type=int, default=20)
+    ap.add_argument("--per-feed", type=int, default=20,
+                    help="每源上限；feeds.yaml 里单源可用 max: N 覆盖（2026-12-11）")
     ap.add_argument("--retry-disabled", action="store_true", help="复检模式：也抓 enabled:false 的源，输出 out/retry_disabled.json")
     a = ap.parse_args()
 
@@ -186,8 +187,9 @@ def main():
             stats.append({"source": f["name"], "ok": False, "err": str(e)[:80], "got": 0, "kept": 0})
             continue
         kept = 0
+        cap = int(f.get("max", a.per_feed))   # 2026-12-11 单源配额（防俄卫星等高产源霸榜）
         for it in parsed:
-            if kept >= a.per_feed:
+            if kept >= cap:
                 break
             ts = parse_time(it["pub"])
             # nofilter: 低量/权威源(更新慢)不做时间过滤，避免旧文被误杀（FT中文等RSS日期旧）

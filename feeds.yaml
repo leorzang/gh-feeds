@@ -3,7 +3,7 @@
 feeds:
   # ===== 已在境内可直连（保底）=====
   - {name: TASS英文,        url: "https://tass.com/rss/v2.xml",                                    side: B, tier: P1}
-  - {name: 俄卫星中文,      url: "https://sputniknews.cn/export/rss2/archive/index.xml",           side: B, tier: P1}
+  - {name: 俄卫星中文,      url: "https://sputniknews.cn/export/rss2/archive/index.xml",           side: B, tier: P3, max: 6, note: "2026-12-11 单源配额6条/轮：中文证据里俄系占比10%→目标≤5%"}
   - {name: Haaretz,         url: "https://www.haaretz.com/srv/haaretz-latest-headlines",           side: B, tier: P3}
   - {name: JerusalemPost,   url: "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",               side: B, tier: P3}
   - {name: DefenseNews,     url: "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", side: B, tier: P2}
@@ -271,7 +271,6 @@ feeds:
   - {name: 中时新闻网,   url: "https://news.google.com/rss/search?q=site:chinatimes.com+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",   side: B, tier: P2, nofilter: true}
   - {name: 工商时报,     url: "https://news.google.com/rss/search?q=site:ctee.com.tw+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",      side: B, tier: P2, nofilter: true}
   - {name: 经济日报台,   url: "https://news.google.com/rss/search?q=site:money.udn.com+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",    side: B, tier: P2, nofilter: true}
-  - {name: 大公报,       url: "https://news.google.com/rss/search?q=site:takungpao.com.hk+when:3d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",   side: C, tier: P2, nofilter: true}
   - {name: 文汇报,       url: "https://news.google.com/rss/search?q=site:wenweipo.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",    side: C, tier: P2, nofilter: true}
   - {name: 星岛日报,     url: "https://news.google.com/rss/search?q=site:stheadline.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",  side: B, tier: P3, nofilter: true}
   - {name: 8world,       url: "https://news.google.com/rss/search?q=site:8world.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",      side: C, tier: P2, nofilter: true}
