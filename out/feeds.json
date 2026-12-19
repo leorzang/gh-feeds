@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T00:41:46.015932+00:00",
+ "generated_at": "2026-12-19T00:45:34.767969+00:00",
  "feeds": 231,
- "items": 2865,
+ "items": 2847,
  "stats": [
   {
    "source": "TASS英文",
@@ -140,7 +140,7 @@
    "source": "Bloomberg-FX",
    "ok": true,
    "err": "",
-   "got": 56,
+   "got": 55,
    "kept": 15
   },
   {
@@ -175,7 +175,7 @@
    "source": "ORNL-News",
    "ok": true,
    "err": "",
-   "got": 44,
+   "got": 45,
    "kept": 0
   },
   {
@@ -189,7 +189,7 @@
    "source": "RIKEN",
    "ok": true,
    "err": "",
-   "got": 20,
+   "got": 21,
    "kept": 5
   },
   {
@@ -301,21 +301,21 @@
    "source": "IMF",
    "ok": true,
    "err": "",
-   "got": 96,
+   "got": 98,
    "kept": 20
   },
   {
    "source": "BIS",
    "ok": true,
    "err": "",
-   "got": 50,
+   "got": 49,
    "kept": 20
   },
   {
    "source": "IEA",
    "ok": true,
    "err": "",
-   "got": 57,
+   "got": 58,
    "kept": 20
   },
   {
@@ -336,8 +336,8 @@
    "source": "Customs",
    "ok": true,
    "err": "",
-   "got": 2,
-   "kept": 2
+   "got": 3,
+   "kept": 3
   },
   {
    "source": "财政部-财政新闻",
@@ -441,7 +441,7 @@
    "source": "RUSI",
    "ok": true,
    "err": "",
-   "got": 39,
+   "got": 43,
    "kept": 20
   },
   {
@@ -497,9 +497,10 @@
   {
    "source": "Nasdaq",
    "ok": false,
-   "err": "The read operation timed out",
+   "skipped": true,
    "got": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "2026-12-19 连续17次读取超时（沙箱直测亦超时），改用CNBC-Markets/MarketWatch/YahooFinance覆盖；保留行待复检"
   },
   {
    "source": "Benzinga",
@@ -554,8 +555,8 @@
    "source": "UNCTAD",
    "ok": true,
    "err": "",
-   "got": 17,
-   "kept": 17
+   "got": 16,
+   "kept": 16
   },
   {
    "source": "FAO",
@@ -611,7 +612,7 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 16
+   "kept": 17
   },
   {
    "source": "Reuters-World",
@@ -678,10 +679,11 @@
   },
   {
    "source": "联合早报-财经",
-   "ok": true,
-   "err": "",
+   "ok": false,
+   "skipped": true,
    "got": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "2026-12-19 连续3轮零产出，gnews财经query低产；联合早报-中国正常，保留行待复检"
   },
   {
    "source": "StraitsTimes-Biz",
@@ -988,14 +990,14 @@
    "source": "华尔街日报中文",
    "ok": true,
    "err": "",
-   "got": 61,
+   "got": 59,
    "kept": 13
   },
   {
    "source": "美国之音中文",
    "ok": true,
    "err": "",
-   "got": 5,
+   "got": 8,
    "kept": 0
   },
   {
@@ -1017,7 +1019,7 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "澎湃新闻",
@@ -1131,7 +1133,7 @@
    "source": "环球网-gnews",
    "ok": true,
    "err": "",
-   "got": 33,
+   "got": 36,
    "kept": 3
   },
   {
@@ -1286,13 +1288,13 @@
    "ok": true,
    "err": "",
    "got": 100,
-   "kept": 20
+   "kept": 19
   },
   {
    "source": "CEN-ACS",
    "ok": true,
    "err": "",
-   "got": 91,
+   "got": 92,
    "kept": 5
   },
   {
@@ -1334,7 +1336,7 @@
    "source": "Fastmarkets",
    "ok": true,
    "err": "",
-   "got": 98,
+   "got": 99,
    "kept": 20
   },
   {
@@ -1426,7 +1428,7 @@
    "source": "日经中文",
    "ok": true,
    "err": "",
-   "got": 66,
+   "got": 65,
    "kept": 20
   },
   {
@@ -1488,15 +1490,15 @@
   },
   {
    "source": "钛媒体",
-   "ok": true,
-   "err": "",
-   "got": 17,
-   "kept": 17
+   "ok": false,
+   "err": "The read operation timed out",
+   "got": 0,
+   "kept": 0
   },
   {
    "source": "经济观察网",
-   "ok": true,
-   "err": "",
+   "ok": false,
+   "err": "<urlopen error [Errno -2] Name or service not known>",
    "got": 0,
    "kept": 0
   },
@@ -4598,10 +4600,10 @@
    "source": "CMU-News",
    "side": "C",
    "tier": "P3",
-   "title": "LDS SHORT CUSTOM TARTAN - Carnegie Mellon University",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORU1ybGUzZ0hxbWNieE8yNVRyQzNTOFhzOU1aUVdMbF9uSUhRZC1lWmstZmJjMU1QTE0yejUta0J2blA2VFlPX29VUE5MSy1fR2hSM1llTmNUczR5NWdlTkpjNXNXNXpfSUUwNVdSemV1OVZyd0t1S3F4QmJQOHZRTTZxN3VlaUxXNjNvcGZHdEJnRU4xLW56QnJfY2ZVbnVHNHRQbWJIUXF1aE53S1JqVC0yUGRVU2FqZHFqc2dNbGZLQjJ3MkRadWY4bzFaYnFDUm1v?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxORU1ybGUzZ0hxbWNieE8yNVRyQzNTOFhzOU1aUVdMbF9uSUhRZC1lWmstZmJjMU1QTE0yejUta0J2blA2VFlPX29VUE5MSy1fR2hSM1llTmNUczR5NWdlTkpjNXNXNXpfSUUwNVdSemV1OVZyd0t1S3F4QmJQOHZRTTZxN3VlaUxXNjNvcGZHdEJnRU4xLW56QnJfY2ZVbnVHNHRQbWJIUXF1aE53S1JqVC0yUGRVU2FqZHFqc2dNbGZLQjJ3MkRadWY4bzFaYnFDUm1v?oc=5\" target=\"_blank\">LDS SHORT CUSTOM TARTAN</a>&nbsp;&nbsp;<fon",
-   "published": "2026-12-18T22:26:52+00:00"
+   "title": "New Book Proposes Framework to Build Ethical Optimization Models That Balance Efficiency With Fairness - Heinz College of Information Systems and Public Policy",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWk5ZOV9GRkZCQ1BUMjFOMFpnMGF5a0JHbTEzeGM3a1JISnZEMDM3S09uOWxvVFhfT01SbktrX3huNmdrcGkyMUdIX0ZfR2l6cXRqV2UySk1ET2ZmYnpWOE1oSnpvTEJjUE5WY2YtM0dmYUVLLXJvQV82SGZTSVI5c2daN0FaM1hYSTdHRjUycVJzblVIX3FXcTZsbXhaSTM0UEgxMkIwS1g2YWpuLTlSS2oyazlpNnBWWUVhbDBVUnZGRmJYWUZHeFpOU1EtdXRQa2hKcFJMT014TFNQZy0wVVdR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWk5ZOV9GRkZCQ1BUMjFOMFpnMGF5a0JHbTEzeGM3a1JISnZEMDM3S09uOWxvVFhfT01SbktrX3huNmdrcGkyMUdIX0ZfR2l6cXRqV2UySk1ET2ZmYnpWOE1oSnpvTEJjUE5WY2YtM0dmYUVLLXJvQV82SGZTSVI5c2daN0FaM1hYSTdHRjUycVJzblVIX3FXcTZsbXhaSTM0UEgxMkIwS1g2YWpuLTlSS2oyazlpNnBWWUVhbDBVUnZGRmJYWUZHeFpOU1EtdXRQa2hKcFJMT014TFNQZy0wVVdR?oc=5\" target=\"_blank\">New Book Proposes Frame",
+   "published": "2026-12-17T22:54:42+00:00"
   },
   {
    "source": "THE",
@@ -5219,19 +5221,19 @@
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
-   "title": "Why Russia’s ‘irregular war’ may be escalating – and how to stop it - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2Y0d3ZGLXNSMG8yWklkaHZfOVFwbU1McDNEZGxnMEw3QlEtRXpvWHQxOVhWNFVuUnJtTngzRk9nY2hMbVBrdXg0LTNJSXNON1JuZkZhbkU4MjZnM19sTjNwWmFYYkNWbGR5aFlVTEVKbGZfLWtaOUY5WndQVENYVy1WSHI1czdKQ1NGSGNhZm1QMExkUWI0a0ZiS2dGQWJ2MS1BT3pubTN0Z1VtdDZqLThZSkt5OGZoZjdzNS1qalRTcDQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2Y0d3ZGLXNSMG8yWklkaHZfOVFwbU1McDNEZGxnMEw3QlEtRXpvWHQxOVhWNFVuUnJtTngzRk9nY2hMbVBrdXg0LTNJSXNON1JuZkZhbkU4MjZnM19sTjNwWmFYYkNWbGR5aFlVTEVKbGZfLWtaOUY5WndQVENYVy1WSHI1czdKQ1NGSGNhZm1QMExkUWI0a0ZiS2dGQWJ2MS1BT3pubTN0Z1VtdDZqLThZSkt5OGZoZjdzNS1qalRTcDQ?oc=5\" target=\"_blank\">Why Russia’s ‘irregular war’ may be escalating – and how to stop",
-   "published": "2026-12-14T13:40:30+00:00"
+   "title": "Why India can’t afford to ignore its neighbours - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlMyU19UR2tXQ1dvcWM2TFVCaGdYbkJRMG02WVZCNU1kZ3dvVlFKOTJPOTR5MGF3NlUwYUV6LWN0ZWkwdlZrenRSRTZjc0haOW9IaWdDQi1hekJYaXlyMTVMUTVFUGlrV0ZDQUdORXg5aUJ6ZFVIb1haMFE1RDROR0JOaHJ2bWNSb3FUVXdKX2dHVnFDWHYxSjRrTGZ0RFBpa3FJUUNIRldKTFc5emc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlMyU19UR2tXQ1dvcWM2TFVCaGdYbkJRMG02WVZCNU1kZ3dvVlFKOTJPOTR5MGF3NlUwYUV6LWN0ZWkwdlZrenRSRTZjc0haOW9IaWdDQi1hekJYaXlyMTVMUTVFUGlrV0ZDQUdORXg5aUJ6ZFVIb1haMFE1RDROR0JOaHJ2bWNSb3FUVXdKX2dHVnFDWHYxSjRrTGZ0RFBpa3FJUUNIRldKTFc5emc?oc=5\" target=\"_blank\">Why India can’t afford to ignore its neighbours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham",
+   "published": "2026-12-14T13:28:28+00:00"
   },
   {
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
-   "title": "Why India can’t afford to ignore its neighbours - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlMyU19UR2tXQ1dvcWM2TFVCaGdYbkJRMG02WVZCNU1kZ3dvVlFKOTJPOTR5MGF3NlUwYUV6LWN0ZWkwdlZrenRSRTZjc0haOW9IaWdDQi1hekJYaXlyMTVMUTVFUGlrV0ZDQUdORXg5aUJ6ZFVIb1haMFE1RDROR0JOaHJ2bWNSb3FUVXdKX2dHVnFDWHYxSjRrTGZ0RFBpa3FJUUNIRldKTFc5emc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlMyU19UR2tXQ1dvcWM2TFVCaGdYbkJRMG02WVZCNU1kZ3dvVlFKOTJPOTR5MGF3NlUwYUV6LWN0ZWkwdlZrenRSRTZjc0haOW9IaWdDQi1hekJYaXlyMTVMUTVFUGlrV0ZDQUdORXg5aUJ6ZFVIb1haMFE1RDROR0JOaHJ2bWNSb3FUVXdKX2dHVnFDWHYxSjRrTGZ0RFBpa3FJUUNIRldKTFc5emc?oc=5\" target=\"_blank\">Why India can’t afford to ignore its neighbours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham",
-   "published": "2026-12-14T13:28:28+00:00"
+   "title": "Why Russia’s ‘irregular war’ may be escalating – and how to stop it - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2Y0d3ZGLXNSMG8yWklkaHZfOVFwbU1McDNEZGxnMEw3QlEtRXpvWHQxOVhWNFVuUnJtTngzRk9nY2hMbVBrdXg0LTNJSXNON1JuZkZhbkU4MjZnM19sTjNwWmFYYkNWbGR5aFlVTEVKbGZfLWtaOUY5WndQVENYVy1WSHI1czdKQ1NGSGNhZm1QMExkUWI0a0ZiS2dGQWJ2MS1BT3pubTN0Z1VtdDZqLThZSkt5OGZoZjdzNS1qalRTcDQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2Y0d3ZGLXNSMG8yWklkaHZfOVFwbU1McDNEZGxnMEw3QlEtRXpvWHQxOVhWNFVuUnJtTngzRk9nY2hMbVBrdXg0LTNJSXNON1JuZkZhbkU4MjZnM19sTjNwWmFYYkNWbGR5aFlVTEVKbGZfLWtaOUY5WndQVENYVy1WSHI1czdKQ1NGSGNhZm1QMExkUWI0a0ZiS2dGQWJ2MS1BT3pubTN0Z1VtdDZqLThZSkt5OGZoZjdzNS1qalRTcDQ?oc=5\" target=\"_blank\">Why Russia’s ‘irregular war’ may be escalating – and how to stop",
+   "published": "2026-12-14T13:40:30+00:00"
   },
   {
    "source": "ChathamHouse",
@@ -5264,19 +5266,19 @@
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
-   "title": "China’s 63 ways to throttle the global economy - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXE3M3Jzckh3Z21XRFJnaGxIanpSQzBSaE4xYk0yaFpyM0pQMXNneXlwbkVITUQzNEE1cEZGcElqMDhnT0dhcVZqZGlpbXVDS0NBVnR3ODNZZkstR3dReFp0OE03ektPVl9IcURmTUpBZ3ctQkdMUkF5VE5YdXgyMFU1T3U0OWNHcEl4Rm5uekJNczJsS2djYUU5RzB5eWtncmlhMnN0RQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXE3M3Jzckh3Z21XRFJnaGxIanpSQzBSaE4xYk0yaFpyM0pQMXNneXlwbkVITUQzNEE1cEZGcElqMDhnT0dhcVZqZGlpbXVDS0NBVnR3ODNZZkstR3dReFp0OE03ektPVl9IcURmTUpBZ3ctQkdMUkF5VE5YdXgyMFU1T3U0OWNHcEl4Rm5uekJNczJsS2djYUU5RzB5eWtncmlhMnN0RQ?oc=5\" target=\"_blank\">China’s 63 ways to throttle the global economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</fo",
-   "published": "2026-12-14T15:45:03+00:00"
+   "title": "Winter 2026: What lies ahead: The World in 2027 - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10aFhiWFpobFVrQWdUbmpOdF9DN0loNTd2VVliRllXTXM1a1g1bXhYSnFTcHF6QjlEZUc0aEt2YlZQWFRuR2dRMVdrY2FkZHREWDdhMldKajJKZFdsWDI5SG5Nd0lqU094RTRMaTVJTE5uNTQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE10aFhiWFpobFVrQWdUbmpOdF9DN0loNTd2VVliRllXTXM1a1g1bXhYSnFTcHF6QjlEZUc0aEt2YlZQWFRuR2dRMVdrY2FkZHREWDdhMldKajJKZFdsWDI5SG5Nd0lqU094RTRMaTVJTE5uNTQ?oc=5\" target=\"_blank\">Winter 2026: What lies ahead: The World in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
+   "published": "2026-12-14T12:00:00+00:00"
   },
   {
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
-   "title": "Winter 2026: What lies ahead: The World in 2027 - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10aFhiWFpobFVrQWdUbmpOdF9DN0loNTd2VVliRllXTXM1a1g1bXhYSnFTcHF6QjlEZUc0aEt2YlZQWFRuR2dRMVdrY2FkZHREWDdhMldKajJKZFdsWDI5SG5Nd0lqU094RTRMaTVJTE5uNTQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE10aFhiWFpobFVrQWdUbmpOdF9DN0loNTd2VVliRllXTXM1a1g1bXhYSnFTcHF6QjlEZUc0aEt2YlZQWFRuR2dRMVdrY2FkZHREWDdhMldKajJKZFdsWDI5SG5Nd0lqU094RTRMaTVJTE5uNTQ?oc=5\" target=\"_blank\">Winter 2026: What lies ahead: The World in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
-   "published": "2026-12-14T12:00:00+00:00"
+   "title": "China’s 63 ways to throttle the global economy - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXE3M3Jzckh3Z21XRFJnaGxIanpSQzBSaE4xYk0yaFpyM0pQMXNneXlwbkVITUQzNEE1cEZGcElqMDhnT0dhcVZqZGlpbXVDS0NBVnR3ODNZZkstR3dReFp0OE03ektPVl9IcURmTUpBZ3ctQkdMUkF5VE5YdXgyMFU1T3U0OWNHcEl4Rm5uekJNczJsS2djYUU5RzB5eWtncmlhMnN0RQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXE3M3Jzckh3Z21XRFJnaGxIanpSQzBSaE4xYk0yaFpyM0pQMXNneXlwbkVITUQzNEE1cEZGcElqMDhnT0dhcVZqZGlpbXVDS0NBVnR3ODNZZkstR3dReFp0OE03ektPVl9IcURmTUpBZ3ctQkdMUkF5VE5YdXgyMFU1T3U0OWNHcEl4Rm5uekJNczJsS2djYUU5RzB5eWtncmlhMnN0RQ?oc=5\" target=\"_blank\">China’s 63 ways to throttle the global economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</fo",
+   "published": "2026-12-14T15:45:03+00:00"
   },
   {
    "source": "ChathamHouse",
@@ -5300,19 +5302,19 @@
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
-   "title": "Who gains from the ‘Donroe Doctrine’? China - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmJGdHVWVllUNmEtektRbjhTMWloN3ZtQnBneTJPWXZxbHc3NUJTZElnUTNaeXZfWWt6QTQxdzZycDVpekdJdjZBMmJhNFB4eGY4YjZpZ3BEVkwxTndaancya2NDZ1JkdHVtbDN0MHRfN1liaVZUbWpXclVDUE9fMFRXdVVBMzJBaHVSRkVTSy14SDBLSGdIYVpsUnh4UQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQdmJGdHVWVllUNmEtektRbjhTMWloN3ZtQnBneTJPWXZxbHc3NUJTZElnUTNaeXZfWWt6QTQxdzZycDVpekdJdjZBMmJhNFB4eGY4YjZpZ3BEVkwxTndaancya2NDZ1JkdHVtbDN0MHRfN1liaVZUbWpXclVDUE9fMFRXdVVBMzJBaHVSRkVTSy14SDBLSGdIYVpsUnh4UQ?oc=5\" target=\"_blank\">Who gains from the ‘Donroe Doctrine’? China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
-   "published": "2026-12-14T17:05:27+00:00"
+   "title": "Nigeria’s 2027 election will test AI’s impact on democracy - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0V2SlBJcTdrYmIyQnduNGJqM0dxZnEtQ1FQN3hTRVRlQVBpYkNseHF2aUxqRHg1ajFzV2swWk5qeXBjVGVWMzBNZjBWamNIdFkzcXpKSkI2a3M5TFV1R0FQWEd0djZwZkExWHNKQnNLX2lCcUZuamxWQWlRMEhiT1FmbkN6ZENHRVVvRlQzY3VWcVg3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0V2SlBJcTdrYmIyQnduNGJqM0dxZnEtQ1FQN3hTRVRlQVBpYkNseHF2aUxqRHg1ajFzV2swWk5qeXBjVGVWMzBNZjBWamNIdFkzcXpKSkI2a3M5TFV1R0FQWEd0djZwZkExWHNKQnNLX2lCcUZuamxWQWlRMEhiT1FmbkN6ZENHRVVvRlQzY3VWcVg3?oc=5\" target=\"_blank\">Nigeria’s 2027 election will test AI’s impact on democracy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
+   "published": "2026-12-14T10:08:52+00:00"
   },
   {
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
-   "title": "Nigeria’s 2027 election will test AI’s impact on democracy - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0V2SlBJcTdrYmIyQnduNGJqM0dxZnEtQ1FQN3hTRVRlQVBpYkNseHF2aUxqRHg1ajFzV2swWk5qeXBjVGVWMzBNZjBWamNIdFkzcXpKSkI2a3M5TFV1R0FQWEd0djZwZkExWHNKQnNLX2lCcUZuamxWQWlRMEhiT1FmbkN6ZENHRVVvRlQzY3VWcVg3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0V2SlBJcTdrYmIyQnduNGJqM0dxZnEtQ1FQN3hTRVRlQVBpYkNseHF2aUxqRHg1ajFzV2swWk5qeXBjVGVWMzBNZjBWamNIdFkzcXpKSkI2a3M5TFV1R0FQWEd0djZwZkExWHNKQnNLX2lCcUZuamxWQWlRMEhiT1FmbkN6ZENHRVVvRlQzY3VWcVg3?oc=5\" target=\"_blank\">Nigeria’s 2027 election will test AI’s impact on democracy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
-   "published": "2026-12-14T10:08:52+00:00"
+   "title": "Who gains from the ‘Donroe Doctrine’? China - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmJGdHVWVllUNmEtektRbjhTMWloN3ZtQnBneTJPWXZxbHc3NUJTZElnUTNaeXZfWWt6QTQxdzZycDVpekdJdjZBMmJhNFB4eGY4YjZpZ3BEVkwxTndaancya2NDZ1JkdHVtbDN0MHRfN1liaVZUbWpXclVDUE9fMFRXdVVBMzJBaHVSRkVTSy14SDBLSGdIYVpsUnh4UQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQdmJGdHVWVllUNmEtektRbjhTMWloN3ZtQnBneTJPWXZxbHc3NUJTZElnUTNaeXZfWWt6QTQxdzZycDVpekdJdjZBMmJhNFB4eGY4YjZpZ3BEVkwxTndaancya2NDZ1JkdHVtbDN0MHRfN1liaVZUbWpXclVDUE9fMFRXdVVBMzJBaHVSRkVTSy14SDBLSGdIYVpsUnh4UQ?oc=5\" target=\"_blank\">Who gains from the ‘Donroe Doctrine’? China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
+   "published": "2026-12-14T17:05:27+00:00"
   },
   {
    "source": "ChathamHouse",
@@ -5363,6 +5365,15 @@
    "source": "ChathamHouse",
    "side": "C",
    "tier": "P2",
+   "title": "How can the Middle East turn trade routes into regional cooperation? - Chatham House",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDNLUnlXSXRuR1RtaEVwZzFrb2dwbFhsbERKYU42MEg3S0txeDNYNnNpMEVGOUZqZmtjSTFDcy1zSVo5amtGRzV5Qjd6UWpDYnc4ZFpkSjJpdTlYVUxOS0xSU1NmS3FQNS1aZ21ib0YyQTBFUmFRaGNEQTc2ajdhdWM5VWtHVmNPNERfVUFTUkZTNHZfUE90WGNhcG5sWExpQWZ6UHhuOUE0amZ0UkZRRmluQQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDNLUnlXSXRuR1RtaEVwZzFrb2dwbFhsbERKYU42MEg3S0txeDNYNnNpMEVGOUZqZmtjSTFDcy1zSVo5amtGRzV5Qjd6UWpDYnc4ZFpkSjJpdTlYVUxOS0xSU1NmS3FQNS1aZ21ib0YyQTBFUmFRaGNEQTc2ajdhdWM5VWtHVmNPNERfVUFTUkZTNHZfUE90WGNhcG5sWExpQWZ6UHhuOUE0amZ0UkZRRmluQQ?oc=5\" target=\"_blank\">How can the Middle East turn trade routes into regional cooperation?</a>&nbsp;&nbsp;<",
+   "published": "2026-12-16T06:36:48+00:00"
+  },
+  {
+   "source": "ChathamHouse",
+   "side": "C",
+   "tier": "P2",
    "title": "Is Baghdad redefining Iraq’s balance of power? - Chatham House",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUVOZHpFUmlKUUJxRVhOd3dDbVY1aUVpamwyLTZsNmVwTXQ5Z1hDbENlWnBWYlJkSlF4ZTdqYWpJZnFqRXU1ZFBDOGQ3SlhkRWhmRndud3dOR0RXRTI1TVdobXZnczBCYzQ1UDNYQU1jbTRzVXJnSEtSMVpRMHdaSWtybDdZdEcxRW1xOV94MnlIaTl6MTlDRw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUVOZHpFUmlKUUJxRVhOd3dDbVY1aUVpamwyLTZsNmVwTXQ5Z1hDbENlWnBWYlJkSlF4ZTdqYWpJZnFqRXU1ZFBDOGQ3SlhkRWhmRndud3dOR0RXRTI1TVdobXZnczBCYzQ1UDNYQU1jbTRzVXJnSEtSMVpRMHdaSWtybDdZdEcxRW1xOV94MnlIaTl6MTlDRw?oc=5\" target=\"_blank\">Is Baghdad redefining Iraq’s balance of power?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chatham House</font>",
@@ -5376,15 +5387,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRklxdDZNYnpuZS0tME1QNjhVN19FQ2xxQ0hpRHdzaEluZTRhd1pEakxvR1EwZ3Joa0VUN0hRSFdrMGJIenNPd3NpelNkaU1pdHd1UlBXVE5SbU9rX0loemM2VUtNdGtaazZ1cnh6ZWJpQU5ZYllFSF91MXZqUWgyNWMxZUQwTlpDQUdqNXZDX0F2NHhOa1M0QlVEMUhFUnlILUF1ZTg3NWxIUWljcUxQbFVERVkyMWk0MmRHNXU3VDNqZw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRklxdDZNYnpuZS0tME1QNjhVN19FQ2xxQ0hpRHdzaEluZTRhd1pEakxvR1EwZ3Joa0VUN0hRSFdrMGJIenNPd3NpelNkaU1pdHd1UlBXVE5SbU9rX0loemM2VUtNdGtaazZ1cnh6ZWJpQU5ZYllFSF91MXZqUWgyNWMxZUQwTlpDQUdqNXZDX0F2NHhOa1M0QlVEMUhFUnlILUF1ZTg3NWxIUWljcUxQbFVERVkyMWk0MmRHNXU3VDNqZw?oc=5\" target=\"_blank\">Book reviews: Logic behind Tehran’s nuclear drive and the decade ",
    "published": "2026-12-14T12:00:34+00:00"
-  },
-  {
-   "source": "ChathamHouse",
-   "side": "C",
-   "tier": "P2",
-   "title": "How can the Middle East turn trade routes into regional cooperation? - Chatham House",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDNLUnlXSXRuR1RtaEVwZzFrb2dwbFhsbERKYU42MEg3S0txeDNYNnNpMEVGOUZqZmtjSTFDcy1zSVo5amtGRzV5Qjd6UWpDYnc4ZFpkSjJpdTlYVUxOS0xSU1NmS3FQNS1aZ21ib0YyQTBFUmFRaGNEQTc2ajdhdWM5VWtHVmNPNERfVUFTUkZTNHZfUE90WGNhcG5sWExpQWZ6UHhuOUE0amZ0UkZRRmluQQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDNLUnlXSXRuR1RtaEVwZzFrb2dwbFhsbERKYU42MEg3S0txeDNYNnNpMEVGOUZqZmtjSTFDcy1zSVo5amtGRzV5Qjd6UWpDYnc4ZFpkSjJpdTlYVUxOS0xSU1NmS3FQNS1aZ21ib0YyQTBFUmFRaGNEQTc2ajdhdWM5VWtHVmNPNERfVUFTUkZTNHZfUE90WGNhcG5sWExpQWZ6UHhuOUE0amZ0UkZRRmluQQ?oc=5\" target=\"_blank\">How can the Middle East turn trade routes into regional cooperation?</a>&nbsp;&nbsp;<",
-   "published": "2026-12-16T06:36:48+00:00"
   },
   {
    "source": "ChathamHouse",
@@ -6767,6 +6769,15 @@
    "source": "PBOC",
    "side": "C",
    "tier": "P0",
+   "title": "China's yuan heads for 11th straight day of losses despite PBOC signal - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSG5jVk9rb0tLOUtHbGpQX3JkM051NVJvQ2pPbUMyRDZlM3RXZmdFamh1TjZNbmRqeVVPb0lKN1AxTjRFQ0FhczFxcDZ3bzVnUWNhZWJxdmJQdWwyZUVUaExxY3dLeUdEcEJMNkVCa053bU5qeHl5NDRHV3ZtYnVrS1dwTDVlVFVaZ0lnT1BMR3FXMDZrTEdZbmM3dTZZeWxJc2ZJZUxNMlVmSWJ5WGFpWDNoVmtMU3MwN182X0twWEkwZW1YOHowQmhtMVpCRVZLSWNSNHdIRQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSG5jVk9rb0tLOUtHbGpQX3JkM051NVJvQ2pPbUMyRDZlM3RXZmdFamh1TjZNbmRqeVVPb0lKN1AxTjRFQ0FhczFxcDZ3bzVnUWNhZWJxdmJQdWwyZUVUaExxY3dLeUdEcEJMNkVCa053bU5qeHl5NDRHV3ZtYnVrS1dwTDVlVFVaZ0lnT1BMR3FXMDZrTEdZbmM3dTZZeWxJc2ZJZUxNMlVmSWJ5WGFpWDNoVmtMU3MwN182X0twWEkwZW1YOHowQmhtMVpCRVZLSWNSNHdIRQ?oc=5\" target=\"_blank\">China's yuan heads for 11th straight ",
+   "published": "2026-12-17T03:45:00+00:00"
+  },
+  {
+   "source": "PBOC",
+   "side": "C",
+   "tier": "P0",
    "title": "PBOC Nudges Yuan Fix Stronger Ahead of Trading Session - TradingPedia",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVlSMHBSbUJJUUdGRVdha3h6OWt0anFENVZfRGpfZng3UlNKS0QzbTVJa2o3TjNCZ0VjWFh2Um1mRjhDcm85NlFoOEg5al9rdmdQM2g1YThrMU9xckowQU0zR3pyZWQyc2hkcVUwQmxrd2FvbFBaRG1GUi1TNFdWNEZ0RWdLcFJ0SEF0cmV1MnU1N1k5TDBVWGo1cw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVlSMHBSbUJJUUdGRVdha3h6OWt0anFENVZfRGpfZng3UlNKS0QzbTVJa2o3TjNCZ0VjWFh2Um1mRjhDcm85NlFoOEg5al9rdmdQM2g1YThrMU9xckowQU0zR3pyZWQyc2hkcVUwQmxrd2FvbFBaRG1GUi1TNFdWNEZ0RWdLcFJ0SEF0cmV1MnU1N1k5TDBVWGo1cw?oc=5\" target=\"_blank\">PBOC Nudges Yuan Fix Stronger Ahead of Trading Session</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingPedia</font>",
@@ -6785,15 +6796,6 @@
    "source": "PBOC",
    "side": "C",
    "tier": "P0",
-   "title": "China's yuan heads for 11th straight day of losses despite PBOC signal - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSG5jVk9rb0tLOUtHbGpQX3JkM051NVJvQ2pPbUMyRDZlM3RXZmdFamh1TjZNbmRqeVVPb0lKN1AxTjRFQ0FhczFxcDZ3bzVnUWNhZWJxdmJQdWwyZUVUaExxY3dLeUdEcEJMNkVCa053bU5qeHl5NDRHV3ZtYnVrS1dwTDVlVFVaZ0lnT1BMR3FXMDZrTEdZbmM3dTZZeWxJc2ZJZUxNMlVmSWJ5WGFpWDNoVmtMU3MwN182X0twWEkwZW1YOHowQmhtMVpCRVZLSWNSNHdIRQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSG5jVk9rb0tLOUtHbGpQX3JkM051NVJvQ2pPbUMyRDZlM3RXZmdFamh1TjZNbmRqeVVPb0lKN1AxTjRFQ0FhczFxcDZ3bzVnUWNhZWJxdmJQdWwyZUVUaExxY3dLeUdEcEJMNkVCa053bU5qeHl5NDRHV3ZtYnVrS1dwTDVlVFVaZ0lnT1BMR3FXMDZrTEdZbmM3dTZZeWxJc2ZJZUxNMlVmSWJ5WGFpWDNoVmtMU3MwN182X0twWEkwZW1YOHowQmhtMVpCRVZLSWNSNHdIRQ?oc=5\" target=\"_blank\">China's yuan heads for 11th straight ",
-   "published": "2026-12-17T03:45:00+00:00"
-  },
-  {
-   "source": "PBOC",
-   "side": "C",
-   "tier": "P0",
    "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5\" target=\"_blank\">Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally</a>&nbsp;&nbsp;<font",
@@ -6803,19 +6805,19 @@
    "source": "PBOC",
    "side": "C",
    "tier": "P0",
-   "title": "PBOC sets USD/ CNY central rate at 6.7066 (vs. estimate at 6.6933) - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTFLekZFSnY5Rk4tc3RDT0ZQRHZ6bElGSm1tRkNvemM1UzkzRV8yNklRMjVFS09peHVpc3Y3LU1fLUY5TW15R0swR0sydU1HWmpTOVppSnQ1TWNoMHAxRXdyNTJVM05OcUkyakI4enJJdXFwRFBWUTFMajVWblB6M2FOWTRBR3VHZHpkak9aeHVMT1ZZZ3h1RDhYdUVvZkVxZTgzYjNIa2t0YmNIMElYbThGcDkzX25FaU1NSjlhVQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTFLekZFSnY5Rk4tc3RDT0ZQRHZ6bElGSm1tRkNvemM1UzkzRV8yNklRMjVFS09peHVpc3Y3LU1fLUY5TW15R0swR0sydU1HWmpTOVppSnQ1TWNoMHAxRXdyNTJVM05OcUkyakI4enJJdXFwRFBWUTFMajVWblB6M2FOWTRBR3VHZHpkak9aeHVMT1ZZZ3h1RDhYdUVvZkVxZTgzYjNIa2t0YmNIMElYbThGcDkzX25FaU1NSjlhVQ?oc=5\" target=\"_blank\">PBOC sets USD/ CNY central rate at 6.7066 (vs. estimate at 6.6933)</a",
-   "published": "2026-12-15T01:16:00+00:00"
+   "title": "UBS: PBOC Reiterates Moderately Loose Monetary Policy; Ministry of Finance Says Support to Be Stepped Up - AAstocks",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkJ1VF9uWEJoZ1JhVWJFeDhENUxKcV9wLTRRMUVFclJCUy14VDVkT0JSZTlVZk1rTHVYZUJ3N2FtQ010ZHhLSTZ6eGtrSlUyVG1hWS1kVERFbzhtbEpXX2FsakRFM3BlaFUtbVZZZ1BFY19uTU9pcUpDVFUwU1dFRWQxeEJjc3FGS3BjWllnT212ZXlpZmc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkJ1VF9uWEJoZ1JhVWJFeDhENUxKcV9wLTRRMUVFclJCUy14VDVkT0JSZTlVZk1rTHVYZUJ3N2FtQ010ZHhLSTZ6eGtrSlUyVG1hWS1kVERFbzhtbEpXX2FsakRFM3BlaFUtbVZZZ1BFY19uTU9pcUpDVFUwU1dFRWQxeEJjc3FGS3BjWllnT212ZXlpZmc?oc=5\" target=\"_blank\">UBS: PBOC Reiterates Moderately Loose Monetary Policy; Ministry of Finance Says Support to Be Stepped Up</a>&nbsp;&nbsp;<fon",
+   "published": "2026-12-14T08:38:00+00:00"
   },
   {
    "source": "PBOC",
    "side": "C",
    "tier": "P0",
-   "title": "UBS: PBOC Reiterates Moderately Loose Monetary Policy; Ministry of Finance Says Support to Be Stepped Up - AAstocks",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMThySlNCTExFN2djWEc2Z2NDV0JmMTdYc05uX2FmcFJGeXdpNlF0ZzR2aG8tZVcxaUhRUTlEbzlQS1IwU3AyX0R1NUxud29pamFzS0RzQ3BrVU1TdDh4Xy1tR19jUElaVkJBTmtRTGxZdnBIaUpCU1pMRG5UWTBEaVlsR2tkeE5UREJOM2o1bktSVEVfeFE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOMThySlNCTExFN2djWEc2Z2NDV0JmMTdYc05uX2FmcFJGeXdpNlF0ZzR2aG8tZVcxaUhRUTlEbzlQS1IwU3AyX0R1NUxud29pamFzS0RzQ3BrVU1TdDh4Xy1tR19jUElaVkJBTmtRTGxZdnBIaUpCU1pMRG5UWTBEaVlsR2tkeE5UREJOM2o1bktSVEVfeFE?oc=5\" target=\"_blank\">UBS: PBOC Reiterates Moderately Loose Monetary Policy; Ministry of Finance Says Support to Be Stepped Up</a>&nbsp;&nbsp;<fon",
-   "published": "2026-12-14T08:38:00+00:00"
+   "title": "PBOC sets USD/ CNY central rate at 6.7066 (vs. estimate at 6.6933) - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTFLekZFSnY5Rk4tc3RDT0ZQRHZ6bElGSm1tRkNvemM1UzkzRV8yNklRMjVFS09peHVpc3Y3LU1fLUY5TW15R0swR0sydU1HWmpTOVppSnQ1TWNoMHAxRXdyNTJVM05OcUkyakI4enJJdXFwRFBWUTFMajVWblB6M2FOWTRBR3VHZHpkak9aeHVMT1ZZZ3h1RDhYdUVvZkVxZTgzYjNIa2t0YmNIMElYbThGcDkzX25FaU1NSjlhVQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTFLekZFSnY5Rk4tc3RDT0ZQRHZ6bElGSm1tRkNvemM1UzkzRV8yNklRMjVFS09peHVpc3Y3LU1fLUY5TW15R0swR0sydU1HWmpTOVppSnQ1TWNoMHAxRXdyNTJVM05OcUkyakI4enJJdXFwRFBWUTFMajVWblB6M2FOWTRBR3VHZHpkak9aeHVMT1ZZZ3h1RDhYdUVvZkVxZTgzYjNIa2t0YmNIMElYbThGcDkzX25FaU1NSjlhVQ?oc=5\" target=\"_blank\">PBOC sets USD/ CNY central rate at 6.7066 (vs. estimate at 6.6933)</a",
+   "published": "2026-12-15T01:16:00+00:00"
   },
   {
    "source": "PBOC",
@@ -6852,6 +6854,15 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04cC04NTBZLXlMc0RHM082S0JZQWRuZmJqQzJKYm9PY2NIdmkxaHd2Y09PSUZVdUczOTBPSVdneXc0LWdJMGdEVDR0bWR1QXBlRll2RzI3S1dublE2RnlLdWEwRE51MmE3VkwtQTdKVWJGQkhfRWc?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE04cC04NTBZLXlMc0RHM082S0JZQWRuZmJqQzJKYm9PY2NIdmkxaHd2Y09PSUZVdUczOTBPSVdneXc0LWdJMGdEVDR0bWR1QXBlRll2RzI3S1dublE2RnlLdWEwRE51MmE3VkwtQTdKVWJGQkhfRWc?oc=5\" target=\"_blank\">China's Export Boom Won't Last, Economists Say 2027 Growth Must Shift to Domestic Demand and AI Applications</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
    "published": "2026-12-12T14:05:00+00:00"
+  },
+  {
+   "source": "Customs",
+   "side": "C",
+   "tier": "P0",
+   "title": "Indonesia Outlines 3 Commitments to China on Fresh Durian Exports - RRI.co.id",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVUtaS13NndXd25wMDFwaDM0MDJtWFpyQzdwZW53QWJMMXViQjAzVjhldjFfQUFFeXhkbDdFOUMyYWgxNnJIa3RnX2w2WG1Wd3c4eVZNU0FFZDk3d2VLRTlnb0Jxak5xMnRGcGpIenc2dDhyWEU0c0dUMDR4ZS1HdWk0NEZCMGkxMkJOQmtNYzFmeGpuT2Vzd0xMMkJZY0w0S0xkQlNn?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVUtaS13NndXd25wMDFwaDM0MDJtWFpyQzdwZW53QWJMMXViQjAzVjhldjFfQUFFeXhkbDdFOUMyYWgxNnJIa3RnX2w2WG1Wd3c4eVZNU0FFZDk3d2VLRTlnb0Jxak5xMnRGcGpIenc2dDhyWEU0c0dUMDR4ZS1HdWk0NEZCMGkxMkJOQmtNYzFmeGpuT2Vzd0xMMkJZY0w0S0xkQlNn?oc=5\" target=\"_blank\">Indonesia Outlines 3 Commitments to China on Fresh Durian Exports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
+   "published": "2026-12-15T06:05:32+00:00"
   },
   {
    "source": "财政部-财政新闻",
@@ -8810,6 +8821,15 @@
    "source": "USNINews",
    "side": "C",
    "tier": "P1",
+   "title": "‘Fulfill the Demands of Our Country’: Fleet Forces CO on the Navy Op Tempo - USNI News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzeEE0enRWa3FJODhVWDA0bl9oRVZmTWsxSDI5Si1LamxfckxPRElGaWs5eWExQ2tTbUxpRnYydUdDQURjcm9raWtnOGdiOXA1VFF6RWFkNWc4MHU3SEdNYzVEalowSzktMW8xT2ZfVmM2V2JXYmc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBzeEE0enRWa3FJODhVWDA0bl9oRVZmTWsxSDI5Si1LamxfckxPRElGaWs5eWExQ2tTbUxpRnYydUdDQURjcm9raWtnOGdiOXA1VFF6RWFkNWc4MHU3SEdNYzVEalowSzktMW8xT2ZfVmM2V2JXYmc?oc=5\" target=\"_blank\">‘Fulfill the Demands of Our Country’: Fleet Forces CO on the Navy Op Tempo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USNI News</font>",
+   "published": "2026-12-18T22:43:00+00:00"
+  },
+  {
+   "source": "USNINews",
+   "side": "C",
+   "tier": "P1",
    "title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway - USNI News",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelROaTJUWG52MnhnRDgzRE05QU9ZVnNGM3FUckFWVGIzazhOanZEamp5WVRRREdZckxjTWQzVTkzWTFGMUxVTEcwQWg4aXc0WnBzTEV5UTBHWVVsaE9iR1RTemVZNU9DMVpRYXN4cWZDZlVLd2NyNmRDUHlRTTFWZGEzajBuOFhCNlNMdVdrQUZOSFQzN1JLbA?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOelROaTJUWG52MnhnRDgzRE05QU9ZVnNGM3FUckFWVGIzazhOanZEamp5WVRRREdZckxjTWQzVTkzWTFGMUxVTEcwQWg4aXc0WnBzTEV5UTBHWVVsaE9iR1RTemVZNU9DMVpRYXN4cWZDZlVLd2NyNmRDUHlRTTFWZGEzajBuOFhCNlNMdVdrQUZOSFQzN1JLbA?oc=5\" target=\"_blank\">Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USNI News</font>",
@@ -8840,15 +8860,6 @@
    "title": "Sama Sama 2026 Archives - USNI News",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pZlB1R3R3M3dkYlNONVdlVTJNOVhKYjFkLUlTVXlpV1B1emxDeXZyTHoxbXJwSmdkRTZaMEhYSXdVQk5MM3kwMUM1WFhDTW1FaWc?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pZlB1R3R3M3dkYlNONVdlVTJNOVhKYjFkLUlTVXlpV1B1emxDeXZyTHoxbXJwSmdkRTZaMEhYSXdVQk5MM3kwMUM1WFhDTW1FaWc?oc=5\" target=\"_blank\">Sama Sama 2026 Archives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USNI News</font>",
-   "published": "2026-12-15T22:54:19+00:00"
-  },
-  {
-   "source": "USNINews",
-   "side": "C",
-   "tier": "P1",
-   "title": "HMS Queen Elizabeth (R08) Archives - USNI News",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04ZHdXSFBIc2F2OTVERVFGdkdVeDFXSFFBdjM2b2NNak9ramF1c3BBSXFZQ0daS2xTZlIyZVA1Z1BtSkI1dmRwZmtCd1lsTG1YN0d2YnNrdDIyZ1EyRHc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE04ZHdXSFBIc2F2OTVERVFGdkdVeDFXSFFBdjM2b2NNak9ramF1c3BBSXFZQ0daS2xTZlIyZVA1Z1BtSkI1dmRwZmtCd1lsTG1YN0d2YnNrdDIyZ1EyRHc?oc=5\" target=\"_blank\">HMS Queen Elizabeth (R08) Archives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USNI News</font>",
    "published": "2026-12-15T22:54:19+00:00"
   },
   {
@@ -8931,6 +8942,15 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXNjMU5jMWVacllBU2Q0enUwTmJ4R3IxUkJHUzNwRl9aVjRzRnlnXzA4ZHpza3JPd1doZnFqRm5lS2lkRllveU8zZVBhMU1zeWhiZGpyLTFsbWJudWhTLVNnU2ZzXzA3SGlnc2RHeHVfU3dieFM5bkRxVHBKU0FlYVU4d3otM2FhcDdUWmpsQUx4cnIzUVRNMEQ0MA?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXNjMU5jMWVacllBU2Q0enUwTmJ4R3IxUkJHUzNwRl9aVjRzRnlnXzA4ZHpza3JPd1doZnFqRm5lS2lkRllveU8zZVBhMU1zeWhiZGpyLTFsbWJudWhTLVNnU2ZzXzA3SGlnc2RHeHVfU3dieFM5bkRxVHBKU0FlYVU4d3otM2FhcDdUWmpsQUx4cnIzUVRNMEQ0MA?oc=5\" target=\"_blank\">Recording: RUSI/Atlantic Council Cloud Sovereignty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Royal United Services Institu",
    "published": "2026-12-16T08:00:00+00:00"
+  },
+  {
+   "source": "RUSI",
+   "side": "C",
+   "tier": "P2",
+   "title": "2026 was the most dangerous year for global shipping in decades - Royal United Services Institute (RUSI)",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWluV3BZU01Wb21mWWE3THVCaXAycU9zZTJSdUxzdk1GT2tYejR2R0lDaGZRYWFGZGhVbzVsdF9qb1dzS08xZUJsYUJZa2p5eFhrX3d4RFZXVTl3Tkx3Tk5vVVZSWGludDFLbklITmJ2QW1abXE3dDE4WFZNUW8wZ0ZLY29Sb3oza3lySmRoem1IYnFQUUhtc2FuZzBGV191M2gzaQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWluV3BZU01Wb21mWWE3THVCaXAycU9zZTJSdUxzdk1GT2tYejR2R0lDaGZRYWFGZGhVbzVsdF9qb1dzS08xZUJsYUJZa2p5eFhrX3d4RFZXVTl3Tkx3Tk5vVVZSWGludDFLbklITmJ2QW1abXE3dDE4WFZNUW8wZ0ZLY29Sb3oza3lySmRoem1IYnFQUUhtc2FuZzBGV191M2gzaQ?oc=5\" target=\"_blank\">2026 was the most dangerous year for global shipping in decades</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roya",
+   "published": "2026-12-18T23:28:15+00:00"
   },
   {
    "source": "RUSI",
@@ -9021,15 +9041,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFl2OWs2ekozeWV6NG93bmxON3VJb3VkaWRtcUp6ZWpKMGJCenpzcm95TlAzMGY5MDlGa0dQUGJlRklybU5pT0pWNlhMbS1Fa3ZkZEprT0dtQnZsZEFyQUZ1TXViclhFV29hRjlZSm1naVd4dE00OW1oRFYwZFp1QzRubUJTUkJ2NDJtZzZ3?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFl2OWs2ekozeWV6NG93bmxON3VJb3VkaWRtcUp6ZWpKMGJCenpzcm95TlAzMGY5MDlGa0dQUGJlRklybU5pT0pWNlhMbS1Fa3ZkZEprT0dtQnZsZEFyQUZ1TXViclhFV29hRjlZSm1naVd4dE00OW1oRFYwZFp1QzRubUJTUkJ2NDJtZzZ3?oc=5\" target=\"_blank\">The Greatest Heist in History Is North Korean</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
    "published": "2026-12-17T08:00:00+00:00"
-  },
-  {
-   "source": "RUSI",
-   "side": "C",
-   "tier": "P2",
-   "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence - Royal United Services Institute (RUSI)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj?oc=5\" target=\"_blank\">Europe’s Siloed Approach to Deterrence Risks Communicating Impotence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
-   "published": "2026-12-18T13:21:18+00:00"
   },
   {
    "source": "IISS",
@@ -9845,6 +9856,15 @@
    "source": "SeekingAlpha",
    "side": "C",
    "tier": "P3",
+   "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
+   "link": "https://seekingalpha.com/news/4684806-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "desc": "",
+   "published": "2026-12-19T00:40:09+00:00"
+  },
+  {
+   "source": "SeekingAlpha",
+   "side": "C",
+   "tier": "P3",
    "title": "Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months",
    "link": "https://seekingalpha.com/news/4684805-energy-transfer-pipeline-for-oracle-openai-new-mexico-data-center-delayed-by-three-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "desc": "",
@@ -9894,15 +9914,6 @@
    "link": "https://seekingalpha.com/news/4684801-lumine-group-appoints-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "desc": "",
    "published": "2026-12-18T22:22:44+00:00"
-  },
-  {
-   "source": "SeekingAlpha",
-   "side": "C",
-   "tier": "P3",
-   "title": "Opportunity Bancorp names Darryl Rensmon as CEO",
-   "link": "https://seekingalpha.com/news/4684800-opportunity-bancorp-names-darryl-rensmon-as-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "desc": "",
-   "published": "2026-12-18T22:20:44+00:00"
   },
   {
    "source": "Benzinga",
@@ -11252,7 +11263,7 @@
    "title": "- UN Trade and Development (UNCTAD)",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9EVHhoWlBhWVRtcU9hRThjS1N1LVBldVRtNWZPYkgxbjdyYVVlR2NuQTNrZkZTbTQ0cUpnSk5sNEFiUQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE9EVHhoWlBhWVRtcU9hRThjS1N1LVBldVRtNWZPYkgxbjdyYVVlR2NuQTNrZkZTbTQ0cUpnSk5sNEFiUQ?oc=5\" target=\"_blank\"></a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Trade and Development (UNCTAD)</font>",
-   "published": "2026-12-18T17:25:53+00:00"
+   "published": "2026-12-18T21:36:19+00:00"
   },
   {
    "source": "UNCTAD",
@@ -11298,15 +11309,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvajludXZuTGdLY1U1VEp2eVdrcVV3ZEU3Vi1nVnRGUnJpX3FHYWNLb2ZuTjExWmhJSE1RNlVpNDRfX3c2NnBPOG5VUk16S0t3UDJRVHQ0NG1KMUJMTnpiVi1ZUG05RXQ4RWt6clJZTklHOTBnNGlTQklPYw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBvajludXZuTGdLY1U1VEp2eVdrcVV3ZEU3Vi1nVnRGUnJpX3FHYWNLb2ZuTjExWmhJSE1RNlVpNDRfX3c2NnBPOG5VUk16S0t3UDJRVHQ0NG1KMUJMTnpiVi1ZUG05RXQ4RWt6clJZTklHOTBnNGlTQklPYw?oc=5\" target=\"_blank\">International Investment Agreements (IIAs)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Trade and Development (UNCTAD)</font>",
    "published": "2020-10-16T04:43:48+00:00"
-  },
-  {
-   "source": "UNCTAD",
-   "side": "C",
-   "tier": "P1",
-   "title": "STI Policy and Practice: e-Learning course - UN Trade and Development (UNCTAD)",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MSk42NDQtY2RPcE1pbGpBOHFISXdUanFxVWEwb3I0aVVGWDRKYXRLVFl5b2pwNTdCZk5zNDRDVTl0OGY1T25hd0JVczNjOVh5em9EN2wzQnBBZ2EtbWI5X2I0YmpSS1V4b2xoX2hQM2RnWDV3Rll0RlhR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9MSk42NDQtY2RPcE1pbGpBOHFISXdUanFxVWEwb3I0aVVGWDRKYXRLVFl5b2pwNTdCZk5zNDRDVTl0OGY1T25hd0JVczNjOVh5em9EN2wzQnBBZ2EtbWI5X2I0YmpSS1V4b2xoX2hQM2RnWDV3Rll0RlhR?oc=5\" target=\"_blank\">STI Policy and Practice: e-Learning course</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Trade and Development (UNCTAD)</font>",
-   "published": "2026-09-28T09:55:00+00:00"
   },
   {
    "source": "UNCTAD",
@@ -11429,15 +11431,6 @@
    "source": "FAO",
    "side": "C",
    "tier": "P1",
-   "title": "Report to the Government of Nigeria on the Freedom From Hunger and Action for Development Fertilizer Programme in Midwestern and Western Nigeria - Food and Agriculture Organization",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MdUlaY3lfOVpadVZPUm5sekJKazRQcGRQbU51RFIxcGJJZ0ltaW5zOHNKZm15a3BNTndXaHNUc1N5UWp4UUlpN2tiRHN2MjRSU3lrc0pGcEctQzdzZHNNckhNeHVuWGNIRDRWSVI1QXJhR0QxM2huSkswRXM?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9MdUlaY3lfOVpadVZPUm5sekJKazRQcGRQbU51RFIxcGJJZ0ltaW5zOHNKZm15a3BNTndXaHNUc1N5UWp4UUlpN2tiRHN2MjRSU3lrc0pGcEctQzdzZHNNckhNeHVuWGNIRDRWSVI1QXJhR0QxM2huSkswRXM?oc=5\" target=\"_blank\">Report to the Government of Nigeria on the Freedom From Hunger and Action for Development Fertilizer Programme in Midwestern and Western Nigeria</a>&nbsp;&nbsp;",
-   "published": "2026-12-18T13:10:29+00:00"
-  },
-  {
-   "source": "FAO",
-   "side": "C",
-   "tier": "P1",
    "title": "Search result - Food and Agriculture Organization",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1V5R3cxN3loYXdleE8wVFJodHhNbDZWSERCMExCX0w0dWs4QzJHMXlSTFM1VWFsVlFEX3lpYk9rUVdOelRJakR5cDM1dGFRMzJTY2NPenlwZ3F5cFB0eTZXUkVWOE9hSUF5SEEydGpMSHRVMUlNaVNIZ0NUSDBETzFBWHRSYVRiMDdSckZ0NFowSkxBZFkyV2lET01pc1k0M184UjZiaWJPSVlGSlV5MUdDZzBSeldRSWc?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1V5R3cxN3loYXdleE8wVFJodHhNbDZWSERCMExCX0w0dWs4QzJHMXlSTFM1VWFsVlFEX3lpYk9rUVdOelRJakR5cDM1dGFRMzJTY2NPenlwZ3F5cFB0eTZXUkVWOE9hSUF5SEEydGpMSHRVMUlNaVNIZ0NUSDBETzFBWHRSYVRiMDdSckZ0NFowSkxBZFkyV2lET01pc1k0M184UjZiaWJPSVlGSlV5MUdDZzBSeldRSWc?oc=5\" target=\"_blank\">Search result</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Food and Agriculture Orga",
@@ -11496,6 +11489,15 @@
    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOdnc3cWRwNVRvS0VxTVlTd1dycVdtQ1lUNTA3SVlXajdsNEg1NW4zYzk4OEJneXdVb0NXTDVxUFBtUU95eU9tYXBPRDNSVld0R21TaFg4VlI1TTIwV3BTX3VSS2Q4QV9HVmFuaURkZ2N4SUI0Ul9JNFhaQm5PT0xuckVmWUQyOHdxdmhJUjdIZXV6Q2g0czlUem0zaHJxT3lfaHl4dmVHNnd6ZktZZE1pdFE3eGNoSnJKcEVHaW1acFUzOEMxYndOZzcwNldnZVd3QlNYeG9fZ3hmOVNwYVBSQm5NNjhXVEVJa3BJSzVfM0RBRDdvdEJVZ01WcldBbWVCa0puZHpKUjJickp3WmhVYW5ycTdRX1ptNnRNeDUyV1ZKMzIyb043QjBreWhCYUcwN2dUdGpPN1ZSRjNVc29CR2NCOA?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwJBVV95cUxOdnc3cWRwNVRvS0VxTVlTd1dycVdtQ1lUNTA3SVlXajdsNEg1NW4zYzk4OEJneXdVb0NXTDVxUFBtUU95eU9tYXBPRDNSVld0R21TaFg4VlI1TTIwV3BTX3VSS2Q4QV9HVmFuaURkZ2N4SUI0Ul9JNFhaQm5PT0xuckVmWUQyOHdxdmhJUjdIZXV6Q2g0czlUem0zaHJxT3lfaHl4dmVHNnd6ZktZZE1pdFE3eGNoSnJKcEVHaW1acFUzOEMxYndOZzcwNldnZVd3QlNYeG9fZ3hmOVNwYVBSQm5NNjhXVEVJa3BJSzVfM0RBRDdvdEJVZ01WcldBbWVCa0puZH",
    "published": "2026-12-16T20:09:35+00:00"
+  },
+  {
+   "source": "FAO",
+   "side": "C",
+   "tier": "P1",
+   "title": "Near East and North Africa | FAO Emergency and Resilience - Food and Agriculture Organization",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjhjaFd0LWhHMjhleTMxYjN3U1FwdEdRdHVSOTIyZ2kybDN5UTJaS2JfM1hYdVpUa1VNY3dTWkxiaHBwR182TVl6SC14UmhkeHJrVFRFRVl1TDVwejZYWWVoOUhXM2s0U1pkQUxQVElQa1RoRTF0ZGgzaVVGaVZvbWxXVQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjhjaFd0LWhHMjhleTMxYjN3U1FwdEdRdHVSOTIyZ2kybDN5UTJaS2JfM1hYdVpUa1VNY3dTWkxiaHBwR182TVl6SC14UmhkeHJrVFRFRVl1TDVwejZYWWVoOUhXM2s0U1pkQUxQVElQa1RoRTF0ZGgzaVVGaVZvbWxXVQ?oc=5\" target=\"_blank\">Near East and North Africa | FAO Emergency and Resilience</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Food and Agriculture Organization</font>",
+   "published": "2024-02-07T17:13:41+00:00"
   },
   {
    "source": "UNSC",
@@ -11672,10 +11674,10 @@
    "source": "UNSC",
    "side": "C",
    "tier": "P0",
-   "title": "Security Council Media Stakeout (Middle East, Other matters) - UN Web TV",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hV0FaeVpMWERxdVJtUE9CVExRTDd2SXVfdE5DWkN3aTV3OTJ1LWx4dzVsTHVjU0JWZHFkd0tCVE5HUVg0eXNpOWdXeG1UVW1IcVNTcnRyMA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hV0FaeVpMWERxdVJtUE9CVExRTDd2SXVfdE5DWkN3aTV3OTJ1LWx4dzVsTHVjU0JWZHFkd0tCVE5HUVg0eXNpOWdXeG1UVW1IcVNTcnRyMA?oc=5\" target=\"_blank\">Security Council Media Stakeout (Middle East, Other matters)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Web TV</font>",
-   "published": "2026-12-17T12:00:00+00:00"
+   "title": "Sudan and South Sudan - Security Council, 10308th meeting - UN Web TV",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDdzBuWmxXWnNrLWRlS0VUNFZmWXFqckJpdjdJbmszOFctalVQRGVneW9OeUVWakFLeDM5SmZlSDlIdTVINFVDZE41ZjBBZUljUDlCWU1Jcw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDdzBuWmxXWnNrLWRlS0VUNFZmWXFqckJpdjdJbmszOFctalVQRGVneW9OeUVWakFLeDM5SmZlSDlIdTVINFVDZE41ZjBBZUljUDlCWU1Jcw?oc=5\" target=\"_blank\">Sudan and South Sudan - Security Council, 10308th meeting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN Web TV</font>",
+   "published": "2026-12-19T00:11:30+00:00"
   },
   {
    "source": "CME",
@@ -11694,6 +11696,15 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1JxYUhQX3RXeEt6LUpzY0R0N1RGRWM4NmpNbDVyN19DQlNsUGcwamd6TUplRFhHTVVrcFNpOU01RENhWWRJckdDa2JJbVVRLUtFeC1VblRXekk3a1Y1WkdvNHNzVDdHZzB3bnpIeG9hRFQzSGhSaUFDSnQ4YWVpVHJZb1c?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1JxYUhQX3RXeEt6LUpzY0R0N1RGRWM4NmpNbDVyN19DQlNsUGcwamd6TUplRFhHTVVrcFNpOU01RENhWWRJckdDa2JJbVVRLUtFeC1VblRXekk3a1Y1WkdvNHNzVDdHZzB3bnpIeG9hRFQzSGhSaUFDSnQ4YWVpVHJZb1c?oc=5\" target=\"_blank\">Micro E-mini Nasdaq-100 Index Futures Contract Specs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
    "published": "2026-12-16T08:00:00+00:00"
+  },
+  {
+   "source": "CME",
+   "side": "C",
+   "tier": "P1",
+   "title": "Micro E-mini S&P 500 Index Futures Contract Specs - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mTXN6cXNFRG40NnBQb2Y5dWc1c2dxWW1HUUx4NGlXUm1OTEp2LThZM0ZuNV9sN1NTa3NYSXdOdjFBb3dGTjdmUlV5aVp4UElvclh4REpiZzB6eXNkYnJqSEphQkUtWWFrZTEtRm54cEIwbjhHQVRyNENFQjlQZw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9mTXN6cXNFRG40NnBQb2Y5dWc1c2dxWW1HUUx4NGlXUm1OTEp2LThZM0ZuNV9sN1NTa3NYSXdOdjFBb3dGTjdmUlV5aVp4UElvclh4REpiZzB6eXNkYnJqSEphQkUtWWFrZTEtRm54cEIwbjhHQVRyNENFQjlQZw?oc=5\" target=\"_blank\">Micro E-mini S&P 500 Index Futures Contract Specs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
+   "published": "2026-12-15T21:05:59+00:00"
   },
   {
    "source": "CME",
@@ -11735,19 +11746,19 @@
    "source": "CME",
    "side": "C",
    "tier": "P1",
-   "title": "LNG Japan/Korea Marker (Platts) Futures Settlements - CME Group",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOENkdUtkUHBlYkg3ZFpYTy1yQTJvb2RqeVNTenl0NXVQNTc0OWVxM09UNGI3UXNidGdDSnFiQnczSE0xOXUwVVhpZGZTVHBjRGNmVDRXUEZ0LTlYUWFNOHlWSFRWRi1HbVFwZml3b1lLR19EVnNhS3pEUGpEdFdxbFMyQ2N2THlrMHRianoyWGhPanpzODV3aVJFb2ZsS1U?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQOENkdUtkUHBlYkg3ZFpYTy1yQTJvb2RqeVNTenl0NXVQNTc0OWVxM09UNGI3UXNidGdDSnFiQnczSE0xOXUwVVhpZGZTVHBjRGNmVDRXUEZ0LTlYUWFNOHlWSFRWRi1HbVFwZml3b1lLR19EVnNhS3pEUGpEdFdxbFMyQ2N2THlrMHRianoyWGhPanpzODV3aVJFb2ZsS1U?oc=5\" target=\"_blank\">LNG Japan/Korea Marker (Platts) Futures Settlements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
-   "published": "2026-12-14T16:20:07+00:00"
+   "title": "Bitcoin Futures - Volume & Open Interest - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RZ2FJYktqN1dnYml4MGp4M25Gak9uTE9yUTlrVzFyNk5CaW1Fb0RCQWFnUlBwd2huWGtEWDVESWpESFVwYVUycGlHWDhFeXhscWw3TFRYaVFxamlScWlWdDd5cktNbmFiaHAwQnZtd2NOOGg0MnI3cW4zbEk?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1RZ2FJYktqN1dnYml4MGp4M25Gak9uTE9yUTlrVzFyNk5CaW1Fb0RCQWFnUlBwd2huWGtEWDVESWpESFVwYVUycGlHWDhFeXhscWw3TFRYaVFxamlScWlWdDd5cktNbmFiaHAwQnZtd2NOOGg0MnI3cW4zbEk?oc=5\" target=\"_blank\">Bitcoin Futures - Volume & Open Interest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
+   "published": "2026-07-23T21:45:53+00:00"
   },
   {
    "source": "CME",
    "side": "C",
    "tier": "P1",
-   "title": "Bitcoin Futures - Volume & Open Interest - CME Group",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RZ2FJYktqN1dnYml4MGp4M25Gak9uTE9yUTlrVzFyNk5CaW1Fb0RCQWFnUlBwd2huWGtEWDVESWpESFVwYVUycGlHWDhFeXhscWw3TFRYaVFxamlScWlWdDd5cktNbmFiaHAwQnZtd2NOOGg0MnI3cW4zbEk?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1RZ2FJYktqN1dnYml4MGp4M25Gak9uTE9yUTlrVzFyNk5CaW1Fb0RCQWFnUlBwd2huWGtEWDVESWpESFVwYVUycGlHWDhFeXhscWw3TFRYaVFxamlScWlWdDd5cktNbmFiaHAwQnZtd2NOOGg0MnI3cW4zbEk?oc=5\" target=\"_blank\">Bitcoin Futures - Volume & Open Interest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
-   "published": "2026-07-23T21:45:53+00:00"
+   "title": "Brent Last Day Financial Futures Settlements - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRWJMdWhYb1d6ZzFWalhxcVB4T2tkTm5aV25qTHA5ZXE1RHZ5RlBYZktRdXV6XzhWVkg1aXZrRGR4WnVUTXBJVG1BeGYwLVNHN3U0M2djVFlxMXYzTWV5aUM0M1RRX05WcE8tSjFSVGNlVy1nNERnWHRKWjQ2RFVaUldvSjZNMnBLbGpBSksxVQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNRWJMdWhYb1d6ZzFWalhxcVB4T2tkTm5aV25qTHA5ZXE1RHZ5RlBYZktRdXV6XzhWVkg1aXZrRGR4WnVUTXBJVG1BeGYwLVNHN3U0M2djVFlxMXYzTWV5aUM0M1RRX05WcE8tSjFSVGNlVy1nNERnWHRKWjQ2RFVaUldvSjZNMnBLbGpBSksxVQ?oc=5\" target=\"_blank\">Brent Last Day Financial Futures Settlements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
+   "published": "2026-12-15T15:05:50+00:00"
   },
   {
    "source": "CME",
@@ -11816,15 +11827,6 @@
    "source": "CME",
    "side": "C",
    "tier": "P1",
-   "title": "FedWatch - CME Group",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMmVCOTY0RkVib1dzeVVpTkw2UU9UZTd0UWhXcS1NTU1tWUJuMkxyUHQwam5RMFBCZVFsUEVDLVpUSC0yTlhoeEVnNXBRdndhS2hqMUxxdTh2Qk01Qll2U25fSkNnME1jUHRUMjlGTXNFdGxqUjYyZHZMRzFldUtkc1JqRGxkbTlVblFjY3hrYUg2N0xSRkpMZUk3dS1ZaHRnWmg2Q0s1dGRkN0ZrUTY1eVd6Rk5xOHB2WGdOYmZxd0pfSDVBWmtZV245Z3l5RnhHX3RMTWFtTzFwYnc1RGhicmVmdUNGbGcwWEpKOXdRQlp6SFQzRFVPc3Q4eE15Y3BvbXNKdG9zZEFhZ3RKMDFjQVV3X1ZtZ1REa1piRHhpZU12elUtWTBreU9Ca0w0STlZcklpcF9aWms5SGFYbTRhN1RnRGpsN3MzSHdMVDB2RkFIUG9tajZSWDFuWTZqelpOUEk1RGln?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMmVCOTY0RkVib1dzeVVpTkw2UU9UZTd0UWhXcS1NTU1tWUJuMkxyUHQwam5RMFBCZVFsUEVDLVpUSC0yTlhoeEVnNXBRdndhS2hqMUxxdTh2Qk01Qll2U25fSkNnME1jUHRUMjlGTXNFdGxqUjYyZHZMRzFldUtkc1JqRGxkbTlVblFjY3hrYUg2N0xSRkpMZUk3dS1ZaHRnWmg2Q0s1dGRkN0ZrUTY1eVd6Rk5xOHB2WGdOYmZxd0pfSDVBWmtZV245Z3l5RnhHX3RMTWFtTzFwYnc1RGhicmVmdUNGbGcwWEpKOXdRQlp6SFQzRFVPc3Q4eE15Y3BvbXNKdG",
-   "published": "2026-12-18T11:59:15+00:00"
-  },
-  {
-   "source": "CME",
-   "side": "C",
-   "tier": "P1",
    "title": "E-mini Silver Futures Margins - CME Group",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HRkt5V1hyeTc2bUxFWGpuRGl5M3RxX2pqR1lpdmFObk16VFNpeTcyckc1U3prbzIzb1FrY1h0LV9DRE5qRlJpa3ZQQWM4Mm42LWJHRHR6U3hxRVJ3V0pBVUFZdzJCeVRnRWR0WDR4R294ZlpjcWh2RjVn?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5HRkt5V1hyeTc2bUxFWGpuRGl5M3RxX2pqR1lpdmFObk16VFNpeTcyckc1U3prbzIzb1FrY1h0LV9DRE5qRlJpa3ZQQWM4Mm42LWJHRHR6U3hxRVJ3V0pBVUFZdzJCeVRnRWR0WDR4R294ZlpjcWh2RjVn?oc=5\" target=\"_blank\">E-mini Silver Futures Margins</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CME Group</font>",
@@ -11888,19 +11890,19 @@
    "source": "ZeroHedge",
    "side": "C",
    "tier": "P3",
-   "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders - ZeroHedge",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXozVUduaklnYUtsYkpVRUZnR3RhakJzRERpYU5uUmxaU1BTNWZIMVNOSHhMT0JhakduVll1TXNuT0RXa2MwTHR6ZUZJaEUtUTZUWUNxOVFySDRoRnhZVDE4dFFsR09HdDNpejV4NjhqRHc1OFJSOEpfamlHQ1NTaDV5MklTSE1ESnZKaDVtMnUzU2NIWnhXTzhkNkpXQkljdDNuUXNHN1Q3RTVqNS1aNlNKUHhDdV9PM2c?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXozVUduaklnYUtsYkpVRUZnR3RhakJzRERpYU5uUmxaU1BTNWZIMVNOSHhMT0JhakduVll1TXNuT0RXa2MwTHR6ZUZJaEUtUTZUWUNxOVFySDRoRnhZVDE4dFFsR09HdDNpejV4NjhqRHc1OFJSOEpfamlHQ1NTaDV5MklTSE1ESnZKaDVtMnUzU2NIWnhXTzhkNkpXQkljdDNuUXNHN1Q3RTVqNS1aNlNKUHhDdV9PM2c?oc=5\" target=\"_blank\">\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning ",
-   "published": "2026-12-18T18:05:00+00:00"
+   "title": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin - ZeroHedge",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFEtSlN2WnFmeUxsQUdadXhlLTJVeGxLbXE3V2MtemVBTWRSLWQ0NG9GN3BaWHJpRjV1VXltYkxacFNsZUtob1VYLTE3bWd1MjhlZjNPUlR1Y2JUS29vX0xSRUFiX3hXSFk4UHpLMjluTHFhMHdPNHJ2akc2N1BfVWdta0VvYWdfUHJfVWlXOVRRU2x0NnFsak5CVFc2ZklRVmNhLVA1Q3FtZDI4Y2taMU12UkNNUQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFEtSlN2WnFmeUxsQUdadXhlLTJVeGxLbXE3V2MtemVBTWRSLWQ0NG9GN3BaWHJpRjV1VXltYkxacFNsZUtob1VYLTE3bWd1MjhlZjNPUlR1Y2JUS29vX0xSRUFiX3hXSFk4UHpLMjluTHFhMHdPNHJ2akc2N1BfVWdta0VvYWdfUHJfVWlXOVRRU2x0NnFsak5CVFc2ZklRVmNhLVA1Q3FtZDI4Y2taMU12UkNNUQ?oc=5\" target=\"_blank\">Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assa",
+   "published": "2026-12-18T21:32:00+00:00"
   },
   {
    "source": "ZeroHedge",
    "side": "C",
    "tier": "P3",
-   "title": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin - ZeroHedge",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFEtSlN2WnFmeUxsQUdadXhlLTJVeGxLbXE3V2MtemVBTWRSLWQ0NG9GN3BaWHJpRjV1VXltYkxacFNsZUtob1VYLTE3bWd1MjhlZjNPUlR1Y2JUS29vX0xSRUFiX3hXSFk4UHpLMjluTHFhMHdPNHJ2akc2N1BfVWdta0VvYWdfUHJfVWlXOVRRU2x0NnFsak5CVFc2ZklRVmNhLVA1Q3FtZDI4Y2taMU12UkNNUQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPTFEtSlN2WnFmeUxsQUdadXhlLTJVeGxLbXE3V2MtemVBTWRSLWQ0NG9GN3BaWHJpRjV1VXltYkxacFNsZUtob1VYLTE3bWd1MjhlZjNPUlR1Y2JUS29vX0xSRUFiX3hXSFk4UHpLMjluTHFhMHdPNHJ2akc2N1BfVWdta0VvYWdfUHJfVWlXOVRRU2x0NnFsak5CVFc2ZklRVmNhLVA1Q3FtZDI4Y2taMU12UkNNUQ?oc=5\" target=\"_blank\">Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assa",
-   "published": "2026-12-18T21:32:00+00:00"
+   "title": "\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning Shot For Bank Bondholders - ZeroHedge",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXozVUduaklnYUtsYkpVRUZnR3RhakJzRERpYU5uUmxaU1BTNWZIMVNOSHhMT0JhakduVll1TXNuT0RXa2MwTHR6ZUZJaEUtUTZUWUNxOVFySDRoRnhZVDE4dFFsR09HdDNpejV4NjhqRHc1OFJSOEpfamlHQ1NTaDV5MklTSE1ESnZKaDVtMnUzU2NIWnhXTzhkNkpXQkljdDNuUXNHN1Q3RTVqNS1aNlNKUHhDdV9PM2c?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXozVUduaklnYUtsYkpVRUZnR3RhakJzRERpYU5uUmxaU1BTNWZIMVNOSHhMT0JhakduVll1TXNuT0RXa2MwTHR6ZUZJaEUtUTZUWUNxOVFySDRoRnhZVDE4dFFsR09HdDNpejV4NjhqRHc1OFJSOEpfamlHQ1NTaDV5MklTSE1ESnZKaDVtMnUzU2NIWnhXTzhkNkpXQkljdDNuUXNHN1Q3RTVqNS1aNlNKUHhDdV9PM2c?oc=5\" target=\"_blank\">\"Nothing Had Been Hacked...\" Yet: Bitcoin's 23% Quantum Plunge Is A Warning ",
+   "published": "2026-12-18T18:05:00+00:00"
   },
   {
    "source": "ZeroHedge",
@@ -12617,6 +12619,15 @@
    "source": "WFP",
    "side": "C",
    "tier": "P2",
+   "title": "World Food Programme Executive Director Calls for Investment in Food Security as Foundation for Stability in Haiti - UN World Food Programme",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0ZhQ2lkUnhLRGtTdUl1aFlVXzF4TUVXMzVwbUxKNXRTMXBvTkY0OGlrMWhpbGZMdDJuSlh2R0FPZjBFeWRVVk9nV0RQY1ZYdUIxaUtodzRZMWNTT0V0RkdraTdORWVKRzFjRkxGWkRibW5tcnNzTHJlV3BQdVJ3Zm9CQ19Mb2EzQ3JLWkItd3BFMDVYMEdSOHJhY3Vwc1dKZU9kcVFvRWFicVZGUWtzbWV4N04tTDg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0ZhQ2lkUnhLRGtTdUl1aFlVXzF4TUVXMzVwbUxKNXRTMXBvTkY0OGlrMWhpbGZMdDJuSlh2R0FPZjBFeWRVVk9nV0RQY1ZYdUIxaUtodzRZMWNTT0V0RkdraTdORWVKRzFjRkxGWkRibW5tcnNzTHJlV3BQdVJ3Zm9CQ19Mb2EzQ3JLWkItd3BFMDVYMEdSOHJhY3Vwc1dKZU9kcVFvRWFicVZGUWtzbWV4N04tTDg?oc=5\" target=\"_blank\">World Food Programme Executive Director Calls for Investment in Food Security as",
+   "published": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "source": "WFP",
+   "side": "C",
+   "tier": "P2",
    "title": "Gaza through my lens: stories of hunger, loss and hope - UN World Food Programme",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON0xaNER1amxYWlN4TkE1cUlyNm5OR3p0aDZ6UnJ4VnVMUVpNTnBkdVd2SkVodkFDVl9kdEY5NWNBeFlCQThHdVFCVlUxaTg3UjVjMzVoVlhZMGF4ZzQzbkE2RldrTFZqemRDcHJFMzUtY19XWmZtWW5NRXRVNkROdnN0bw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxON0xaNER1amxYWlN4TkE1cUlyNm5OR3p0aDZ6UnJ4VnVMUVpNTnBkdVd2SkVodkFDVl9kdEY5NWNBeFlCQThHdVFCVlUxaTg3UjVjMzVoVlhZMGF4ZzQzbkE2RldrTFZqemRDcHJFMzUtY19XWmZtWW5NRXRVNkROdnN0bw?oc=5\" target=\"_blank\">Gaza through my lens: stories of hunger, loss and hope</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN World Food Programme</font>",
@@ -12701,7 +12712,7 @@
    "title": "WFP staff joining Executive Board meetings FAQ - WFP Executive Board",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcE5sLTBwTWdjNm82dXI2TWJlc0FpOXJZdGx2aW5BdUFSdTA0enZfSEZORm5uTlFadGlyQ1B3VW5uWG9tdUg1M0lIX0ZVMFA5TTJOekhldHc2cVpidThLcS1XMGUxSTdhZEJkMjQ1MXBxZFFMckdIc3R6SVV4amZmR3M3ek5zc1dTc3c?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNcE5sLTBwTWdjNm82dXI2TWJlc0FpOXJZdGx2aW5BdUFSdTA0enZfSEZORm5uTlFadGlyQ1B3VW5uWG9tdUg1M0lIX0ZVMFA5TTJOekhldHc2cVpidThLcS1XMGUxSTdhZEJkMjQ1MXBxZFFMckdIc3R6SVV4amZmR3M3ek5zc1dTc3c?oc=5\" target=\"_blank\">WFP staff joining Executive Board meetings FAQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WFP Executive Board</font>",
-   "published": "2026-12-17T22:41:26+00:00"
+   "published": "2026-12-18T17:22:31+00:00"
   },
   {
    "source": "WFP",
@@ -13103,6 +13114,15 @@
    "source": "Bloomberg-Markets",
    "side": "C",
    "tier": "P1",
+   "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+   "desc": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment",
+   "published": "2026-12-19T00:12:55+00:00"
+  },
+  {
+   "source": "Bloomberg-Markets",
+   "side": "C",
+   "tier": "P1",
    "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
    "desc": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
@@ -13215,15 +13235,6 @@
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
    "desc": "Bloomberg’s Ben Steverman joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Fewer than 4% of Americans take a chance on starting a company, according to research from prominent economists. (Source: Bloomberg)",
    "published": "2026-12-18T21:19:08+00:00"
-  },
-  {
-   "source": "Bloomberg-Markets",
-   "side": "C",
-   "tier": "P1",
-   "title": "Where Real Estate Investors See Opportunity",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/where-real-estate-investors-see-opportunity-video",
-   "desc": "Higher interest rates aren’t stopping real estate investors from finding opportunity. PGIM Real Estate Co-Head and Global COO Cathy Marcus joins Bloomberg Open Interest to explain why strong fundamentals and rising rental demand are fueling optimism and how access to power is becoming a critical constraint across data centers, logistics and advanced manufacturing. Get a jump start on the US tradin",
-   "published": "2026-12-18T18:12:05+00:00"
   },
   {
    "source": "FT-Home",
@@ -13373,6 +13384,15 @@
    "source": "WSJ-World",
    "side": "C",
    "tier": "P1",
+   "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5\" target=\"_blank\">U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment</a>&nbsp;&nbsp;<font color=\"#",
+   "published": "2026-12-18T23:05:12+00:00"
+  },
+  {
+   "source": "WSJ-World",
+   "side": "C",
+   "tier": "P1",
    "title": "America’s Suburbs Are Locked in an Epic Battle Over Leaf Blowers - WSJ",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVUm4zb0lscDZDM1JrVjBZdERVQVpKaFdtTTQxaGlLYkwxeXVaMnplZWxZYTNzbXQ1b05CbS1NX3o0dm05Y3NfLUFaWGJZX1JORXQxRUt1bFRWTGc0TXZBTnN1MkVkeFJNVVdDV0N0Ti1LOUs0UFpqWQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBVUm4zb0lscDZDM1JrVjBZdERVQVpKaFdtTTQxaGlLYkwxeXVaMnplZWxZYTNzbXQ1b05CbS1NX3o0dm05Y3NfLUFaWGJZX1JORXQxRUt1bFRWTGc0TXZBTnN1MkVkeFJNVVdDV0N0Ti1LOUs0UFpqWQ?oc=5\" target=\"_blank\">America’s Suburbs Are Locked in an Epic Battle Over Leaf Blowers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
@@ -13391,10 +13411,10 @@
    "source": "WSJ-World",
    "side": "C",
    "tier": "P1",
-   "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5\" target=\"_blank\">U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment</a>&nbsp;&nbsp;<font color=\"#",
-   "published": "2026-12-18T21:49:00+00:00"
+   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5\" target=\"_blank\">Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+   "published": "2026-12-18T19:02:00+00:00"
   },
   {
    "source": "WSJ-World",
@@ -13404,15 +13424,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5\" target=\"_blank\">German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose</a>&nbsp;&nbsp",
    "published": "2026-12-18T17:04:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "side": "C",
-   "tier": "P1",
-   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5\" target=\"_blank\">Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
-   "published": "2026-12-18T19:02:00+00:00"
   },
   {
    "source": "WSJ-World",
@@ -14012,19 +14023,19 @@
    "source": "联合早报-中国",
    "side": "C",
    "tier": "P2",
-   "title": "SGH seeks people with type 2 diabetes to eat durian daily for two weeks as part of study - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlZRTTdDek9vdC0wQU1LX1otczItS1ZtckZ5cG1uQS1pQ25BU0VLNHpzU3d3OTZfU1BwWExXVVNBb2N2MGlPUUNuYWxqMWRhR0E5Q0ZTeDN6THVLTVE5LUd1cXJtSE5LT3pqSGthUHN3RzBwdVJqQWpmc2RqRW96T3RGeDdmZWtQZV9GTXkxQlVqY3lhTWVMb2xQdlVoNkU2VGtFV2lydXJFUVdlbXFkVzVxdXE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlZRTTdDek9vdC0wQU1LX1otczItS1ZtckZ5cG1uQS1pQ25BU0VLNHpzU3d3OTZfU1BwWExXVVNBb2N2MGlPUUNuYWxqMWRhR0E5Q0ZTeDN6THVLTVE5LUd1cXJtSE5LT3pqSGthUHN3RzBwdVJqQWpmc2RqRW96T3RGeDdmZWtQZV9GTXkxQlVqY3lhTWVMb2xQdlVoNkU2VGtFV2lydXJFUVdlbXFkVzVxdXE?oc=5\" target=\"_blank\">SGH seeks people with type 2 diabetes to eat durian daily for two weeks as part of s",
-   "published": "2026-12-17T23:56:31+00:00"
+   "title": "Cyberattacks hit government agencies and businesses in Spain - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkIzT2VzelZWU0poV0lVQzN3cTg1aXB5S1RiMHlsRG9ianBoSVM5RWlQMjlCUzFudFNnTGIycEloUFhYc09UdzVBaFVrMW1lZURJXzZveDBYT0F3YU9DRzc0WV94WVlndGJSSE1abFJqN0VvMlVDOEt6R24yOXUwNFowb21NWDhoWDVkWW1jVkR4SVZzUnJTR0pEN3pOZw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQkIzT2VzelZWU0poV0lVQzN3cTg1aXB5S1RiMHlsRG9ianBoSVM5RWlQMjlCUzFudFNnTGIycEloUFhYc09UdzVBaFVrMW1lZURJXzZveDBYT0F3YU9DRzc0WV94WVlndGJSSE1abFJqN0VvMlVDOEt6R24yOXUwNFowb21NWDhoWDVkWW1jVkR4SVZzUnJTR0pEN3pOZw?oc=5\" target=\"_blank\">Cyberattacks hit government agencies and businesses in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "published": "2026-12-18T13:26:51+00:00"
   },
   {
    "source": "联合早报-中国",
    "side": "C",
    "tier": "P2",
-   "title": "Cyberattacks hit government agencies and businesses in Spain - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkIzT2VzelZWU0poV0lVQzN3cTg1aXB5S1RiMHlsRG9ianBoSVM5RWlQMjlCUzFudFNnTGIycEloUFhYc09UdzVBaFVrMW1lZURJXzZveDBYT0F3YU9DRzc0WV94WVlndGJSSE1abFJqN0VvMlVDOEt6R24yOXUwNFowb21NWDhoWDVkWW1jVkR4SVZzUnJTR0pEN3pOZw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQkIzT2VzelZWU0poV0lVQzN3cTg1aXB5S1RiMHlsRG9ianBoSVM5RWlQMjlCUzFudFNnTGIycEloUFhYc09UdzVBaFVrMW1lZURJXzZveDBYT0F3YU9DRzc0WV94WVlndGJSSE1abFJqN0VvMlVDOEt6R24yOXUwNFowb21NWDhoWDVkWW1jVkR4SVZzUnJTR0pEN3pOZw?oc=5\" target=\"_blank\">Cyberattacks hit government agencies and businesses in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
-   "published": "2026-12-18T13:26:51+00:00"
+   "title": "SGH seeks people with type 2 diabetes to eat durian daily for two weeks as part of study - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlZRTTdDek9vdC0wQU1LX1otczItS1ZtckZ5cG1uQS1pQ25BU0VLNHpzU3d3OTZfU1BwWExXVVNBb2N2MGlPUUNuYWxqMWRhR0E5Q0ZTeDN6THVLTVE5LUd1cXJtSE5LT3pqSGthUHN3RzBwdVJqQWpmc2RqRW96T3RGeDdmZWtQZV9GTXkxQlVqY3lhTWVMb2xQdlVoNkU2VGtFV2lydXJFUVdlbXFkVzVxdXE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlZRTTdDek9vdC0wQU1LX1otczItS1ZtckZ5cG1uQS1pQ25BU0VLNHpzU3d3OTZfU1BwWExXVVNBb2N2MGlPUUNuYWxqMWRhR0E5Q0ZTeDN6THVLTVE5LUd1cXJtSE5LT3pqSGthUHN3RzBwdVJqQWpmc2RqRW96T3RGeDdmZWtQZV9GTXkxQlVqY3lhTWVMb2xQdlVoNkU2VGtFV2lydXJFUVdlbXFkVzVxdXE?oc=5\" target=\"_blank\">SGH seeks people with type 2 diabetes to eat durian daily for two weeks as part of s",
+   "published": "2026-12-17T23:56:31+00:00"
   },
   {
    "source": "联合早报-中国",
@@ -14579,6 +14590,15 @@
    "source": "AlJazeera",
    "side": "C",
    "tier": "P2",
+   "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+   "desc": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+   "published": "2026-12-19T00:22:17+00:00"
+  },
+  {
+   "source": "AlJazeera",
+   "side": "C",
+   "tier": "P2",
    "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
    "desc": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
@@ -14691,15 +14711,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
    "desc": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
    "published": "2026-12-18T18:23:18+00:00"
-  },
-  {
-   "source": "AlJazeera",
-   "side": "C",
-   "tier": "P2",
-   "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-   "desc": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
-   "published": "2026-12-18T17:38:45+00:00"
   },
   {
    "source": "PressTV",
@@ -15587,19 +15598,19 @@
    "source": "Zawya",
    "side": "C",
    "tier": "P2",
-   "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide - Zawya",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5\" target=\"_blank\">S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide</a>&nbsp;&",
-   "published": "2026-12-18T12:58:00+00:00"
+   "title": "Stories in \"OIL\" - Zawya",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSXJSTWJ2OVdsNm45VFlpVV8ySDlVNEhybE9udWszRUhzWnJoaXVPVGd3QzlkT3JlTzRxQkIyTER4ZFgwRUVHOGM0SmNiUDEyQ3dJ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSXJSTWJ2OVdsNm45VFlpVV8ySDlVNEhybE9udWszRUhzWnJoaXVPVGd3QzlkT3JlTzRxQkIyTER4ZFgwRUVHOGM0SmNiUDEyQ3dJ?oc=5\" target=\"_blank\">Stories in \"OIL\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Zawya</font>",
+   "published": "2026-12-18T20:15:18+00:00"
   },
   {
    "source": "Zawya",
    "side": "C",
    "tier": "P2",
-   "title": "Has the oil industry cracked the Hormuz chokepoint?: Bousso - Zawya",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0J0Q0QxckxDZVF3TEtkWkp5bzFsYW8xYkpsT0Q5MEY4cUhqckVvTEpObVlnMTFoZ2dldDAxVUdZTk5faGFaNGpmWHRERl9hRnU0VnVsLVhkTG9reDhmbFZHUFJUYWFQTVFXdk1EdXBqNEpYTzRHLVRFWXFOcGRZUS1MSldtZUdxRFZGYkZLS0tIRUkzWmVBSnM3SFdsT0JIa3VCa21mdGI2TGpxQTI3MklpY0F0dw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0J0Q0QxckxDZVF3TEtkWkp5bzFsYW8xYkpsT0Q5MEY4cUhqckVvTEpObVlnMTFoZ2dldDAxVUdZTk5faGFaNGpmWHRERl9hRnU0VnVsLVhkTG9reDhmbFZHUFJUYWFQTVFXdk1EdXBqNEpYTzRHLVRFWXFOcGRZUS1MSldtZUdxRFZGYkZLS0tIRUkzWmVBSnM3SFdsT0JIa3VCa21mdGI2TGpxQTI3MklpY0F0dw?oc=5\" target=\"_blank\">Has the oil industry cracked the Hormuz chokepoint?: Bousso</a>&nbsp;&nbsp;<font ",
-   "published": "2026-12-18T05:22:00+00:00"
+   "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide - Zawya",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5\" target=\"_blank\">S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide</a>&nbsp;&",
+   "published": "2026-12-18T12:58:00+00:00"
   },
   {
    "source": "KhaleejTimes",
@@ -15645,15 +15656,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2kxNzlsV2NyQzU2YWlwcThGcV85UjdKUjROYnF4Ymh2aC11OGlEcHc3TlFqYTNwN3kyaGJvZWwtczNURmQyeVhmbXBKZ1djajJ0am9CSGZxbXVjNHVHQUpvSFcwa3BwRzY5OGlEM3RfMGx3bEUycWVJTDM2cHdhUXlCbUVVV0E1TDBWTE02Z2LSAZgBQVVfeXFMT2VwOVEyMVZIcVFldXA4SjRYMmhvU1BoT0tnWUhLVkF6VDRvampiS3A2OHNaSXd0aFltNjFYRUduSHdLZ1lWTmFJT0VLOWZJWmhmVWZaeDI5OVI2MHZNQjlHX2tsbjQ0dkRaRmJ4RWdPVkRkNzZ1N0ptZzZvODAxOGpTNmY1c3JfUkQzdjNLU1pDM1NudzlmYTA?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxON2kxNzlsV2NyQzU2YWlwcThGcV85UjdKUjROYnF4Ymh2aC11OGlEcHc3TlFqYTNwN3kyaGJvZWwtczNURmQyeVhmbXBKZ1djajJ0am9CSGZxbXVjNHVHQUpvSFcwa3BwRzY5OGlEM3RfMGx3bEUycWVJTDM2cHdhUXlCbUVVV0E1TDBWTE02Z2LSAZgBQVVfeXFMT2VwOVEyMVZIcVFldXA4SjRYMmhvU1BoT0tnWUhLVkF6VDRvampiS3A2OHNaSXd0aFltNjFYRUduSHdLZ1lWTmFJT0VLOWZJWmhmVWZaeDI5OVI2MHZNQjlHX2tsbjQ0dkRaRmJ4RWdPVk",
    "published": "2026-12-17T09:17:27+00:00"
-  },
-  {
-   "source": "KhaleejTimes",
-   "side": "C",
-   "tier": "P3",
-   "title": "'Golmaal 5' team visits 'KBC' sets ahead of trailer launch; Akshay Kumar joins franchise - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGFSNFRWQ2NpQVJQQWZJREFud2pvMzcwMjF5enlFUkVEVkpRdEU4UzY1U0N1OTJaZmc3YmxTVEloMVQtdWVrbHdsa0Z2VE5iWTRuR21wS0ZSZ3hFU1NLNXNNaFR4OE13UzNRTUVReHlhb3FXRHkxSVhqdjBkRS1OaWF6Yjl4Vlo5YWZPZDMwNHlCREpQRlFIM0U5R0Nld9IBpgFBVV95cUxPNXgyM0lQNEFuamlRZ3VYSWRtTjhXcGxfS0NyUkFkUzUtb2x0Wkg1X2c4QjZMU1RVXzZfa1NPVG1GZUw2VW1yWUtHZjd5dUZMQlptWjB4OGdfRFA2VVRhekFmWmUtVEEzR3B0aUgtT0RhczRGblYzQ2dNZmJmbUY5VU1wWVgzSVlkeUlfLWZUNFFnQTNySlN6V0tqWWZzX01SMGNRVXVB?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNcGFSNFRWQ2NpQVJQQWZJREFud2pvMzcwMjF5enlFUkVEVkpRdEU4UzY1U0N1OTJaZmc3YmxTVEloMVQtdWVrbHdsa0Z2VE5iWTRuR21wS0ZSZ3hFU1NLNXNNaFR4OE13UzNRTUVReHlhb3FXRHkxSVhqdjBkRS1OaWF6Yjl4Vlo5YWZPZDMwNHlCREpQRlFIM0U5R0Nld9IBpgFBVV95cUxPNXgyM0lQNEFuamlRZ3VYSWRtTjhXcGxfS0NyUkFkUzUtb2x0Wkg1X2c4QjZMU1RVXzZfa1NPVG1GZUw2VW1yWUtHZjd5dUZMQlptWjB4OGdfRFA2VVRhekFmWm",
-   "published": "2026-12-18T07:31:40+00:00"
   },
   {
    "source": "KhaleejTimes",
@@ -15780,6 +15782,15 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGl0dExtNTNjV1hlU2lMbnhFVVBRa0hxMFZWUzJzb0RtVzhud2JqOUNQaUFETkh6dmdwa3E4MlYtanN0X1EyWHRjNGQ3UktSYXo0UnJpek9PSXhHUy1KMHZQR1F6MzZyeC1qZF9zbTdBMVB1djNtUWlqbzJ2b0lOT1BCbFFYS0hjOGNPWnk4bG1qS3UySVg0RFBvMGI5MTY0dlNzcmZ4RzNkY2xJc004UFhCSzFjbkVBVzY0VFZWQnFRTlpHRmN0ak530gHSAUFVX3lxTE43VVBCNG05VGdPVXRfandFRjRYbm5Va19JOE5xVG10eWVtSGg5dmYwbGd2MFp0YlY4RkpxNjVhdWxjTjdmVE9tVk5RMktYdVc0UFFMTU9sWGx4WEJHajNaZlNGWlByREdCV2lKcVc5UmhzMnJYZ0ZHTlhXYVM3aS0xWEwxQ2xqVWtheVlzWkdubTQ1cUl6cGVUajRhTEZBUGdCbHd5Rm5nakF5U1hFVDI4QWw5NE41QUJSTEJzLWhsSTNoLW1PdjlPZk5hc3lvaGtQUQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGl0dExtNTNjV1hlU2lMbnhFVVBRa0hxMFZWUzJzb0RtVzhud2JqOUNQaUFETkh6dmdwa3E4MlYtanN0X1EyWHRjNGQ3UktSYXo0UnJpek9PSXhHUy1KMHZQR1F6MzZyeC1qZF9zbTdBMVB1djNtUWlqbzJ2b0lOT1BCbFFYS0hjOGNPWnk4bG1qS3UySVg0RFBvMGI5MTY0dlNzcmZ4RzNkY2xJc004UFhCSzFjbkVBVzY0VFZWQnFRTlpHRmN0ak530gHSAUFVX3lxTE43VVBCNG05VGdPVXRfandFRjRYbm5Va19JOE5xVG10eWVtSGg5dmYwbGd2MFp0Yl",
    "published": "2026-12-17T13:37:05+00:00"
+  },
+  {
+   "source": "KhaleejTimes",
+   "side": "C",
+   "tier": "P3",
+   "title": "Two-digit Dubai number plates among 60 up for auction on December 26 - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0FWaVlmcFFmaVFGdTdnendJZWtibnduU01aRFZsZXVlV25BX0dKOVRjVVU2RUo5dktOMkpEZVdXcGhZTmhfQ2pqbTE1UV9JQ2JVNWNwdU1uYXJDcktSRmQzMkJaWEhfTkx0YWVycmJPd0JzYi16QklVN3dIV3ZZUTl3V1QxTldMVHVxY3Z0QTNvWVNpNmtjb2dtVlNUMEHSAacBQVVfeXFMTXpOdnJfczZrVFZHYVpZQWY4X045dkdLMXJOTDd6ZXJoZG9UeW96eVBSektwUDNGZVN4UEthM08zVjRuVm1rcHRHcHZfZWRPZWVUMjltdW9QTFJKeVZmbVJOWHhOeEliWTFnVjV2ZklneXZNelpBOFNQdnlORHg4RVMyV09xeEM2RGU3WjRabVhaUUFMdEJiaVZfZ25rYS12VzdqUEw4aUk?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0FWaVlmcFFmaVFGdTdnendJZWtibnduU01aRFZsZXVlV25BX0dKOVRjVVU2RUo5dktOMkpEZVdXcGhZTmhfQ2pqbTE1UV9JQ2JVNWNwdU1uYXJDcktSRmQzMkJaWEhfTkx0YWVycmJPd0JzYi16QklVN3dIV3ZZUTl3V1QxTldMVHVxY3Z0QTNvWVNpNmtjb2dtVlNUMEHSAacBQVVfeXFMTXpOdnJfczZrVFZHYVpZQWY4X045dkdLMXJOTDd6ZXJoZG9UeW96eVBSektwUDNGZVN4UEthM08zVjRuVm1rcHRHcHZfZWRPZWVUMjltdW9QTFJKeVZmbVJOWH",
+   "published": "2026-12-18T08:45:46+00:00"
   },
   {
    "source": "TheDiplomat",
@@ -19412,19 +19423,19 @@
    "source": "自由亚洲",
    "side": "B",
    "tier": "P3",
-   "title": "EU Looks To Shut Russia's Backdoor Crypto Silk Road In Central Asia - Radio Free Europe/Radio Liberty",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUJSemdnMVhzdkhWbmhkak1JcHNPby1FWHpoZFgxZHo2VWJpRmxweWFpX0JJLXpfZEdKamduU29sSWttZXByZDFWYk90Q3lSOTE0SUlEcm5kcm1vM3BBMnI1b09KX1V3cnNWbDA1NW1BaFRCaS1WYlVhazQ2d2NPaUdEX0NCN0lOaERmOUhFekt5T000RmJHZNIBmwFBVV95cUxOMFlmRzJBU3NYVXdDajVjMWZ4MmR0SXRTeUJOeS1Cb2gwaW1qelVaOUMweDhOUExFMEJFWllDUzdtXy1BVjY1aEltbUg4TWhDZTdkdEV5Q21OMVNBNkdDX0J0b2JjbTU1eUJxT19iR1ZVcE9IZ1JPTlFmQTNEQU9FcnhEQXM2VDJ0M21iM3FlY3FBNjBaZjNOWFZLTQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUJSemdnMVhzdkhWbmhkak1JcHNPby1FWHpoZFgxZHo2VWJpRmxweWFpX0JJLXpfZEdKamduU29sSWttZXByZDFWYk90Q3lSOTE0SUlEcm5kcm1vM3BBMnI1b09KX1V3cnNWbDA1NW1BaFRCaS1WYlVhazQ2d2NPaUdEX0NCN0lOaERmOUhFekt5T000RmJHZNIBmwFBVV95cUxOMFlmRzJBU3NYVXdDajVjMWZ4MmR0SXRTeUJOeS1Cb2gwaW1qelVaOUMweDhOUExFMEJFWllDUzdtXy1BVjY1aEltbUg4TWhDZTdkdEV5Q21OMVNBNkdDX0J0b2JjbTU1eU",
-   "published": "2026-12-17T13:13:48+00:00"
+   "title": "China says Trump opposes Taiwan leader’s actions as G20 summit concludes - Radio Free Asia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEQyVFhMaUYyV1VSanFJWmxuVGhXTmtIRHlOd21wQzhaTlhoZUN6M29vTkZpWnBaZHZSXzU4U09WU09qQkFtcUdJb3ljTUhoOEtfRHZoV0N5akdaTDVvTGdsSlBkVVBTVVpUdW5Bc1dWWnVwUzc5d3VLNGZNQmN1eHNnTlU?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEQyVFhMaUYyV1VSanFJWmxuVGhXTmtIRHlOd21wQzhaTlhoZUN6M29vTkZpWnBaZHZSXzU4U09WU09qQkFtcUdJb3ljTUhoOEtfRHZoV0N5akdaTDVvTGdsSlBkVVBTVVpUdW5Bc1dWWnVwUzc5d3VLNGZNQmN1eHNnTlU?oc=5\" target=\"_blank\">China says Trump opposes Taiwan leader’s actions as G20 summit concludes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Free Asia</font>",
+   "published": "2026-12-16T14:45:29+00:00"
   },
   {
    "source": "自由亚洲",
    "side": "B",
    "tier": "P3",
-   "title": "China says Trump opposes Taiwan leader’s actions as G20 summit concludes - Radio Free Asia",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEQyVFhMaUYyV1VSanFJWmxuVGhXTmtIRHlOd21wQzhaTlhoZUN6M29vTkZpWnBaZHZSXzU4U09WU09qQkFtcUdJb3ljTUhoOEtfRHZoV0N5akdaTDVvTGdsSlBkVVBTVVpUdW5Bc1dWWnVwUzc5d3VLNGZNQmN1eHNnTlU?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEQyVFhMaUYyV1VSanFJWmxuVGhXTmtIRHlOd21wQzhaTlhoZUN6M29vTkZpWnBaZHZSXzU4U09WU09qQkFtcUdJb3ljTUhoOEtfRHZoV0N5akdaTDVvTGdsSlBkVVBTVVpUdW5Bc1dWWnVwUzc5d3VLNGZNQmN1eHNnTlU?oc=5\" target=\"_blank\">China says Trump opposes Taiwan leader’s actions as G20 summit concludes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Free Asia</font>",
-   "published": "2026-12-16T14:45:29+00:00"
+   "title": "EU Looks To Shut Russia's Backdoor Crypto Silk Road In Central Asia - Radio Free Europe/Radio Liberty",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUJSemdnMVhzdkhWbmhkak1JcHNPby1FWHpoZFgxZHo2VWJpRmxweWFpX0JJLXpfZEdKamduU29sSWttZXByZDFWYk90Q3lSOTE0SUlEcm5kcm1vM3BBMnI1b09KX1V3cnNWbDA1NW1BaFRCaS1WYlVhazQ2d2NPaUdEX0NCN0lOaERmOUhFekt5T000RmJHZNIBmwFBVV95cUxOMFlmRzJBU3NYVXdDajVjMWZ4MmR0SXRTeUJOeS1Cb2gwaW1qelVaOUMweDhOUExFMEJFWllDUzdtXy1BVjY1aEltbUg4TWhDZTdkdEV5Q21OMVNBNkdDX0J0b2JjbTU1eUJxT19iR1ZVcE9IZ1JPTlFmQTNEQU9FcnhEQXM2VDJ0M21iM3FlY3FBNjBaZjNOWFZLTQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUJSemdnMVhzdkhWbmhkak1JcHNPby1FWHpoZFgxZHo2VWJpRmxweWFpX0JJLXpfZEdKamduU29sSWttZXByZDFWYk90Q3lSOTE0SUlEcm5kcm1vM3BBMnI1b09KX1V3cnNWbDA1NW1BaFRCaS1WYlVhazQ2d2NPaUdEX0NCN0lOaERmOUhFekt5T000RmJHZNIBmwFBVV95cUxOMFlmRzJBU3NYVXdDajVjMWZ4MmR0SXRTeUJOeS1Cb2gwaW1qelVaOUMweDhOUExFMEJFWllDUzdtXy1BVjY1aEltbUg4TWhDZTdkdEV5Q21OMVNBNkdDX0J0b2JjbTU1eU",
+   "published": "2026-12-17T13:13:48+00:00"
   },
   {
    "source": "自由亚洲",
@@ -19502,19 +19513,19 @@
    "source": "自由亚洲",
    "side": "B",
    "tier": "P3",
-   "title": "Modi, Israel’s new PM Eisenkot discuss West Asia; vow to deepen strategic ties, push free trade agreement - The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlBONU9XS01VblZaSk8wa3UzOFRoUlFmSDBpYVFSNk5CM1I5aFQ4dWtqSjBSa3k5ZUl0Q0liemk0aE53cVlUdm52a1BVTlBQaUNsN3BJeTlKcmZwNkI3clNGaWdIQWN1WFZLNDFfSlhLUUNvdHRfNmRCR2dHdFN6N3ZFakpRblp5Mnc0a09OVzdGMF9Sdm9nT2VJNWUzSHhiQkRpbTFEN3RiN2o1X3g1anUwS19uV2PSAbsBQVVfeXFMTTNjR3o2d2xoR0F3WXpadU5FNVJpYnZJeTN0LVZPamRhM09iR2dJd1JPRk5CVTBlaFNrTDZBT2I1bGNpanBucmNpa0FaZXQ4QVczWDNMdkQxd21VMi1QcUJYbVprVkdvSDBvaDNBbEV4UmFWRWk2SUtKcThFZzFvVnJJTk5wSkFOdzNYVkNmOW5iZmtaQThXSGtfYktzaXh0MFVZQjF4TE1LdGM5WERFU2RfZUp0SXh6bTZpcw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlBONU9XS01VblZaSk8wa3UzOFRoUlFmSDBpYVFSNk5CM1I5aFQ4dWtqSjBSa3k5ZUl0Q0liemk0aE53cVlUdm52a1BVTlBQaUNsN3BJeTlKcmZwNkI3clNGaWdIQWN1WFZLNDFfSlhLUUNvdHRfNmRCR2dHdFN6N3ZFakpRblp5Mnc0a09OVzdGMF9Sdm9nT2VJNWUzSHhiQkRpbTFEN3RiN2o1X3g1anUwS19uV2PSAbsBQVVfeXFMTTNjR3o2d2xoR0F3WXpadU5FNVJpYnZJeTN0LVZPamRhM09iR2dJd1JPRk5CVTBlaFNrTDZBT2I1bGNpanBucmNpa0",
-   "published": "2026-12-18T14:39:20+00:00"
+   "title": "Animal Welfare Group Pressure Mondelez Over Cage-Free Egg Commitments In Asia - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2RxQmp3Qk5YZlVlVl9kR29mQlFvdkxac3VNSkY2ZmhKN1k5eDRUVUlCNnZSVW50SDJ2OThYaEZ0ZnYwdG5VN01oelFscnAwdVZmVXAzcUM3Zk9VeVZWeXQ0bEp0SjBGNTNNLUhKQTNqeFRWNnBVMGxUODVEQ1dBTktzVU4xY0w2LXRWWFgxS05yencwUUVSVklqMGRhQzltU2xZNjE2dmRuYnlhLWhVa3AwNkpQQ0J0X2ZrRXZ3QQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2RxQmp3Qk5YZlVlVl9kR29mQlFvdkxac3VNSkY2ZmhKN1k5eDRUVUlCNnZSVW50SDJ2OThYaEZ0ZnYwdG5VN01oelFscnAwdVZmVXAzcUM3Zk9VeVZWeXQ0bEp0SjBGNTNNLUhKQTNqeFRWNnBVMGxUODVEQ1dBTktzVU4xY0w2LXRWWFgxS05yencwUUVSVklqMGRhQzltU2xZNjE2dmRuYnlhLWhVa3AwNkpQQ0J0X2ZrRXZ3QQ?oc=5\" target=\"_blank\">Animal Welfare Group Pressure Mondelez Over Cage-Free Egg Commitments",
+   "published": "2026-12-14T02:37:38+00:00"
   },
   {
    "source": "自由亚洲",
    "side": "B",
    "tier": "P3",
-   "title": "Animal Welfare Group Pressure Mondelez Over Cage-Free Egg Commitments In Asia - BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2RxQmp3Qk5YZlVlVl9kR29mQlFvdkxac3VNSkY2ZmhKN1k5eDRUVUlCNnZSVW50SDJ2OThYaEZ0ZnYwdG5VN01oelFscnAwdVZmVXAzcUM3Zk9VeVZWeXQ0bEp0SjBGNTNNLUhKQTNqeFRWNnBVMGxUODVEQ1dBTktzVU4xY0w2LXRWWFgxS05yencwUUVSVklqMGRhQzltU2xZNjE2dmRuYnlhLWhVa3AwNkpQQ0J0X2ZrRXZ3QQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2RxQmp3Qk5YZlVlVl9kR29mQlFvdkxac3VNSkY2ZmhKN1k5eDRUVUlCNnZSVW50SDJ2OThYaEZ0ZnYwdG5VN01oelFscnAwdVZmVXAzcUM3Zk9VeVZWeXQ0bEp0SjBGNTNNLUhKQTNqeFRWNnBVMGxUODVEQ1dBTktzVU4xY0w2LXRWWFgxS05yencwUUVSVklqMGRhQzltU2xZNjE2dmRuYnlhLWhVa3AwNkpQQ0J0X2ZrRXZ3QQ?oc=5\" target=\"_blank\">Animal Welfare Group Pressure Mondelez Over Cage-Free Egg Commitments",
-   "published": "2026-12-14T02:37:38+00:00"
+   "title": "Modi, Israel’s new PM Eisenkot discuss West Asia; vow to deepen strategic ties, push free trade agreement - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlBONU9XS01VblZaSk8wa3UzOFRoUlFmSDBpYVFSNk5CM1I5aFQ4dWtqSjBSa3k5ZUl0Q0liemk0aE53cVlUdm52a1BVTlBQaUNsN3BJeTlKcmZwNkI3clNGaWdIQWN1WFZLNDFfSlhLUUNvdHRfNmRCR2dHdFN6N3ZFakpRblp5Mnc0a09OVzdGMF9Sdm9nT2VJNWUzSHhiQkRpbTFEN3RiN2o1X3g1anUwS19uV2PSAbsBQVVfeXFMTTNjR3o2d2xoR0F3WXpadU5FNVJpYnZJeTN0LVZPamRhM09iR2dJd1JPRk5CVTBlaFNrTDZBT2I1bGNpanBucmNpa0FaZXQ4QVczWDNMdkQxd21VMi1QcUJYbVprVkdvSDBvaDNBbEV4UmFWRWk2SUtKcThFZzFvVnJJTk5wSkFOdzNYVkNmOW5iZmtaQThXSGtfYktzaXh0MFVZQjF4TE1LdGM5WERFU2RfZUp0SXh6bTZpcw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlBONU9XS01VblZaSk8wa3UzOFRoUlFmSDBpYVFSNk5CM1I5aFQ4dWtqSjBSa3k5ZUl0Q0liemk0aE53cVlUdm52a1BVTlBQaUNsN3BJeTlKcmZwNkI3clNGaWdIQWN1WFZLNDFfSlhLUUNvdHRfNmRCR2dHdFN6N3ZFakpRblp5Mnc0a09OVzdGMF9Sdm9nT2VJNWUzSHhiQkRpbTFEN3RiN2o1X3g1anUwS19uV2PSAbsBQVVfeXFMTTNjR3o2d2xoR0F3WXpadU5FNVJpYnZJeTN0LVZPamRhM09iR2dJd1JPRk5CVTBlaFNrTDZBT2I1bGNpanBucmNpa0",
+   "published": "2026-12-18T14:39:20+00:00"
   },
   {
    "source": "自由亚洲",
@@ -19565,19 +19576,19 @@
    "source": "自由亚洲",
    "side": "B",
    "tier": "P3",
-   "title": "Shōtengai Christmas market at Coal Drops Yard: dates, hours and what to expect - London x London",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOC1ueEFvTVBUUE4ySEZSOEY1d3VvV20tZjdaWmlSaXk1cW13VVV6V1VzSncteEdESVVEb0x1T0E1OWJwbnpYUlNuczlkNngtRmV5YlhBRmNFbGIwUU9Yc0hmcXRoSi0wRHR6NEhoTk5NRkxSWEtKRHc4UE91RnpPVnhyMlV2UQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPOC1ueEFvTVBUUE4ySEZSOEY1d3VvV20tZjdaWmlSaXk1cW13VVV6V1VzSncteEdESVVEb0x1T0E1OWJwbnpYUlNuczlkNngtRmV5YlhBRmNFbGIwUU9Yc0hmcXRoSi0wRHR6NEhoTk5NRkxSWEtKRHc4UE91RnpPVnhyMlV2UQ?oc=5\" target=\"_blank\">Shōtengai Christmas market at Coal Drops Yard: dates, hours and what to expect</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">London x London</font>",
-   "published": "2026-12-15T11:18:27+00:00"
+   "title": "Indonesia cuts free meals budget by another $1.4 billion to ease fiscal pressures, Asia News - AsiaOne.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUE54SEtxSV9SallONU51Q1d5cXFkaVBtNkJIdVZROW5McnMxaTlTci1CQ3VqNEVwZGhrdU5aQ2pIckZfMEdTaklRM2F2SjloRnR0ZnhGRHJpUjlpUHB5LUdLTUlsWVNnWmVaQnJQa3N2dzRfMkl2VWpXaS1ZUWJXRzYzekozVEp1Sk9VWXBuM19RajNMV0EyWEQ1cUpndlJfOE5MZg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPUE54SEtxSV9SallONU51Q1d5cXFkaVBtNkJIdVZROW5McnMxaTlTci1CQ3VqNEVwZGhrdU5aQ2pIckZfMEdTaklRM2F2SjloRnR0ZnhGRHJpUjlpUHB5LUdLTUlsWVNnWmVaQnJQa3N2dzRfMkl2VWpXaS1ZUWJXRzYzekozVEp1Sk9VWXBuM19RajNMV0EyWEQ1cUpndlJfOE5MZg?oc=5\" target=\"_blank\">Indonesia cuts free meals budget by another $1.4 billion to ease fiscal pressures, Asia News</a>&nbsp;&nb",
+   "published": "2026-12-18T06:53:07+00:00"
   },
   {
    "source": "自由亚洲",
    "side": "B",
    "tier": "P3",
-   "title": "Indonesia cuts free meals budget by another $1.4 billion to ease fiscal pressures, Asia News - AsiaOne.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUE54SEtxSV9SallONU51Q1d5cXFkaVBtNkJIdVZROW5McnMxaTlTci1CQ3VqNEVwZGhrdU5aQ2pIckZfMEdTaklRM2F2SjloRnR0ZnhGRHJpUjlpUHB5LUdLTUlsWVNnWmVaQnJQa3N2dzRfMkl2VWpXaS1ZUWJXRzYzekozVEp1Sk9VWXBuM19RajNMV0EyWEQ1cUpndlJfOE5MZg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPUE54SEtxSV9SallONU51Q1d5cXFkaVBtNkJIdVZROW5McnMxaTlTci1CQ3VqNEVwZGhrdU5aQ2pIckZfMEdTaklRM2F2SjloRnR0ZnhGRHJpUjlpUHB5LUdLTUlsWVNnWmVaQnJQa3N2dzRfMkl2VWpXaS1ZUWJXRzYzekozVEp1Sk9VWXBuM19RajNMV0EyWEQ1cUpndlJfOE5MZg?oc=5\" target=\"_blank\">Indonesia cuts free meals budget by another $1.4 billion to ease fiscal pressures, Asia News</a>&nbsp;&nb",
-   "published": "2026-12-18T06:53:07+00:00"
+   "title": "Best free virtual cards for freelancers and businesses [2027] - WorldFirst",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdG1YVkQtOUtyOVM1Rlg0MC1CbU5qUWxRUS1XSlZaS0xxdXd5NlZ6REtKcS1tVGpwS283RG5fU3UydXpkd0NKTURwczBJcHZXQlVFSFFFS1NrTk9DR01mS290SFg3Vk1KVjh4emppakp3RkM3RkVSWDFMaGY0cF80X3pQZEVYVkVERmlOaUg2STVubDhaLUE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOdG1YVkQtOUtyOVM1Rlg0MC1CbU5qUWxRUS1XSlZaS0xxdXd5NlZ6REtKcS1tVGpwS283RG5fU3UydXpkd0NKTURwczBJcHZXQlVFSFFFS1NrTk9DR01mS290SFg3Vk1KVjh4emppakp3RkM3RkVSWDFMaGY0cF80X3pQZEVYVkVERmlOaUg2STVubDhaLUE?oc=5\" target=\"_blank\">Best free virtual cards for freelancers and businesses [2027]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WorldFirst</font>",
+   "published": "2026-12-18T21:03:30+00:00"
   },
   {
    "source": "财新",
@@ -19803,15 +19814,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSng5V2VSX1FHTjYtOWVxZjR2UXhXOExCR2ZmajZjV2pveXBZN1RZdmNhWEUtZmtRRnFIRFJDVjZJWXpPMFhhdUN4S0x4S3lpNzZJ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSng5V2VSX1FHTjYtOWVxZjR2UXhXOExCR2ZmajZjV2pveXBZN1RZdmNhWEUtZmtRRnFIRFJDVjZJWXpPMFhhdUN4S0x4S3lpNzZJ?oc=5\" target=\"_blank\">广钢气体：拟定增募资不超20亿元 用于电子大宗气站建设等项目</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
    "published": "2026-12-18T10:47:47+00:00"
-  },
-  {
-   "source": "第一财经",
-   "side": "C",
-   "tier": "P1",
-   "title": "今日共32只个股发生大宗交易，总成交5.85亿元 - 第一财经",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nemJ5TzBKVTRLTExZNDY1eUxEMXhaOUlDLVFSRFI1TVpwZlkxWTZtWXNoZGg3ZVdtMDNZckRYZ1JoZlltLTJGRG5hTXV2MzltdWFz?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nemJ5TzBKVTRLTExZNDY1eUxEMXhaOUlDLVFSRFI1TVpwZlkxWTZtWXNoZGg3ZVdtMDNZckRYZ1JoZlltLTJGRG5hTXV2MzltdWFz?oc=5\" target=\"_blank\">今日共32只个股发生大宗交易，总成交5.85亿元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
-   "published": "2026-12-18T09:49:36+00:00"
   },
   {
    "source": "第一财经",
@@ -20369,7 +20371,7 @@
    "title": "- 新华网",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE40cm5OTGhhaDQyaEc0OGN5NjBoNTdDRUloMHM4aWlrQklVWDFoYlhCazhkb19tamZSNEZ2SThqNEd5Y1lEMkVuSkV3?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE40cm5OTGhhaDQyaEc0OGN5NjBoNTdDRUloMHM4aWlrQklVWDFoYlhCazhkb19tamZSNEZ2SThqNEd5Y1lEMkVuSkV3?oc=5\" target=\"_blank\"></a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网</font>",
-   "published": "2026-12-18T18:49:48+00:00"
+   "published": "2026-12-18T19:17:02+00:00"
   },
   {
    "source": "新华网-gnews",
@@ -21297,15 +21299,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DRlY0Ymk3MGVYcWZIdGFlRllJb2gtNUE0dkgyWVVIcXFnWDJ5YzdsSnlHYXMzZlVYeVhHalhIbl8tcnFoLWUyRDR5LWxqTzdKRkx5ZnBIS0U3bWYt?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DRlY0Ymk3MGVYcWZIdGFlRllJb2gtNUE0dkgyWVVIcXFnWDJ5YzdsSnlHYXMzZlVYeVhHalhIbl8tcnFoLWUyRDR5LWxqTzdKRkx5ZnBIS0U3bWYt?oc=5\" target=\"_blank\">Airbnb data may help predict evictions, researchers find</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
    "published": "2026-12-15T22:50:11+00:00"
-  },
-  {
-   "source": "EurekAlert",
-   "side": "C",
-   "tier": "P2",
-   "title": "8.5 million US dollars for a new drug candidate against pneumonia - EurekAlert!",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92eUNQNXpQUU1XVjF1TE8wRmh2Q1F5bkNqRjZjUDFhUXBSSnJac1RVNlF4NkxTN2E4M0lCOWdFRnlkLVAzUW0tYzI4R0lkZnhfeWNwME5DWkRVc1VX?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE92eUNQNXpQUU1XVjF1TE8wRmh2Q1F5bkNqRjZjUDFhUXBSSnJac1RVNlF4NkxTN2E4M0lCOWdFRnlkLVAzUW0tYzI4R0lkZnhfeWNwME5DWkRVc1VX?oc=5\" target=\"_blank\">8.5 million US dollars for a new drug candidate against pneumonia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EurekAlert!</font>",
-   "published": "2026-12-18T07:08:46+00:00"
   },
   {
    "source": "EurekAlert",
@@ -22427,6 +22420,15 @@
    "source": "Fastmarkets",
    "side": "C",
    "tier": "P2",
+   "title": "EU bans exports of black mass outside OECD; trading activity picks up ahead of deadline - Fastmarkets",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObS1tcmp6Tzh1WWNjY3V3NXdwQ3hwTFBJSnBPaGU2czNnNG1MdHViZEN0QWN3dGlpbGlmR19nY1lHaE5zN0FkdWVuVGl5Yk11ejd4RlRmX0FGU2pXaFQ4bjJ6azhndDE1TlowVXY2ZjZNLVZLdzZEb3N5aXVxZ0NpTGJuWTlkanlRTEhHTllnNlY3VlZSMDlTblhSUDhhSFl6aHVjaXd2T0FMYlpJR1A2azhJUHM0dWN3MjVPQnd4RmhGUQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxObS1tcmp6Tzh1WWNjY3V3NXdwQ3hwTFBJSnBPaGU2czNnNG1MdHViZEN0QWN3dGlpbGlmR19nY1lHaE5zN0FkdWVuVGl5Yk11ejd4RlRmX0FGU2pXaFQ4bjJ6azhndDE1TlowVXY2ZjZNLVZLdzZEb3N5aXVxZ0NpTGJuWTlkanlRTEhHTllnNlY3VlZSMDlTblhSUDhhSFl6aHVjaXd2T0FMYlpJR1A2azhJUHM0dWN3MjVPQnd4RmhGUQ?oc=5\" target=\"_blank\">EU bans exports of black mass outside OECD; trading activity pick",
+   "published": "2026-12-11T09:14:55+00:00"
+  },
+  {
+   "source": "Fastmarkets",
+   "side": "C",
+   "tier": "P2",
    "title": "Publication of Fastmarkets’ steel scrap No1 busheling, delivered mill Chicago assessment on Monday December 7, 2026 - Fastmarkets",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcGszSXJKQjY1OXBHY2JiQlJMNWpsS1BzajNmdXdtVlRvSFM0dktZN1RBc3FqNnJqcmlzc3hzMFRMWThaMHhlbFMzb191cEJzR2ZKUm10TU01N1BWMFpVUUJJUmtTajZuTHg1a2J0aFV0aFFqZUtTVHVTOWhtOE9PNDZIR2UxTl9kLVB0MWR4eDVfNVFGYmtHOXJuamtHSlFDcU9BN3hWREhGNFJDWGFKZW5SZTc3R0RiS3FfTk5ITVJJcVRrZDZqSWplaDk2MGhGSmdUY1RNX1Z5aFJEWFY1TFh6Vlc?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcGszSXJKQjY1OXBHY2JiQlJMNWpsS1BzajNmdXdtVlRvSFM0dktZN1RBc3FqNnJqcmlzc3hzMFRMWThaMHhlbFMzb191cEJzR2ZKUm10TU01N1BWMFpVUUJJUmtTajZuTHg1a2J0aFV0aFFqZUtTVHVTOWhtOE9PNDZIR2UxTl9kLVB0MWR4eDVfNVFGYmtHOXJuamtHSlFDcU9BN3hWREhGNFJDWGFKZW5SZTc3R0RiS3FfTk5ITVJJcVRrZDZqSWplaDk2MGhGSmdUY1RNX1Z5aFJEWFY1TFh6Vlc?oc=5\" target=\"_blank\">Publication of Fastm",
@@ -22521,15 +22523,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VheHdDMEl3RUt5LXRwbWNGTEpwY201VWF0SGpMVmswQzg2dENfbDVCcUpEX3RIYlpic21tUEJIZThVVGc3c0daZ3BGb3NoekxHOEg5LVhicDcxSEprcE9NUGVxeHE4ZFJuQUpsQS1kVkJ4OGstZlAxT0Fzb3dXTmY3YVZrSDJtOUtlVFlUeVprcHRjd2xneUxNVWtVU3ZQRS1GMFlfMHFkZzBrc19uam9QNWE?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VheHdDMEl3RUt5LXRwbWNGTEpwY201VWF0SGpMVmswQzg2dENfbDVCcUpEX3RIYlpic21tUEJIZThVVGc3c0daZ3BGb3NoekxHOEg5LVhicDcxSEprcE9NUGVxeHE4ZFJuQUpsQS1kVkJ4OGstZlAxT0Fzb3dXTmY3YVZrSDJtOUtlVFlUeVprcHRjd2xneUxNVWtVU3ZQRS1GMFlfMHFkZzBrc19uam9QNWE?oc=5\" target=\"_blank\">Fastmarkets proposes to discontinue meat and bone meal, ruminant, fob Illinois</a>&n",
    "published": "2026-12-07T18:09:16+00:00"
-  },
-  {
-   "source": "Fastmarkets",
-   "side": "C",
-   "tier": "P2",
-   "title": "Correction to UK stainless steel scrap price assessment - Fastmarkets",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmdKN2JCSnJVMzc1Z21ueW0xWmlwSmtQTXhlSTNScU44VThweGNDcXVjY0o3U29rY3lBcWpNUzhObjV2T2pjWmdBdU5wclRqbW42bGNqNHVFLUwtNS0xdzRSRmdZVklOTWkyVlN4bWU2M1hKMlVKSWZQS3k3c2psYVZWYVM1NEF0R1ZPM3c2OWJmUFpWR1V4MA?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmdKN2JCSnJVMzc1Z21ueW0xWmlwSmtQTXhlSTNScU44VThweGNDcXVjY0o3U29rY3lBcWpNUzhObjV2T2pjWmdBdU5wclRqbW42bGNqNHVFLUwtNS0xdzRSRmdZVklOTWkyVlN4bWU2M1hKMlVKSWZQS3k3c2psYVZWYVM1NEF0R1ZPM3c2OWJmUFpWR1V4MA?oc=5\" target=\"_blank\">Correction to UK stainless steel scrap price assessment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fastmarkets</font>",
-   "published": "2026-12-18T17:55:21+00:00"
   },
   {
    "source": "ChinaTalk",
@@ -23903,15 +23896,6 @@
    "source": "AIGovernance",
    "side": "C",
    "tier": "P1",
-   "title": "AI safety specialist Irregular closes $200M investment - SiliconANGLE",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0VWclNtREdlN3RmaUdQMVFzNkpaSFgtM3lXRDlDTm1vUGJsSE1CUTlRRG9UbndWWlJmTTZkRmYxN0taQzNJUW5rS1RmWnJjd2E0QU82ZW5TOFFiZC1fLUE5ZGEySWg5bjVxU2VXNkNaS0xYX0pEakdkdzFJZTRrNWRTek1aU0RMWDRibHE3SGtuZUhF?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0VWclNtREdlN3RmaUdQMVFzNkpaSFgtM3lXRDlDTm1vUGJsSE1CUTlRRG9UbndWWlJmTTZkRmYxN0taQzNJUW5rS1RmWnJjd2E0QU82ZW5TOFFiZC1fLUE5ZGEySWg5bjVxU2VXNkNaS0xYX0pEakdkdzFJZTRrNWRTek1aU0RMWDRibHE3SGtuZUhF?oc=5\" target=\"_blank\">AI safety specialist Irregular closes $200M investment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
-   "published": "2026-12-15T23:35:00+00:00"
-  },
-  {
-   "source": "AIGovernance",
-   "side": "C",
-   "tier": "P1",
    "title": "The G20’s push for AI safety faces an uphill battle - Fast Company",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzVnMHg0MFhRenZ2d1VGS2FPRi12V0ZJYnF4RjRrWldzWTJpWlhSZ0UyaFliSnhodXR1VWRGNnhwX1pNYTNlcGZuaHphb1lSVGkxOTdONVFpbUtYZ0VPU2RKRlhZV2IybmR5d2pxd21WZ0I1M3FxdGhnTzZlOXp0YWdnamxoQQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzVnMHg0MFhRenZ2d1VGS2FPRi12V0ZJYnF4RjRrWldzWTJpWlhSZ0UyaFliSnhodXR1VWRGNnhwX1pNYTNlcGZuaHphb1lSVGkxOTdONVFpbUtYZ0VPU2RKRlhZV2IybmR5d2pxd21WZ0I1M3FxdGhnTzZlOXp0YWdnamxoQQ?oc=5\" target=\"_blank\">The G20’s push for AI safety faces an uphill battle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fast Company</font>",
@@ -23970,6 +23954,15 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamVqekNkYzVCcVVqTW5aLWNNdmVfOUFHV0NreDlfOFEyOVA2QS00MEN3bXE4VDQ5d29JeWVzTFhtZ1V1bm1EZ1BXNkRXNWZGXzVkVF9WRFJkXzVvcmZ0aVlvcm5KQmx3WklTRVd1WVpTZFpfYlVhRWhidXJ0cG9SQlJKUDdsaWtUeThVVTVPWWFVbTFUdFJybE44Tk5XQWplQ2t4dWRCY0xJOWxKS01NZGFoX2VjZHYxOFo0RjlqM2pBT1FIN1JkZ2pjT25QMW5QSDln?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamVqekNkYzVCcVVqTW5aLWNNdmVfOUFHV0NreDlfOFEyOVA2QS00MEN3bXE4VDQ5d29JeWVzTFhtZ1V1bm1EZ1BXNkRXNWZGXzVkVF9WRFJkXzVvcmZ0aVlvcm5KQmx3WklTRVd1WVpTZFpfYlVhRWhidXJ0cG9SQlJKUDdsaWtUeThVVTVPWWFVbTFUdFJybE44Tk5XQWplQ2t4dWRCY0xJOWxKS01NZGFoX2VjZHYxOFo0RjlqM2pBT1FIN1JkZ2pjT25QMW5QSDln?oc=5\" target=\"_blank\">Americans largely worry AI regulation won’t",
    "published": "2026-12-18T15:02:13+00:00"
+  },
+  {
+   "source": "AIGovernance",
+   "side": "C",
+   "tier": "P1",
+   "title": "Four states are suing AI giants. New Mexico's attorney general explains why - NPR",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTROaHVfZ0R5R1FZbzFrUzlMX3owb1EwM2pKNWwxQWZTUVNGQTZGaWdtTi11WWkydDBoeGFCNElURzRURDhuTWdiMVFUM3lZSlFJUkVBQkFVVlZ5YUtnR3BLMWVJMUNxdGJQRUhIdng5aGc1eDdjWmVMR1R6azZBUTJaU2dvaHBZVno2azBRQ1NqUzZSWmVLbno1Sm5Cd0NfN09na3RtVzNxRUk5YWFsTFNKMVo?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTROaHVfZ0R5R1FZbzFrUzlMX3owb1EwM2pKNWwxQWZTUVNGQTZGaWdtTi11WWkydDBoeGFCNElURzRURDhuTWdiMVFUM3lZSlFJUkVBQkFVVlZ5YUtnR3BLMWVJMUNxdGJQRUhIdng5aGc1eDdjWmVMR1R6azZBUTJaU2dvaHBZVno2azBRQ1NqUzZSWmVLbno1Sm5Cd0NfN09na3RtVzNxRUk5YWFsTFNKMVo?oc=5\" target=\"_blank\">Four states are suing AI giants. New Mexico's attorney general explains why</a>&nbsp",
+   "published": "2026-12-17T09:26:44+00:00"
   },
   {
    "source": "StandardsWatch",
@@ -24263,15 +24256,6 @@
    "source": "中央社",
    "side": "B",
    "tier": "P2",
-   "title": "貝爾威勒掛牌上市徐瑞瑛：力拓機器人、航太等市場| 證券 - 中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNOVAtUWVkSlMwX0FRaHZnRHJpaEdxVUNwMnhzUjl0NDBKMjdDYkVBOERlNThHZzZ6ZnVFUTB2b3B5ZUtNZ3FwbFZsaHlDOGFhT2JXVDJGYVVuU2RpaVE?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNOVAtUWVkSlMwX0FRaHZnRHJpaEdxVUNwMnhzUjl0NDBKMjdDYkVBOERlNThHZzZ6ZnVFUTB2b3B5ZUtNZ3FwbFZsaHlDOGFhT2JXVDJGYVVuU2RpaVE?oc=5\" target=\"_blank\">貝爾威勒掛牌上市徐瑞瑛：力拓機器人、航太等市場| 證券</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font>",
-   "published": "2026-12-18T03:59:00+00:00"
-  },
-  {
-   "source": "中央社",
-   "side": "B",
-   "tier": "P2",
    "title": "日本央行升息至1.5% 利率創31年來新高| 國際 - 中央社 CNA",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWHNWMmxaNGpNWW9Gc0puMlRIRW1CcVV2THNSNzFSVjVxSXJuX3NmQkJ5Z3JCSHdONzIxRTd6b2FtWElaN1AtMVdzLUpaZmJYNkRZNzNuOVRialZRRWhN?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWHNWMmxaNGpNWW9Gc0puMlRIRW1CcVV2THNSNzFSVjVxSXJuX3NmQkJ5Z3JCSHdONzIxRTd6b2FtWElaN1AtMVdzLUpaZmJYNkRZNzNuOVRialZRRWhN?oc=5\" target=\"_blank\">日本央行升息至1.5% 利率創31年來新高| 國際</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font>",
@@ -24332,6 +24316,15 @@
    "published": "2026-12-18T06:00:00+00:00"
   },
   {
+   "source": "中央社",
+   "side": "B",
+   "tier": "P2",
+   "title": "台股開盤漲763.21點 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14LVdOMW1IRXUwdzhZUHhHeW11T1pmeG9iQWR3dkppUG05WVFCWXVkNHhfcXJrbldNSWoyRllmaVNoMFRyRjdLLVhHa1NlSkRULVlmM2VYaV9wdkIwRHc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE14LVdOMW1IRXUwdzhZUHhHeW11T1pmeG9iQWR3dkppUG05WVFCWXVkNHhfcXJrbldNSWoyRllmaVNoMFRyRjdLLVhHa1NlSkRULVlmM2VYaV9wdkIwRHc?oc=5\" target=\"_blank\">台股開盤漲763.21點</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font>",
+   "published": "2026-12-18T01:05:00+00:00"
+  },
+  {
    "source": "明报",
    "side": "B",
    "tier": "P2",
@@ -24384,6 +24377,15 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1h1S3gxbFBvSmtoSEotaXFqQ3R4bHY3XzBZN2cyU1B2YldzR1FfUFQ4YnBiUVRXaFZZZFI0S0wwNmQyaUt2Z1NYZ09oWUU1aVAtaDhydFlGNTFlV1RqS3JHN1dyTUhnWkJBbmpWclJQQlUtdHc2T1U2a3ljOU8tM21qZ2xLdk9xb0cxRHlLREJWaGs?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1h1S3gxbFBvSmtoSEotaXFqQ3R4bHY3XzBZN2cyU1B2YldzR1FfUFQ4YnBiUVRXaFZZZFI0S0wwNmQyaUt2Z1NYZ09oWUU1aVAtaDhydFlGNTFlV1RqS3JHN1dyTUhnWkJBbmpWclJQQlUtdHc2T1U2a3ljOU8tM21qZ2xLdk9xb0cxRHlLREJWaGs?oc=5\" target=\"_blank\">作家專欄 - 20261217 - 每日明報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">明報新聞網</font>",
    "published": "2026-12-17T18:10:02+00:00"
+  },
+  {
+   "source": "明报",
+   "side": "B",
+   "tier": "P2",
+   "title": "汪明荃為海馬牌拍攝全新廣告雙方合作38載 見證品牌成長 - 生活 POWER-UP",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdE9fZWx2YURLRHFCeUJLbUgtSlAwbFo5NFRidjV6RjBWZmVyckw0VkNhaWdVRnlEa0RsRGZIVEVvNjBHTXIxckF3Y29Nb01GQTJTa3dpdnlySk5YeVJEOWE5Sk41b21XZjlheHhKeHpFeWZCbTBrbzVmMWNPUWVQdlZpWWsxc1NZMTBINlFhQVYxZmxGZGZNRXhtS29mX2diY2RkWFFvN28yVUV4Nm5LdUNNV0E1R3R0cnNlcDFjbVVfRjhmdnEyV1lBSjNmNU9xc1JHbmtQTzVfYmZrQlVIOXpCZEFLQWFiWnR5ekM4M1FfQ3NUWHZ2VHc3eG05ZTNOSEN2WTl4WEJaZTFqTkpFNDhBUVhxZ3JRcG51d3hZTDYwVnp6WnpRcTgtVHdqM1JGUldPd2pMeklQdW85a2pScFB4OA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdE9fZWx2YURLRHFCeUJLbUgtSlAwbFo5NFRidjV6RjBWZmVyckw0VkNhaWdVRnlEa0RsRGZIVEVvNjBHTXIxckF3Y29Nb01GQTJTa3dpdnlySk5YeVJEOWE5Sk41b21XZjlheHhKeHpFeWZCbTBrbzVmMWNPUWVQdlZpWWsxc1NZMTBINlFhQVYxZmxGZGZNRXhtS29mX2diY2RkWFFvN28yVUV4Nm5LdUNNV0E1R3R0cnNlcDFjbVVfRjhmdnEyV1lBSjNmNU9xc1JHbmtQTzVfYmZrQlVIOXpCZEFLQWFiWnR5ekM4M1FfQ3NUWHZ2VHc3eG05ZTNOSEN2WT",
+   "published": "2026-12-18T21:00:00+00:00"
   },
   {
    "source": "明报",
@@ -24501,15 +24503,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03VzV3TDdqalFSaUsyMFBRZlpvU1RXZkIyX1pxZVg5eHljTGhNZy16ZnFES0lJZ2ZudkZKZzZkZlZlT1FlNk5acWhRYVQ0U2c3LUlMWU55ckRseW5NV3ZqT3RrdHRKV0U5NGt0WVpNQ085TGdidHdxeXE3SQ?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE03VzV3TDdqalFSaUsyMFBRZlpvU1RXZkIyX1pxZVg5eHljTGhNZy16ZnFES0lJZ2ZudkZKZzZkZlZlT1FlNk5acWhRYVQ0U2c3LUlMWU55ckRseW5NV3ZqT3RrdHRKV0U5NGt0WVpNQ085TGdidHdxeXE3SQ?oc=5\" target=\"_blank\">觀點 - 20261218 - 每日明報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">明報新聞網</font>",
    "published": "2026-12-18T19:02:57+00:00"
-  },
-  {
-   "source": "明报",
-   "side": "B",
-   "tier": "P2",
-   "title": "中美關稅休戰延期 結構性矛盾難解 美擬禁華車輸入15年 外交部促尊重市場 - 20261218 - 中國 - 明報新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPOHQ2eWhEbDVmMVppcEpWdTVobVFNZjBCUVRPOFNHTHJ1ZldOV0xOSnpKNXplLVF6VHlxNFNWTUZWazlUZ0xMUWRWN2RJLXMzSk5rR0xpLUI2dHc0cE9nOUtWc2JEOUdYQ0xtWnRURndXeU9hLWt6MU9Jd05IYlI5VFRFeWtoYU45YXFIVHl6U2k2aTcyc2lMdU5nZmtFNVBXcmh0S3Jucm1zS1kwVVp0Ukd4aDYxaHlHVUJrYTVTMUhYQVpRM2pZeUR3TzFUTEZxcjZzMWV1MDdMUTlsN21UZlBWekEwSFYwLU03bUJxeWFnT1YxeGJ5eTlPeGF3VVU4V3dLeWFMWlVidzgtXzFDRmVqTTlveXg4UVgwZzd4ckN0aG8zRGVKeHV5Yl92OHBIbG9iQXJJOGNWc3U4NUpvek9KLVhEQ1ZzM2JaeHRqZU9DbDEycVM0bDdBWXhETGJyQlVKU0RHbldZdy11akJVT29mZm1DRHVQeTJSd0VaSEo0clUwN252SDdSbFFTcnZVaWRJQzF1WTM5bWdlTEc2bF9OY0FIVkZ0Rm1rWURBcDdodUhsRFJndVY1M3RnV0NYYkdvZ0JGcVdfV01XdUZtUmhKY1IxODNzbHhQMkMwTHhNZnFPbWd4QlBhdUdyRUxwM25xczBwemN3OEpNVU5VNXpnYlA2U3FGc0E?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiigRBVV95cUxPOHQ2eWhEbDVmMVppcEpWdTVobVFNZjBCUVRPOFNHTHJ1ZldOV0xOSnpKNXplLVF6VHlxNFNWTUZWazlUZ0xMUWRWN2RJLXMzSk5rR0xpLUI2dHc0cE9nOUtWc2JEOUdYQ0xtWnRURndXeU9hLWt6MU9Jd05IYlI5VFRFeWtoYU45YXFIVHl6U2k2aTcyc2lMdU5nZmtFNVBXcmh0S3Jucm1zS1kwVVp0Ukd4aDYxaHlHVUJrYTVTMUhYQVpRM2pZeUR3TzFUTEZxcjZzMWV1MDdMUTlsN21UZlBWekEwSFYwLU03bUJxeWFnT1YxeGJ5eTlPeGF3VVU4V3dLeW",
-   "published": "2026-12-17T20:32:13+00:00"
   },
   {
    "source": "日经中文",
@@ -24677,19 +24670,19 @@
    "source": "日经中文",
    "side": "B",
    "tier": "P1",
-   "title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUZMOFB0MWlKZWJCd3JHSmU2MnFNUE5jY09talAzUWtyd2FPSEllYUdaN0NfNWNlSkdXa3dySzl6aUtIa2pJbGdhLWsxdHR2ZmlobzZWZFB2dFVYendhOWR1c1ZmSXZaLWwteVpNU19VelZSTDVOZmxZNGRzWmJfaWJNZVZRQ3BxN2d0WG9IRUhfeURuZDZYQWxUUEhGNDlwbEFLempPNGRTaEt5QThR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUZMOFB0MWlKZWJCd3JHSmU2MnFNUE5jY09talAzUWtyd2FPSEllYUdaN0NfNWNlSkdXa3dySzl6aUtIa2pJbGdhLWsxdHR2ZmlobzZWZFB2dFVYendhOWR1c1ZmSXZaLWwteVpNU19VelZSTDVOZmxZNGRzWmJfaWJNZVZRQ3BxN2d0WG9IRUhfeURuZDZYQWxUUEhGNDlwbEFLempPNGRTaEt5QThR?oc=5\" target=\"_blank\">South Korea's SK Hynix to build first-ever Japan chip fab</a>&nbsp;&nbsp;<font color=\"#6f6f",
-   "published": "2026-12-14T21:42:00+00:00"
+   "title": "China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy - Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2ZoV2JjeDdJc0xBaVZkVlZQRTk0LW1zSUg5cjl1MTdLZVRoSF9HTDE0Zk5Ja1hTSEpDajdRLXBNVEhMbG9TNmVVNnFSWG9nU1NlUGN2TTM1Z3lPdUdIcU1nWlVsQ25BelF6VDZWMWM3SWhlMmUzcURZQUYxZ1V3Vm8wU1l0cFdVWUl0NTlsR2UtRjFQcndkV0dTQnBINU95WVBHYzkycUpXblFMaE5lTXlxWms?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2ZoV2JjeDdJc0xBaVZkVlZQRTk0LW1zSUg5cjl1MTdLZVRoSF9HTDE0Zk5Ja1hTSEpDajdRLXBNVEhMbG9TNmVVNnFSWG9nU1NlUGN2TTM1Z3lPdUdIcU1nWlVsQ25BelF6VDZWMWM3SWhlMmUzcURZQUYxZ1V3Vm8wU1l0cFdVWUl0NTlsR2UtRjFQcndkV0dTQnBINU95WVBHYzkycUpXblFMaE5lTXlxWms?oc=5\" target=\"_blank\">China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy</a>&nbsp;&n",
+   "published": "2026-12-14T06:53:00+00:00"
   },
   {
    "source": "日经中文",
    "side": "B",
    "tier": "P1",
-   "title": "China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy - Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2ZoV2JjeDdJc0xBaVZkVlZQRTk0LW1zSUg5cjl1MTdLZVRoSF9HTDE0Zk5Ja1hTSEpDajdRLXBNVEhMbG9TNmVVNnFSWG9nU1NlUGN2TTM1Z3lPdUdIcU1nWlVsQ25BelF6VDZWMWM3SWhlMmUzcURZQUYxZ1V3Vm8wU1l0cFdVWUl0NTlsR2UtRjFQcndkV0dTQnBINU95WVBHYzkycUpXblFMaE5lTXlxWms?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2ZoV2JjeDdJc0xBaVZkVlZQRTk0LW1zSUg5cjl1MTdLZVRoSF9HTDE0Zk5Ja1hTSEpDajdRLXBNVEhMbG9TNmVVNnFSWG9nU1NlUGN2TTM1Z3lPdUdIcU1nWlVsQ25BelF6VDZWMWM3SWhlMmUzcURZQUYxZ1V3Vm8wU1l0cFdVWUl0NTlsR2UtRjFQcndkV0dTQnBINU95WVBHYzkycUpXblFMaE5lTXlxWms?oc=5\" target=\"_blank\">China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy</a>&nbsp;&n",
-   "published": "2026-12-14T06:53:00+00:00"
+   "title": "Taipei mayor urges less China confrontation at joint forum with Shanghai - Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXdlUU9KNkhHRFl6aFhMUzlwZ1NPTDNDZ0RQSkJHbFYtal9TckRNcWsySDlQVVh1anVYZy1nMzYzX19kZklSX1dUanR4c3Nwc0o3SUNaMmFkZ2hpWG0zd0lHSm9HV3pYeGxzUE51WTVmVWltd0RRUlE0UVJUVVRSRUcwUkU3UWtmdWlRTEZoVnNTdVJrQ1pMWUdObG9mbm9BakIyaUJZVElOYUZfRDhWdmRPQXUxUHJGNWltSTdLd1ZTUlh2aXo0azI3TVBRX3gyMllBZXRrSHF0U3NCa1E?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXdlUU9KNkhHRFl6aFhMUzlwZ1NPTDNDZ0RQSkJHbFYtal9TckRNcWsySDlQVVh1anVYZy1nMzYzX19kZklSX1dUanR4c3Nwc0o3SUNaMmFkZ2hpWG0zd0lHSm9HV3pYeGxzUE51WTVmVWltd0RRUlE0UVJUVVRSRUcwUkU3UWtmdWlRTEZoVnNTdVJrQ1pMWUdObG9mbm9BakIyaUJZVElOYUZfRDhWdmRPQXUxUHJGNWltSTdLd1ZTUlh2aXo0azI3TVBRX3gyMllBZXRrSHF0U3NCa1E?oc=5\" target=\"_blank\">Taipei mayor urges less Chin",
+   "published": "2026-12-16T03:47:00+00:00"
   },
   {
    "source": "法广中文",
@@ -24893,10 +24886,28 @@
    "source": "BBC中文-gnews",
    "side": "B",
    "tier": "P1",
+   "title": "Could Netflix US World Cup deal change sports rights landscape? - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5\" target=\"_blank\">Could Netflix US World Cup deal change sports rights landscape?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+   "published": "2026-12-18T18:24:59+00:00"
+  },
+  {
+   "source": "BBC中文-gnews",
+   "side": "B",
+   "tier": "P1",
    "title": "'A swarm of daily horrors': This AI wristband listened to my private conversations for weeks - BBC",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRldDVmtRSXNEVnh5Q1ZISU15Y2xqZVh6b0pyUmtKNnZlYjFzdjhxRFF4bjJTc29hb3JuNmZhV3htVG1SU3ZkTkp4SDRJUTlqc0NIZnVyTlBZdU15MTJPVTBoODlJTk5UbXlMUDdQcFN2eGZvWE5ZRWJMWU1YUGNlRlA0NnJHeFdXYmQ1cFVEZkRobncyQThsRkVSNTd1TERyMDhuZlF2ay1Wdw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRldDVmtRSXNEVnh5Q1ZISU15Y2xqZVh6b0pyUmtKNnZlYjFzdjhxRFF4bjJTc29hb3JuNmZhV3htVG1SU3ZkTkp4SDRJUTlqc0NIZnVyTlBZdU15MTJPVTBoODlJTk5UbXlMUDdQcFN2eGZvWE5ZRWJMWU1YUGNlRlA0NnJHeFdXYmQ1cFVEZkRobncyQThsRkVSNTd1TERyMDhuZlF2ay1Wdw?oc=5\" target=\"_blank\">'A swarm of daily horrors': This AI wristband listened to my private conversations for weeks</a>&",
    "published": "2026-12-18T10:49:00+00:00"
+  },
+  {
+   "source": "BBC中文-gnews",
+   "side": "B",
+   "tier": "P1",
+   "title": "The Prem: Newcastle 17-77 Bath: Finn Russell scores 32 points in demolition job - BBC",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMF9UV3prVDNMVUF0aWZPU0lkcWw5b3ZDeU1sZFJjbzZZZXJoM3NMcURXSDZDb0xGNVBBVE5XdkxQQmJUWnhXTUlPZk55SXdYM0Z6ZGNsQXJkZEdobEE1VFhRVHlqWDJTaVphdA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMF9UV3prVDNMVUF0aWZPU0lkcWw5b3ZDeU1sZFJjbzZZZXJoM3NMcURXSDZDb0xGNVBBVE5XdkxQQmJUWnhXTUlPZk55SXdYM0Z6ZGNsQXJkZEdobEE1VFhRVHlqWDJTaVphdA?oc=5\" target=\"_blank\">The Prem: Newcastle 17-77 Bath: Finn Russell scores 32 points in demolition job</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+   "published": "2026-12-18T22:08:18+00:00"
   },
   {
    "source": "BBC中文-gnews",
@@ -25001,15 +25012,6 @@
    "source": "BBC中文-gnews",
    "side": "B",
    "tier": "P1",
-   "title": "Could Netflix US World Cup deal change sports rights landscape? - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5\" target=\"_blank\">Could Netflix US World Cup deal change sports rights landscape?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-   "published": "2026-12-18T18:24:59+00:00"
-  },
-  {
-   "source": "BBC中文-gnews",
-   "side": "B",
-   "tier": "P1",
    "title": "How one AI tool is fuelling the 'chaos phase of cyber-security' - BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5\" target=\"_blank\">How one AI tool is fuelling the 'chaos phase of cyber-security'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
@@ -25041,15 +25043,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZHphU2dqVmFwXzdfQjJKZGJmMDFwTmg5OWJ5dncxSXV6MUVJckhGU2M0eEw3aVNYaVR5ZXp1Wlc2aGhZUFBYSU1MMnN5bFItdUg3V0N3Wl9jSGVGMS1wN3IyOGpwLVh3?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZHphU2dqVmFwXzdfQjJKZGJmMDFwTmg5OWJ5dncxSXV6MUVJckhGU2M0eEw3aVNYaVR5ZXp1Wlc2aGhZUFBYSU1MMnN5bFItdUg3V0N3Wl9jSGVGMS1wN3IyOGpwLVh3?oc=5\" target=\"_blank\">'Bring on relegation' - why some Man Utd fans want the drop</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
    "published": "2026-12-18T08:13:49+00:00"
-  },
-  {
-   "source": "BBC中文-gnews",
-   "side": "B",
-   "tier": "P1",
-   "title": "Crystal Palace: Thomas Frank rants about schedule - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sdXRzTmxmYmQydlpSNmpxRGpxNmVFemtTQnZjaEJGdEhMYzdBaURmM2Y3bUw2TUtLRmlpa2tBdTZUeEJ4cXZUNjczVlBjd3o4ZGhWdGVMelJmU1hwNVBfTEUxR1JSQzN3?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sdXRzTmxmYmQydlpSNmpxRGpxNmVFemtTQnZjaEJGdEhMYzdBaURmM2Y3bUw2TUtLRmlpa2tBdTZUeEJ4cXZUNjczVlBjd3o4ZGhWdGVMelJmU1hwNVBfTEUxR1JSQzN3?oc=5\" target=\"_blank\">Crystal Palace: Thomas Frank rants about schedule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-   "published": "2026-12-18T16:30:08+00:00"
   },
   {
    "source": "德国之声中文-gnews",
@@ -25226,10 +25219,10 @@
    "source": "德国之声中文-gnews",
    "side": "B",
    "tier": "P1",
-   "title": "Taliban - DW - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUDQwYmxKTFk2dVhmWnJ1UkNxNzdmWGJTUDdBanZKYnZZVlROWjRpZDVOZFFpeUF6UTJPQ0VIcklhbDdxeG9mTjhGRlM1a2t3UVVYVzFOckg5Zw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUDQwYmxKTFk2dVhmWnJ1UkNxNzdmWGJTUDdBanZKYnZZVlROWjRpZDVOZFFpeUF6UTJPQ0VIcklhbDdxeG9mTjhGRlM1a2t3UVVYVzFOckg5Zw?oc=5\" target=\"_blank\">Taliban - DW</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
-   "published": "2026-12-18T05:15:59+00:00"
+   "title": "Former Canadian Prime Minister Paul Martin dies at 88 - DW News - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlV0eXlkTTUtbkpBQUpqMFU2eHZlLWVab0tqb2RiSVhVc2plcUN5QUJGTGNZeTBWRnloUTlwSEtqaUp0RzdFWXRUdl9NcThhR0V3cHR0Uk5nTHhZU2NTQ05samRXWDhKcHp6RlpLak12bWVxeHozWUtmazJRT0t2Q1doRFNUUXRMRjdHTWlYX3lDb1JKekNtMTlDOGRLc1Jpd2JYSDBsVnhGZVRXYWE5eFJTMTU?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlV0eXlkTTUtbkpBQUpqMFU2eHZlLWVab0tqb2RiSVhVc2plcUN5QUJGTGNZeTBWRnloUTlwSEtqaUp0RzdFWXRUdl9NcThhR0V3cHR0Uk5nTHhZU2NTQ05samRXWDhKcHp6RlpLak12bWVxeHozWUtmazJRT0t2Q1doRFNUUXRMRjdHTWlYX3lDb1JKekNtMTlDOGRLc1Jpd2JYSDBsVnhGZVRXYWE5eFJTMTU?oc=5\" target=\"_blank\">Former Canadian Prime Minister Paul Martin dies at 88 - DW News</a>&nbsp;&nbsp;<font",
+   "published": "2026-12-18T22:22:45+00:00"
   },
   {
    "source": "纽约时报中文-gnews",
@@ -25619,159 +25612,6 @@
    "published": "2026-12-17T23:28:59+00:00"
   },
   {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标",
-   "link": "https://www.tmtpost.com/8246087.html",
-   "desc": "市场既愿意为新的“可能性”支付溢价，也着急在“确定性”落地前兑现一部分收益。",
-   "published": "2026-12-18T12:07:25+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "债务压顶、造血枯竭下陷资不抵债，珠海中富上演极限财务腾挪",
-   "link": "https://www.tmtpost.com/8246108.html",
-   "desc": "2.24 亿交易嵌套债抵与回租，变卖家底难解十年沉疴。",
-   "published": "2026-12-18T12:03:25+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "China’s ‘Silicon King’ Zhu Gongshan Under Investigation as GCL Empi Comes Under Scrutiny",
-   "link": "https://www.tmtpost.com/8246168.html",
-   "desc": "",
-   "published": "2026-12-18T12:02:06+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "China's Gaming User Base Hits Record 687 Million in 2026",
-   "link": "https://www.tmtpost.com/8246148.html",
-   "desc": "Revenue from games developed in China reached 323.827 billion yuan in 2026, up 11.24% from a year earlier. Overseas sales revenue of Chinese-developed games climbed 15.96% to a record $23.72 billion.",
-   "published": "2026-12-18T11:39:04+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "Seedance2.6上线在即，可视频赛道已经“变天”了",
-   "link": "https://www.tmtpost.com/8245807.html",
-   "desc": "价格战和时长战开打了。",
-   "published": "2026-12-18T11:31:29+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "星星人上春晚，泡泡玛特能反弹了吗？",
-   "link": "https://www.tmtpost.com/8245774.html",
-   "desc": "从年初Labubu敞开供货，到毛绒挂件超越手办挑起营收大梁，泡泡玛特越来越明显地在“卖稀缺”之外，开辟一条大众节庆和日常礼赠的新战线。",
-   "published": "2026-12-18T11:31:27+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "视频大模型，一年跑进决赛圈",
-   "link": "https://www.tmtpost.com/8245860.html",
-   "desc": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
-   "published": "2026-12-18T11:31:26+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "人工智能基础设施的另一面：从能力建设到价值体系构建",
-   "link": "https://www.tmtpost.com/8246124.html",
-   "desc": "超越五层蛋糕，重新思考智能时代的文明基座及安全体系。",
-   "published": "2026-12-18T11:14:45+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "机器人也有补贴了，中国会迎来下一个家电时代吗？",
-   "link": "https://www.tmtpost.com/8245518.html",
-   "desc": "从冰箱到机器人，中国制造还需要一场消费革命。",
-   "published": "2026-12-18T11:00:51+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "内存涨价把电视尺寸也逼大了",
-   "link": "https://www.tmtpost.com/8245540.html",
-   "desc": "内存和闪存涨价，让小尺寸电视的主板成本更难压低。厂商可能通过缩减配置或主推大屏来保利润，消费者选电视时也得重新权衡尺寸与配置。",
-   "published": "2026-12-18T11:00:49+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑",
-   "link": "https://www.tmtpost.com/8245726.html",
-   "desc": "过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。",
-   "published": "2026-12-18T11:00:47+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "护工月薪过万的背后，“一头在医院，一头在法院”",
-   "link": "https://www.tmtpost.com/8245716.html",
-   "desc": "护工月薪过万的背后，“一头在医院，一头在法院”",
-   "published": "2026-12-18T11:00:44+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
-   "link": "https://www.tmtpost.com/8245914.html",
-   "desc": "雅诗兰黛集团与上海市皮肤病医院联合创新实验室正式揭牌；THE NORTH FACE「新年开新路：北面羊年探索系列」活动于上海启幕。",
-   "published": "2026-12-18T10:27:11+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "短剧狂奔三年，活成了自己最想干掉的长视频",
-   "link": "https://www.tmtpost.com/8243638.html",
-   "desc": "短剧的草莽时代 结束了",
-   "published": "2026-12-18T10:24:41+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
-   "link": "https://www.tmtpost.com/8245745.html",
-   "desc": "为什么卖得越好的韩妆，越不期望人们记住它们的品牌？",
-   "published": "2026-12-18T10:24:24+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "“正常履职”四天后，AI算力新贵董事长全面辞任",
-   "link": "https://www.tmtpost.com/8244990.html",
-   "desc": "利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。",
-   "published": "2026-12-18T10:24:16+00:00"
-  },
-  {
-   "source": "钛媒体",
-   "side": "C",
-   "tier": "P2",
-   "title": "小米、美团、滴滴，为什么都盯上了同一种芯片？",
-   "link": "https://www.tmtpost.com/8245327.html",
-   "desc": "百亿资本，换道超车？",
-   "published": "2026-12-18T10:24:14+00:00"
-  },
-  {
    "source": "星洲日报",
    "side": "B",
    "tier": "P2",
@@ -25901,19 +25741,19 @@
    "source": "星洲日报",
    "side": "B",
    "tier": "P2",
-   "title": "Vinhomes Green Paradise assessment leads WCCD to create smart city certification framework for greenfield developments - Sin Chew Daily",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0FLbklpa1FycDFETkZUcDhSUDVKalJySXkxd2RFRGlRR3g0RldMZjJqaXJiVmVQaGZUR1p5Mk9Fd3l3cWN2VFhiOWI4YkcxX0s5RVp2MEt3VndpRFkySGlFUTFqTENzbWc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0FLbklpa1FycDFETkZUcDhSUDVKalJySXkxd2RFRGlRR3g0RldMZjJqaXJiVmVQaGZUR1p5Mk9Fd3l3cWN2VFhiOWI4YkcxX0s5RVp2MEt3VndpRFkySGlFUTFqTENzbWc?oc=5\" target=\"_blank\">Vinhomes Green Paradise assessment leads WCCD to create smart city certification framework for greenfield developments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sin Chew Daily</font>",
-   "published": "2026-12-18T05:40:00+00:00"
+   "title": "Average Interest-Free Instalment Transaction Value Falls 55% in Three Years: X Wallet and Storellet Bring Flexible Payment to Dining - Sin Chew Daily",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV2U2dlBsejJobzU2WkpkVi1DVHd6eTVmaklacFRwZDNqSGtCTkxVeDhmOTdhU2JvNy0tb0VJTDJWVW9samh2S2dDVUVaU2pSUlp4RHMzanlNSHY0MjhHZ0pLdHBKY296WDNpTklkSXljMXZoVTc4ZGtBc2lSNkU?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV2U2dlBsejJobzU2WkpkVi1DVHd6eTVmaklacFRwZDNqSGtCTkxVeDhmOTdhU2JvNy0tb0VJTDJWVW9samh2S2dDVUVaU2pSUlp4RHMzanlNSHY0MjhHZ0pLdHBKY296WDNpTklkSXljMXZoVTc4ZGtBc2lSNkU?oc=5\" target=\"_blank\">Average Interest-Free Instalment Transaction Value Falls 55% in Three Years: X Wallet and Storellet Bring Flexible Payment to Dining</a>&nbsp;&nbsp;<font co",
+   "published": "2026-12-18T02:30:00+00:00"
   },
   {
    "source": "星洲日报",
    "side": "B",
    "tier": "P2",
-   "title": "Average Interest-Free Instalment Transaction Value Falls 55% in Three Years: X Wallet and Storellet Bring Flexible Payment to Dining - Sin Chew Daily",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PcE5OLVh1RkE1WkJLckw5akVCM0dMNUh0ZG5vb0pmcXkySUVocmYtLUF2S0JoUDNVZ09uczFBaWFqc2pKWWNoVDdhcTRUaXVIczA2OENnQkdTNjJaOTV4NmZNRWswelp6b1E?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1PcE5OLVh1RkE1WkJLckw5akVCM0dMNUh0ZG5vb0pmcXkySUVocmYtLUF2S0JoUDNVZ09uczFBaWFqc2pKWWNoVDdhcTRUaXVIczA2OENnQkdTNjJaOTV4NmZNRWswelp6b1E?oc=5\" target=\"_blank\">Average Interest-Free Instalment Transaction Value Falls 55% in Three Years: X Wallet and Storellet Bring Flexible Payment to Dining</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sin Chew Daily",
-   "published": "2026-12-18T02:30:00+00:00"
+   "title": "Vinhomes Green Paradise assessment leads WCCD to create smart city certification framework for greenfield developments - Sin Chew Daily",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0FLbklpa1FycDFETkZUcDhSUDVKalJySXkxd2RFRGlRR3g0RldMZjJqaXJiVmVQaGZUR1p5Mk9Fd3l3cWN2VFhiOWI4YkcxX0s5RVp2MEt3VndpRFkySGlFUTFqTENzbWc?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0FLbklpa1FycDFETkZUcDhSUDVKalJySXkxd2RFRGlRR3g0RldMZjJqaXJiVmVQaGZUR1p5Mk9Fd3l3cWN2VFhiOWI4YkcxX0s5RVp2MEt3VndpRFkySGlFUTFqTENzbWc?oc=5\" target=\"_blank\">Vinhomes Green Paradise assessment leads WCCD to create smart city certification framework for greenfield developments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sin Chew Daily</font>",
+   "published": "2026-12-18T05:40:00+00:00"
   },
   {
    "source": "星洲日报",
@@ -25959,15 +25799,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1lFUG1GcFVGcFJoWHd6SExzb0ZuQWhWbE9RZHlaR0c1cloycnNCV1BSVFd4bjhJTmlQdUJtRFE3X0JBalI4cUxLcEhTemRSbTQ1ZkF4ZW1ZenhtV21PbFNxbFNJVXY2M2VfZzhCbTM5dmgtSmdwY1Rva25NRmdXeGJqUDdvOXA4NkFUNk1GMlBQS3ltNW42S3Z3VlhDQ3F1TVlBUjMyZU04MTZFajJyNHBFVm5sSDhnVWJac2F0bEF5RUxZZW1sMnBB?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1lFUG1GcFVGcFJoWHd6SExzb0ZuQWhWbE9RZHlaR0c1cloycnNCV1BSVFd4bjhJTmlQdUJtRFE3X0JBalI4cUxLcEhTemRSbTQ1ZkF4ZW1ZenhtV21PbFNxbFNJVXY2M2VfZzhCbTM5dmgtSmdwY1Rva25NRmdXeGJqUDdvOXA4NkFUNk1GMlBQS3ltNW42S3Z3VlhDQ3F1TVlBUjMyZU04MTZFajJyNHBFVm5sSDhnVWJac2F0bEF5RUxZZW1sMnBB?oc=5\" target=\"_blank\">加菲貓漫畫</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
    "published": "2026-12-18T18:44:10+00:00"
-  },
-  {
-   "source": "信报",
-   "side": "B",
-   "tier": "P2",
-   "title": "PR無得撈啦？ - 郭逸之 - 筆文集 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeU50TlZPckloTTBncW1zRy15MEtNYjlXSzQzV0xYcllCMWwxTHgwU3l0cGoxMjNnNTNFVUZySWlnZWlHZmJBN09BeE1uQ3RPeWhsRDZtSzA3eEVSOFkza0xRR0JEMV9TaVU5aXk2b3JYbmZFVV84clhkUTRIcG1vVVotNEdkRy04Z1paRDkxUVUxWWNMdHVtOXBQbldkQQ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPeU50TlZPckloTTBncW1zRy15MEtNYjlXSzQzV0xYcllCMWwxTHgwU3l0cGoxMjNnNTNFVUZySWlnZWlHZmJBN09BeE1uQ3RPeWhsRDZtSzA3eEVSOFkza0xRR0JEMV9TaVU5aXk2b3JYbmZFVV84clhkUTRIcG1vVVotNEdkRy04Z1paRDkxUVUxWWNMdHVtOXBQbldkQQ?oc=5\" target=\"_blank\">PR無得撈啦？ - 郭逸之 - 筆文集</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
-   "published": "2026-12-18T09:49:14+00:00"
   },
   {
    "source": "信报",
@@ -26036,6 +25867,24 @@
    "source": "信报",
    "side": "B",
    "tier": "P2",
+   "title": "專題 - 信報專題特輯 薈粹信報精華 hkej.com - 信報網站 hkej.com - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkN2eW4wZW5FdjI2Z1pGSzFvWGwxcml3X3dmQkVxZ19YSDc4NVV2SHB0dzEzYjBUdjdwWExkcm5ZcjhwT2IwRExkWDBnTGRXdXI2ZjVRRTlsR1FmejVJR0tPUG1OMG8xSDdqcFYzMVhFRWVibVNuYVRYbVBEOGx5dGRfQU5yS0lMbU5wZF9DTEtUVlROWHlEbjZWc3loX2tIVDFXTUpZWU0zMTF4TFVYbmlJRGVHSHUtM1FVcDI5OUE0bzZzdWtKYUJ1Sl9sMFh0ZWQxaA?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkN2eW4wZW5FdjI2Z1pGSzFvWGwxcml3X3dmQkVxZ19YSDc4NVV2SHB0dzEzYjBUdjdwWExkcm5ZcjhwT2IwRExkWDBnTGRXdXI2ZjVRRTlsR1FmejVJR0tPUG1OMG8xSDdqcFYzMVhFRWVibVNuYVRYbVBEOGx5dGRfQU5yS0lMbU5wZF9DTEtUVlROWHlEbjZWc3loX2tIVDFXTUpZWU0zMTF4TFVYbmlJRGVHSHUtM1FVcDI5OUE0bzZzdWtKYUJ1Sl9sMFh0ZWQxaA?oc=5\" target=\"_blank\">專題 - 信報專題特輯 薈粹信報精華 hkej.com - 信報網站 hkej.c",
+   "published": "2026-12-18T23:28:05+00:00"
+  },
+  {
+   "source": "信报",
+   "side": "B",
+   "tier": "P2",
+   "title": "專題 - 信報專題特輯 薈粹信報精華 hkej.com - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDM0VEZJQ2wxT24xbzdhOUdpT09nZEdCV25mVkVRWm82R0FyODhrNldXX2ZGSjlkMXVvYlROU1JKMENMS29ncWpHOEZ3MFJETDlnbFFZbVg5TF9JMlMtMG1rYlVBZW1reVVTWHl2X05ma0lOZGFMYUNETTBpNEs0WE9TRU94dnB1R2hHYWF3?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDM0VEZJQ2wxT24xbzdhOUdpT09nZEdCV25mVkVRWm82R0FyODhrNldXX2ZGSjlkMXVvYlROU1JKMENMS29ncWpHOEZ3MFJETDlnbFFZbVg5TF9JMlMtMG1rYlVBZW1reVVTWHl2X05ma0lOZGFMYUNETTBpNEs0WE9TRU94dnB1R2hHYWF3?oc=5\" target=\"_blank\">專題 - 信報專題特輯 薈粹信報精華 hkej.com</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
+   "published": "2026-12-18T21:03:13+00:00"
+  },
+  {
+   "source": "信报",
+   "side": "B",
+   "tier": "P2",
    "title": "鄭麗文面對逼宮 藍白整合反台獨 - 信報網站",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNDIwN1dVWjNqV2QxVFYxbzNxOHlxbXFSODU4NjVnRzYxQjh6Wk8yS2dwUm1VTDg0ZUJWQmFhOXZRMWxIVldJNDdlV2t2V3JlRW1mbzNZSml5QzJLRGJ1R1VIQ29DbHBGRVZzWkxyR2c2VjFqZkhLUUFMUDY1a29MOHN5VERISV9yVk1UWVZwNzhxVjVpamVvak1VODFYQ0JhTktVRUZhbmJQRjNsSnVJdWFyOFREOVRGSnpEX3lDS2QybTc5NW54NDluZEhQLVdmT1U4S0dOeDlWQ2lwNEpPV2VOWngtSDNvVmZZbU81RzdPc0I2RkFRa3ZBWnZZU0Jjd2hEM3RBbVQyajFFMklSWE5UZw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxPNDIwN1dVWjNqV2QxVFYxbzNxOHlxbXFSODU4NjVnRzYxQjh6Wk8yS2dwUm1VTDg0ZUJWQmFhOXZRMWxIVldJNDdlV2t2V3JlRW1mbzNZSml5QzJLRGJ1R1VIQ29DbHBGRVZzWkxyR2c2VjFqZkhLUUFMUDY1a29MOHN5VERISV9yVk1UWVZwNzhxVjVpamVvak1VODFYQ0JhTktVRUZhbmJQRjNsSnVJdWFyOFREOVRGSnpEX3lDS2QybTc5NW54NDluZEhQLVdmT1U4S0dOeDlWQ2lwNEpPV2VOWngtSDNvVmZZbU81RzdPc0I2RkFRa3ZBWnZZU0Jjd2hEM3",
@@ -26045,19 +25894,19 @@
    "source": "信报",
    "side": "B",
    "tier": "P2",
-   "title": "聯儲局丨威廉斯:AI熱潮恐推升利率 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOU1pNQXBCdWdHQjZBOFE2am91a3IzQkg1SnRHcGRua3ZfVmw0Um1rUEdGZVN1OFpGRl9maGVHUmNQb0pxY2Q0UGhyYThDNTJrR29mX3h2emlFaVdVd2lhZTZlZDlMdEIxQ3l4VmJ0YkNUcnp5bVBPQno5MWV0SUFUWDhfeldkbks5bE13MnlPOGY3ZmJMbjVTVXBWelJNLU01LVU0cUp5QkU1U185M0FrNVlPckNSZ1RpVkFvUXhSUS1DSS1oRWpnSXZUOTExWTBOdnlCb0R6R3pXN1NJTkVRSXhIYU14a3BydlVrRzRMdTdXM0ZhRk9KZ21SMG54TmRqcVEyTWo5Skk5ZHdrTUlKa1h5WWpvUDVWQkF3X3J0dw?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxOU1pNQXBCdWdHQjZBOFE2am91a3IzQkg1SnRHcGRua3ZfVmw0Um1rUEdGZVN1OFpGRl9maGVHUmNQb0pxY2Q0UGhyYThDNTJrR29mX3h2emlFaVdVd2lhZTZlZDlMdEIxQ3l4VmJ0YkNUcnp5bVBPQno5MWV0SUFUWDhfeldkbks5bE13MnlPOGY3ZmJMbjVTVXBWelJNLU01LVU0cUp5QkU1U185M0FrNVlPckNSZ1RpVkFvUXhSUS1DSS1oRWpnSXZUOTExWTBOdnlCb0R6R3pXN1NJTkVRSXhIYU14a3BydlVrRzRMdTdXM0ZhRk9KZ21SMG54TmRqcVEyTW",
-   "published": "2026-12-18T16:30:37+00:00"
+   "title": "俄軍總參謀長:北約正加強北極軍事存在 - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQYTZrMjYwc2NHcTVNMjNSUlNCRDBFTURGMi1XYl8ta2lpYTRaQm1WU29xbkppWFVjRmNhUmVZQzcxcjU1UE0zaFhRTjR6YlpYbFRPMm1nSEpaaXhCc3FnX19KR3hfQkJDZHR2NC1Db19nN1VWR0hRc2pBUUItSGU4eFNZdDcwSGtXUGRIdnFCZmhRYmFWV0UzZXZSVTZJUjdsMjJqZ1l6eWx2WV9DRlZQM1ctR2tTNzNMYTBPc1NvRDd1SWc0SkpoaVdnNmo2b1JCZ0dULXdueXZCWXFzamN4REJuOWpYQ3RFZklMdVAzX1c2T0FLcEZpNGl4TGdKMHBJNVByZzRBZV9EWm9faWtiQlNTNlhvM2VsOXNQRTR2MXFfNDVfZEozbmhXZnZqTzFHOXppeXltQjY?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuAJBVV95cUxQYTZrMjYwc2NHcTVNMjNSUlNCRDBFTURGMi1XYl8ta2lpYTRaQm1WU29xbkppWFVjRmNhUmVZQzcxcjU1UE0zaFhRTjR6YlpYbFRPMm1nSEpaaXhCc3FnX19KR3hfQkJDZHR2NC1Db19nN1VWR0hRc2pBUUItSGU4eFNZdDcwSGtXUGRIdnFCZmhRYmFWV0UzZXZSVTZJUjdsMjJqZ1l6eWx2WV9DRlZQM1ctR2tTNzNMYTBPc1NvRDd1SWc0SkpoaVdnNmo2b1JCZ0dULXdueXZCWXFzamN4REJuOWpYQ3RFZklMdVAzX1c2T0FLcEZpNGl4TGdKMHBJNVByZz",
+   "published": "2026-12-18T17:13:05+00:00"
   },
   {
    "source": "信报",
    "side": "B",
    "tier": "P2",
-   "title": "俄軍總參謀長:北約正加強北極軍事存在 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQYTZrMjYwc2NHcTVNMjNSUlNCRDBFTURGMi1XYl8ta2lpYTRaQm1WU29xbkppWFVjRmNhUmVZQzcxcjU1UE0zaFhRTjR6YlpYbFRPMm1nSEpaaXhCc3FnX19KR3hfQkJDZHR2NC1Db19nN1VWR0hRc2pBUUItSGU4eFNZdDcwSGtXUGRIdnFCZmhRYmFWV0UzZXZSVTZJUjdsMjJqZ1l6eWx2WV9DRlZQM1ctR2tTNzNMYTBPc1NvRDd1SWc0SkpoaVdnNmo2b1JCZ0dULXdueXZCWXFzamN4REJuOWpYQ3RFZklMdVAzX1c2T0FLcEZpNGl4TGdKMHBJNVByZzRBZV9EWm9faWtiQlNTNlhvM2VsOXNQRTR2MXFfNDVfZEozbmhXZnZqTzFHOXppeXltQjY?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuAJBVV95cUxQYTZrMjYwc2NHcTVNMjNSUlNCRDBFTURGMi1XYl8ta2lpYTRaQm1WU29xbkppWFVjRmNhUmVZQzcxcjU1UE0zaFhRTjR6YlpYbFRPMm1nSEpaaXhCc3FnX19KR3hfQkJDZHR2NC1Db19nN1VWR0hRc2pBUUItSGU4eFNZdDcwSGtXUGRIdnFCZmhRYmFWV0UzZXZSVTZJUjdsMjJqZ1l6eWx2WV9DRlZQM1ctR2tTNzNMYTBPc1NvRDd1SWc0SkpoaVdnNmo2b1JCZ0dULXdueXZCWXFzamN4REJuOWpYQ3RFZklMdVAzX1c2T0FLcEZpNGl4TGdKMHBJNVByZz",
-   "published": "2026-12-18T17:13:05+00:00"
+   "title": "聯儲局丨威廉斯:AI熱潮恐推升利率 - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOU1pNQXBCdWdHQjZBOFE2am91a3IzQkg1SnRHcGRua3ZfVmw0Um1rUEdGZVN1OFpGRl9maGVHUmNQb0pxY2Q0UGhyYThDNTJrR29mX3h2emlFaVdVd2lhZTZlZDlMdEIxQ3l4VmJ0YkNUcnp5bVBPQno5MWV0SUFUWDhfeldkbks5bE13MnlPOGY3ZmJMbjVTVXBWelJNLU01LVU0cUp5QkU1U185M0FrNVlPckNSZ1RpVkFvUXhSUS1DSS1oRWpnSXZUOTExWTBOdnlCb0R6R3pXN1NJTkVRSXhIYU14a3BydlVrRzRMdTdXM0ZhRk9KZ21SMG54TmRqcVEyTWo5Skk5ZHdrTUlKa1h5WWpvUDVWQkF3X3J0dw?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxOU1pNQXBCdWdHQjZBOFE2am91a3IzQkg1SnRHcGRua3ZfVmw0Um1rUEdGZVN1OFpGRl9maGVHUmNQb0pxY2Q0UGhyYThDNTJrR29mX3h2emlFaVdVd2lhZTZlZDlMdEIxQ3l4VmJ0YkNUcnp5bVBPQno5MWV0SUFUWDhfeldkbks5bE13MnlPOGY3ZmJMbjVTVXBWelJNLU01LVU0cUp5QkU1U185M0FrNVlPckNSZ1RpVkFvUXhSUS1DSS1oRWpnSXZUOTExWTBOdnlCb0R6R3pXN1NJTkVRSXhIYU14a3BydlVrRzRMdTdXM0ZhRk9KZ21SMG54TmRqcVEyTW",
+   "published": "2026-12-18T16:30:37+00:00"
   },
   {
    "source": "信报",
@@ -26090,6 +25939,15 @@
    "source": "信报",
    "side": "B",
    "tier": "P2",
+   "title": "食環對11「蛇王」員工啟紀律程序 - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbnl0Mmk0cjVoUGhlNGRLd2FnRzJlZWFlekVEYlpLT1JlZmxWeGZBaDNyVWtLeU9yeldPbU5UNkFoRW9rQ0ZkQW0tTGFTLWZEdTdvU0ZGN2VvNUt0RVFCUzRNRHk5MlZha1hkc0R4ejd1d2lfYmNLNFdCVjdaWDVCVXlQWk93SW41TjdTRmtmcTR3QklRemR0c3VRSzJrRXM1MHh2YVhMbFdsdGhjX21Eb3dYR2VjRnpoelRPOXJNN09sVHdUa2ZTUWVFeE0xMDdLMC1NbkplOXNhQ0VhZWVSamhicFJzdmFsNTd0ZVhZUDZNaWMwbWVxdE1GM2JPd0Nmb05FSUFEb3VWN3kwem9R?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxNbnl0Mmk0cjVoUGhlNGRLd2FnRzJlZWFlekVEYlpLT1JlZmxWeGZBaDNyVWtLeU9yeldPbU5UNkFoRW9rQ0ZkQW0tTGFTLWZEdTdvU0ZGN2VvNUt0RVFCUzRNRHk5MlZha1hkc0R4ejd1d2lfYmNLNFdCVjdaWDVCVXlQWk93SW41TjdTRmtmcTR3QklRemR0c3VRSzJrRXM1MHh2YVhMbFdsdGhjX21Eb3dYR2VjRnpoelRPOXJNN09sVHdUa2ZTUWVFeE0xMDdLMC1NbkplOXNhQ0VhZWVSamhicFJzdmFsNTd0ZVhZUDZNaWMwbWVxdE1GM2JPd0Nmb05FSU",
+   "published": "2026-12-18T19:01:10+00:00"
+  },
+  {
+   "source": "信报",
+   "side": "B",
+   "tier": "P2",
    "title": "恒指夜期丨收報22055 高水48點 - 信報網站",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbG9MblcxNlIxVWlqenNYdy00a1JUN1M1ZnNCb0V0RjJiWkh1bG5tQXBUY0dUMUxheU5uY2tCQUY4ZmRWZEc5dkc1SGpoZ1BFZHRQNERza096T1lVd2xUUnRVenFya3BCU1dndVRia3h5TEpJNTBCb3QxMlU2R1A4ME5nQmxyWjg5TkIxTngxRmZJU0RpVVJRVUwwQmNkcFlpWlZiLVBWS0g0QWZmMFVEUGJ5Q3hiSkgwOFZrd053Nm5MaFlWV0R5MFBNeDlYRHh4eFZnTlVTQlZqb2U0c2stZ0piS1Q?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbG9MblcxNlIxVWlqenNYdy00a1JUN1M1ZnNCb0V0RjJiWkh1bG5tQXBUY0dUMUxheU5uY2tCQUY4ZmRWZEc5dkc1SGpoZ1BFZHRQNERza096T1lVd2xUUnRVenFya3BCU1dndVRia3h5TEpJNTBCb3QxMlU2R1A4ME5nQmxyWjg5TkIxTngxRmZJU0RpVVJRVUwwQmNkcFlpWlZiLVBWS0g0QWZmMFVEUGJ5Q3hiSkgwOFZrd053Nm5MaFlWV0R5MFBNeDlYRHh4eFZnTlVTQlZqb2U0c2stZ0piS1Q?oc=5\" target=\"_blank\">恒指夜期丨收報22055 高水48點</",
@@ -26099,37 +25957,19 @@
    "source": "信报",
    "side": "B",
    "tier": "P2",
-   "title": "Crypto是基金經理極限訓練場 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93bEd2Tk1sbVNxUnlOSW9pODVZVm9FeFU0MlhyRlJhZHVtem1GeDhPSHVKUXRnVkFJVlNxRHdtcTZ3WVJtLVdOMmhla3NGTHlwdUVNQWFEV284Q3RyR3c?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE93bEd2Tk1sbVNxUnlOSW9pODVZVm9FeFU0MlhyRlJhZHVtem1GeDhPSHVKUXRnVkFJVlNxRHdtcTZ3WVJtLVdOMmhla3NGTHlwdUVNQWFEV284Q3RyR3c?oc=5\" target=\"_blank\">Crypto是基金經理極限訓練場</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
+   "title": "啟德新路線如何引入競爭? - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BMWFfN21KWmIyaGRYSnpRZkhMMFhZYnp6LUFLRmE3R3duVVViWTBaLV9NR2JOMnJ0QXY2ajlKeHZMYXFPb3BUV1VpWjNraVh1VVJSZkw3TzNzRG02cEE?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BMWFfN21KWmIyaGRYSnpRZkhMMFhZYnp6LUFLRmE3R3duVVViWTBaLV9NR2JOMnJ0QXY2ajlKeHZMYXFPb3BUV1VpWjNraVh1VVJSZkw3TzNzRG02cEE?oc=5\" target=\"_blank\">啟德新路線如何引入競爭?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
+   "published": "2026-12-18T19:58:53+00:00"
+  },
+  {
+   "source": "信报",
+   "side": "B",
+   "tier": "P2",
+   "title": "港人海外滑雪 慎選旅遊保險 - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRRG9nc0dWUUZfdXFKMC1yU080NElQSlljZndIbGV0SURYMjlsRnF0V1l0RThEZGppc3RnWktueTlGUUl0cnJ1TVdTcUNuc2VfV0dwTV83NU4yLUdfd3c?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRRG9nc0dWUUZfdXFKMC1yU080NElQSlljZndIbGV0SURYMjlsRnF0V1l0RThEZGppc3RnWktueTlGUUl0cnJ1TVdTcUNuc2VfV0dwTV83NU4yLUdfd3c?oc=5\" target=\"_blank\">港人海外滑雪 慎選旅遊保險</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
    "published": "2026-12-18T19:35:50+00:00"
-  },
-  {
-   "source": "信报",
-   "side": "B",
-   "tier": "P2",
-   "title": "能源算力轉型推動 聚焦3戰略金屬 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01X2JXc2NnV1REbEhhN0FReElRRld4M1VPVDV5WXJ5X2N4MXc1TzlCaFFLb1pvb2tBSzFsUGhGOFRLenlXTHJyWkJVekEtbW94bFVSeTRRTjhrNHJzTHc?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE01X2JXc2NnV1REbEhhN0FReElRRld4M1VPVDV5WXJ5X2N4MXc1TzlCaFFLb1pvb2tBSzFsUGhGOFRLenlXTHJyWkJVekEtbW94bFVSeTRRTjhrNHJzTHc?oc=5\" target=\"_blank\">能源算力轉型推動 聚焦3戰略金屬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
-   "published": "2026-12-18T19:50:54+00:00"
-  },
-  {
-   "source": "信报",
-   "side": "B",
-   "tier": "P2",
-   "title": "深圳灣除夕開通宵 羅湖延至3時清關 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWlNpbG5wWnlDUjhMdFl4aUlKVzBhWjAySG5oZmxsLVVMcXFGb3FDZE5GcDNIME5acFQ4THA5ODlGTko4TmttTDNrTmNjVURVUDdTc2doeXp5eTY4TlRvQklDN0FsUUtDMVdzelZIRV9yOFU0RldFbjkwVjFYRzI0NFpUUjlGZjFHaFA0NEE3VERuaVdDSXBGQWltZ2NMUDU5QS0zbWVNbGVCTU5OcFI2MlIzZjBVUGlwdWM5ZENBWTMtWlNLdmdFZmlpcjdDRVl6MnprU3RabkdXQUtHTzlEUGRDdkZDNXlDRmwwNllQM2RDcTdTeDdkTkpkRHhmYVJwOG5DcHJTTmxsRVltMDZMNVlLcFRmVzE0QmcwNg?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxPWlNpbG5wWnlDUjhMdFl4aUlKVzBhWjAySG5oZmxsLVVMcXFGb3FDZE5GcDNIME5acFQ4THA5ODlGTko4TmttTDNrTmNjVURVUDdTc2doeXp5eTY4TlRvQklDN0FsUUtDMVdzelZIRV9yOFU0RldFbjkwVjFYRzI0NFpUUjlGZjFHaFA0NEE3VERuaVdDSXBGQWltZ2NMUDU5QS0zbWVNbGVCTU5OcFI2MlIzZjBVUGlwdWM5ZENBWTMtWlNLdmdFZmlpcjdDRVl6MnprU3RabkdXQUtHTzlEUGRDdkZDNXlDRmwwNllQM2RDcTdTeDdkTkpkRHhmYVJwOG5DcH",
-   "published": "2026-12-18T19:08:42+00:00"
-  },
-  {
-   "source": "信报",
-   "side": "B",
-   "tier": "P2",
-   "title": "水墨過渡者 劉奎齡 - 信報網站",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmV4TlVxaWxFQVQ2dnc2WUFIVnpZdDBncFl6VzJSeFM4eTdseEYzUzVFbGoxQWh0Y2JqY0s0YS1xdDUtQkIzczJqOWpJR1Jfb3M1U2ppVXhlcnNJQzN6RV9kUkp2YmM4VG05M1cydGp5SDZGU3FZbnJJNzdUUTRlQ014T19lOHBZNTdoTGxQcEp2ajM2cUYwSThiLW4wYjI3NE1NUGJDT3Q4N1otNlIxNG50M3JSQ0FWdmVxUnFpZ3RyVmM?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmV4TlVxaWxFQVQ2dnc2WUFIVnpZdDBncFl6VzJSeFM4eTdseEYzUzVFbGoxQWh0Y2JqY0s0YS1xdDUtQkIzczJqOWpJR1Jfb3M1U2ppVXhlcnNJQzN6RV9kUkp2YmM4VG05M1cydGp5SDZGU3FZbnJJNzdUUTRlQ014T19lOHBZNTdoTGxQcEp2ajM2cUYwSThiLW4wYjI3NE1NUGJDT3Q4N1otNlIxNG50M3JSQ0FWdmVxUnFpZ3RyVmM?oc=5\" target=\"_blank\">水墨過渡者 劉奎齡</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信報網站</font>",
-   "published": "2026-12-18T19:10:26+00:00"
   },
   {
    "source": "香港01",
@@ -26343,18 +26183,9 @@
    "side": "B",
    "tier": "P2",
    "title": "即時快訊Keypoint - 香港經濟日報HKET",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9keVJ1UGcwdFV6d1oxeFhIODhvQ0JKYnEzMll2Z184SkN6Um94OHFKY0Faa0RLUkx6ZmhqaGk0bVBNV0NWakRvcmtWLWZhbHNLR0hwakVZZENzRDdKbGEwQko4ckNJTVhReE4yS18yZnN6WXpNZGwwYXBaUkU5ems?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9keVJ1UGcwdFV6d1oxeFhIODhvQ0JKYnEzMll2Z184SkN6Um94OHFKY0Faa0RLUkx6ZmhqaGk0bVBNV0NWakRvcmtWLWZhbHNLR0hwakVZZENzRDdKbGEwQko4ckNJTVhReE4yS18yZnN6WXpNZGwwYXBaUkU5ems?oc=5\" target=\"_blank\">即時快訊Keypoint</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港經濟日報HKET</font>",
-   "published": "2026-12-18T11:46:49+00:00"
-  },
-  {
-   "source": "香港经济日报",
-   "side": "B",
-   "tier": "P2",
-   "title": "香港經濟日報HKET | 即時新聞, 頭條新聞, 財經, 地產, 科技 - 香港經濟日報HKET",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUdXdjkxRHgzSU45cFFvZ29BNS1oR1ZBQllUOE5ZZkxsNEZvRWd4SWxoRlVHY3RMVkhzdnlISjg5THBKN2hiM0Y2ei1YMV9FOTJ3Z2R2SzgtUktXZ09QYjlZelpmQ25BaWN1Wm96V2N4QTNmMlVDa3RmdEN3R05Pa0JtNlhmU250VGctdmNKYkVTWmtwaUdZeUY0SG4?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUdXdjkxRHgzSU45cFFvZ29BNS1oR1ZBQllUOE5ZZkxsNEZvRWd4SWxoRlVHY3RMVkhzdnlISjg5THBKN2hiM0Y2ei1YMV9FOTJ3Z2R2SzgtUktXZ09QYjlZelpmQ25BaWN1Wm96V2N4QTNmMlVDa3RmdEN3R05Pa0JtNlhmU250VGctdmNKYkVTWmtwaUdZeUY0SG4?oc=5\" target=\"_blank\">香港經濟日報HKET | 即時新聞, 頭條新聞, 財經, 地產, 科技</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港經濟日報HKET</font>",
-   "published": "2026-12-18T20:52:11+00:00"
+   "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxNZGtuQzQwRUI1RGEyeTVEbFF5a3U5aXJmdGFkVEVJc2phTWQzc0RlbU9OWE1FcjU2QmRtS2VGT2ttclJndkdONGE0dnUxN3dSZlBHeURLTlNZMmZ5dWdtZHlCZ2oxTmJQY1NWVVM0dThxOEJXOWp5MnhzQk45Wk1MWjAxc2JmV1h5eGY1bUloTUhNOVhQRXNtTDdSenZhUWxUeDRYdEpXVkg3QUR2UnplNFBqWllhTUVNdF83a0RxV0Y3V3BSUkM3Rkw1dXBsMDJFbjBSQ1VhbklRbkhLT0NKdFZ0ZEdDcFhJcXd3aG15U0E4Q0lqUmNyUGtaS0JQeW4xQXFmSkhUMVc1QkZuaWdkWkFIS3lCNFU2UVh6Mm1sR0VITjh0LXRrZmFTaTN1Slk1bEdoQS0tcDAwbUlPWXVRU3ozcTVtREVvN1NwVjJZRWdCcHloTFEtd1hXMXd1MXl4NjdHSTBNeUllX2hIalhSbmJGSmlPU21UaGNHZkQxZnl2ZU55UlA5QlpVVGZXYVl5VExvRkRDY0NLTGx4YmhVU2wxSUl2TDFQUXhGUU1xNUZxanNHVW5rVC1UalV0ekhxUWR6U0EzRWJuWlVPbmxnMDI4QmhxNHdVQmlyeGV1QkdTbkVDV0lLYTR1VVlTRmNwc1hpRkJienc5TFZBMTZjZ001bnpwSENpemZiOU5NVHNVYTlTU3NjUW1HNjlSZ1lEM2NkWkQ5ZDJzQjdP?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMirARBVV95cUxNZGtuQzQwRUI1RGEyeTVEbFF5a3U5aXJmdGFkVEVJc2phTWQzc0RlbU9OWE1FcjU2QmRtS2VGT2ttclJndkdONGE0dnUxN3dSZlBHeURLTlNZMmZ5dWdtZHlCZ2oxTmJQY1NWVVM0dThxOEJXOWp5MnhzQk45Wk1MWjAxc2JmV1h5eGY1bUloTUhNOVhQRXNtTDdSenZhUWxUeDRYdEpXVkg3QUR2UnplNFBqWllhTUVNdF83a0RxV0Y3V3BSUkM3Rkw1dXBsMDJFbjBSQ1VhbklRbkhLT0NKdFZ0ZEdDcFhJcXd3aG15U0E4Q0lqUmNyUGtaS0JQeW4xQXFmSk",
+   "published": "2026-12-18T13:14:59+00:00"
   },
   {
    "source": "香港经济日报",
@@ -26382,6 +26213,15 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVNzJidE1ROEhzbG95cWlVcjVDM2JlSzJyYmNzYWhiV1dNei1HZmM3MVctTFp3Vjhzb3hleEI1bGxRNDBxNzh5d3JrbVBURlNOSkUyWWRNeTFrcHFVMEVHOFpvYUNycjV5NElUdHNSUVJoa1V4LWpLWG15R3RfdEk?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBVNzJidE1ROEhzbG95cWlVcjVDM2JlSzJyYmNzYWhiV1dNei1HZmM3MVctTFp3Vjhzb3hleEI1bGxRNDBxNzh5d3JrbVBURlNOSkUyWWRNeTFrcHFVMEVHOFpvYUNycjV5NElUdHNSUVJoa1V4LWpLWG15R3RfdEk?oc=5\" target=\"_blank\">昆侖新材(03917) | HKET經濟日報 | 報價 | 行情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港經濟日報HKET</font>",
    "published": "2026-12-18T17:00:25+00:00"
+  },
+  {
+   "source": "香港经济日报",
+   "side": "B",
+   "tier": "P2",
+   "title": "香港經濟日報HKET | 即時新聞, 頭條新聞, 財經, 地產, 科技 - 香港經濟日報HKET",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEVJbUJ2V3hpRXNzcHEtWUFtZTRfSXc1ZWlEZjMxTWdJZTFCbVZ6WHJXT2Iwd2M3eVdWUFpmTlYxdFhwMEJTaDBqbFRtcXNnWkpmcUVGS2VPVmJoQlF2MGh3UnJ2THNaSFRwQ1VrVnZGMTNwekJiakkyRFhIS1J5UWVKNGlwdlhqcnZHc3Q0bUowQkdzTUI2Z3J5UXQ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEVJbUJ2V3hpRXNzcHEtWUFtZTRfSXc1ZWlEZjMxTWdJZTFCbVZ6WHJXT2Iwd2M3eVdWUFpmTlYxdFhwMEJTaDBqbFRtcXNnWkpmcUVGS2VPVmJoQlF2MGh3UnJ2THNaSFRwQ1VrVnZGMTNwekJiakkyRFhIS1J5UWVKNGlwdlhqcnZHc3Q0bUowQkdzTUI2Z3J5UXQ?oc=5\" target=\"_blank\">香港經濟日報HKET | 即時新聞, 頭條新聞, 財經, 地產, 科技</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港經濟日報HKET</font>",
+   "published": "2026-12-17T23:23:22+00:00"
   },
   {
    "source": "香港经济日报",
@@ -26621,6 +26461,15 @@
    "source": "中时新闻网",
    "side": "B",
    "tier": "P2",
+   "title": "總統演講軍官台下訕笑于北辰說話了：思想有嚴重問題- 政治 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSG1rOUFEYUFCRW5qTjFmb0NKSUI3TmNTN1dGNHBEMUJpN0JLVXdROHAxcW12UXlLZUtmbjMyU3o2aDY2YnRzb0wzMndnTG4xQXJWdFRoMjRHSXJEb1hoM0toZDlmYXp6V3BUZG9B?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSG1rOUFEYUFCRW5qTjFmb0NKSUI3TmNTN1dGNHBEMUJpN0JLVXdROHAxcW12UXlLZUtmbjMyU3o2aDY2YnRzb0wzMndnTG4xQXJWdFRoMjRHSXJEb1hoM0toZDlmYXp6V3BUZG9B?oc=5\" target=\"_blank\">總統演講軍官台下訕笑于北辰說話了：思想有嚴重問題- 政治</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
+   "published": "2026-12-17T15:50:24+00:00"
+  },
+  {
+   "source": "中时新闻网",
+   "side": "B",
+   "tier": "P2",
    "title": "陸穩房市再出招 多地祭購屋補貼、房貸優惠 力拚明年止穩 - 中時新聞網",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UkRjYWdMeXM4Uk1teDFfdndGRFBrYXRJa1R3YUZzaU5nc20yb09ORmd2R19fZllIeTF5dktQN1ZrU0tWQnk2UmMtUG5JNEM2N2FzVThJd1c2eGVRT2VtbERuVVNJTnZRdmxkVDRn?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE51UkRjYWdMeXM4Uk1teDFfdndGRFBrYXRJa1R3YUZzaU5nc20yb09ORmd2R19fZllIeTF5dktQN1ZrU0tWQnk2UmMtUG5JNEM2N2FzVThJd1c2eGVRT2VtbERuVVNJTnZRdmxkVDRn?oc=5\" target=\"_blank\">陸穩房市再出招 多地祭購屋補貼、房貸優惠 力拚明年止穩</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
@@ -26670,15 +26519,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92Z0N6Slc0bFlLQXNoX2RhUlFXQWpJX05CWGRWN09oQUcybFZNaVNkWWV0WUZ1WEpQVlRnNXBldGY4MEw3WEhCWFh6aXBOLWk3dlc1OTFsVnFWTjhYeHhjWHREd1dVUjhhQzEyZGRB?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE92Z0N6Slc0bFlLQXNoX2RhUlFXQWpJX05CWGRWN09oQUcybFZNaVNkWWV0WUZ1WEpQVlRnNXBldGY4MEw3WEhCWFh6aXBOLWk3dlc1OTFsVnFWTjhYeHhjWHREd1dVUjhhQzEyZGRB?oc=5\" target=\"_blank\">豪宅線放寬！門檻一口氣拉高1000萬 房仲曝最受惠區域</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
    "published": "2026-12-18T05:47:51+00:00"
-  },
-  {
-   "source": "中时新闻网",
-   "side": "B",
-   "tier": "P2",
-   "title": "台人遭日餐廳拒接待「拿保溫瓶要熱水」惹議導遊：每團都有- 生活 - 中時新聞網",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrcUtNQ2xxUy1MWlE5TTNjZTZsbTdJcEIwYVZMQlJDeHlvX0o4aGtMVmRWSmZGeGdMeVE3V3FrWmEyWFA4YXNxUkpyaDNtYUFvdUpuZ0FVUmZKNXFQWmx3d2RVOXJWcm9YNEk0dmZR?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBrcUtNQ2xxUy1MWlE5TTNjZTZsbTdJcEIwYVZMQlJDeHlvX0o4aGtMVmRWSmZGeGdMeVE3V3FrWmEyWFA4YXNxUkpyaDNtYUFvdUpuZ0FVUmZKNXFQWmx3d2RVOXJWcm9YNEk0dmZR?oc=5\" target=\"_blank\">台人遭日餐廳拒接待「拿保溫瓶要熱水」惹議導遊：每團都有- 生活</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
-   "published": "2026-12-18T01:50:21+00:00"
   },
   {
    "source": "工商时报",
@@ -26783,18 +26623,18 @@
    "source": "工商时报",
    "side": "B",
    "tier": "P2",
-   "title": "央行升息誰最有感？存款利率未必跟好跟滿 青安房貸利率估升至1.9％ - 工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWngzdFhFT21jU1JmTTVCTmFKcEVuY0FENzBSSWV5emNHYy11d3NNcEhHUVpsQUdWbU10aFU0TmczUFFiY1h1eWNWUzZWVDNkY2NCMVlhUGhoX2RuMjJZ?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWngzdFhFT21jU1JmTTVCTmFKcEVuY0FENzBSSWV5emNHYy11d3NNcEhHUVpsQUdWbU10aFU0TmczUFFiY1h1eWNWUzZWVDNkY2NCMVlhUGhoX2RuMjJZ?oc=5\" target=\"_blank\">央行升息誰最有感？存款利率未必跟好跟滿 青安房貸利率估升至1.9％</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font>",
+   "title": "升息半碼救得了新台幣？楊金龍坦言「還不一定」 被問是否衝擊台股秒回2字 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mbHhHMUdUQVVYeEt3UUNZSmYzWV94dng4eWJBbEoxOWZMUEFlQlZZa3doNk5NZzZJRVFBTnA2TnZscEJYWG9sQ2NlWTRLRndnTTZkRzhmSU9RY0I2bVhz?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mbHhHMUdUQVVYeEt3UUNZSmYzWV94dng4eWJBbEoxOWZMUEFlQlZZa3doNk5NZzZJRVFBTnA2TnZscEJYWG9sQ2NlWTRLRndnTTZkRzhmSU9RY0I2bVhz?oc=5\" target=\"_blank\">升息半碼救得了新台幣？楊金龍坦言「還不一定」 被問是否衝擊台股秒回2字</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font>",
    "published": "2026-12-17T19:00:00+00:00"
   },
   {
    "source": "工商时报",
    "side": "B",
    "tier": "P2",
-   "title": "升息半碼救得了新台幣？楊金龍坦言「還不一定」 被問是否衝擊台股秒回2字 - 工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mbHhHMUdUQVVYeEt3UUNZSmYzWV94dng4eWJBbEoxOWZMUEFlQlZZa3doNk5NZzZJRVFBTnA2TnZscEJYWG9sQ2NlWTRLRndnTTZkRzhmSU9RY0I2bVhz?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mbHhHMUdUQVVYeEt3UUNZSmYzWV94dng4eWJBbEoxOWZMUEFlQlZZa3doNk5NZzZJRVFBTnA2TnZscEJYWG9sQ2NlWTRLRndnTTZkRzhmSU9RY0I2bVhz?oc=5\" target=\"_blank\">升息半碼救得了新台幣？楊金龍坦言「還不一定」 被問是否衝擊台股秒回2字</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font>",
+   "title": "央行升息誰最有感？存款利率未必跟好跟滿 青安房貸利率估升至1.9％ - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWngzdFhFT21jU1JmTTVCTmFKcEVuY0FENzBSSWV5emNHYy11d3NNcEhHUVpsQUdWbU10aFU0TmczUFFiY1h1eWNWUzZWVDNkY2NCMVlhUGhoX2RuMjJZ?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWngzdFhFT21jU1JmTTVCTmFKcEVuY0FENzBSSWV5emNHYy11d3NNcEhHUVpsQUdWbU10aFU0TmczUFFiY1h1eWNWUzZWVDNkY2NCMVlhUGhoX2RuMjJZ?oc=5\" target=\"_blank\">央行升息誰最有感？存款利率未必跟好跟滿 青安房貸利率估升至1.9％</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font>",
    "published": "2026-12-17T19:00:00+00:00"
   },
   {
@@ -26945,28 +26785,10 @@
    "source": "经济日报台",
    "side": "B",
    "tier": "P2",
-   "title": "攸泰力拚明年業績成長 - 經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rMVE3YnNfZFVTYnJZaG0xV3hOUVRoVDBnODR6QW51NGQ5VWF3M0YtSnhlSHMwXzZOc3BMMHBIVnFCdi1sU0xDN1V2NDV1ckhxZUtDX1BJSDAzZ9IBX0FVX3lxTFB4SkhQY2YxX0ltM3F5alNrWGpEUWl4QWpMT1VpRFlWWjRsWU5fMWlqU3Vmc1ZibjRmUHc0ZWR2QlEwSjhhNjF2aWE0NEZlTVByWThNaHpxNU5VTTJDeW5F?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rMVE3YnNfZFVTYnJZaG0xV3hOUVRoVDBnODR6QW51NGQ5VWF3M0YtSnhlSHMwXzZOc3BMMHBIVnFCdi1sU0xDN1V2NDV1ckhxZUtDX1BJSDAzZ9IBX0FVX3lxTFB4SkhQY2YxX0ltM3F5alNrWGpEUWl4QWpMT1VpRFlWWjRsWU5fMWlqU3Vmc1ZibjRmUHc0ZWR2QlEwSjhhNjF2aWE0NEZlTVByWThNaHpxNU5VTTJDeW5F?oc=5\" target=\"_blank\">攸泰力拚明年業績成長</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
-   "published": "2026-12-18T15:26:40+00:00"
-  },
-  {
-   "source": "经济日报台",
-   "side": "B",
-   "tier": "P2",
    "title": "ETN趨勢導航／富邦蘋果正二N飆11% - 經濟日報",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96S0pxZ0l6ZjYtWl9Ub2tqTzhaMHBiSVhFZWhPdERwdTZNd1diYW4tbnU2eXZUMG0ySzYtd3ZYeW05S3Z3cmlUczhwUGNGbDU0ajZuMW5nczNsUdIBX0FVX3lxTFBacUlyZnA4Z0FYcFpoLXdoNW1FM2RScFBSb2ZCYUtaYktkVVRVTTlCS0FqT0dfUWFYUFFkVWpTMXdLV0dsM095cHZIdTRBSnNFRVNZXzFrR2ZHMThPdERB?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE96S0pxZ0l6ZjYtWl9Ub2tqTzhaMHBiSVhFZWhPdERwdTZNd1diYW4tbnU2eXZUMG0ySzYtd3ZYeW05S3Z3cmlUczhwUGNGbDU0ajZuMW5nczNsUdIBX0FVX3lxTFBacUlyZnA4Z0FYcFpoLXdoNW1FM2RScFBSb2ZCYUtaYktkVVRVTTlCS0FqT0dfUWFYUFFkVWpTMXdLV0dsM095cHZIdTRBSnNFRVNZXzFrR2ZHMThPdERB?oc=5\" target=\"_blank\">ETN趨勢導航／富邦蘋果正二N飆11%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
    "published": "2026-12-18T15:26:11+00:00"
-  },
-  {
-   "source": "经济日报台",
-   "side": "B",
-   "tier": "P2",
-   "title": "富邦台50將分割 估一拆六 - 經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yQ0NYMUhKNV9maGI2TC0xS0FKQ0JldlBoZkhiM3M4Q2ZFd0dDbE9ickduVTFkRE4zUkt2OGxmeXJWc0NVOVhTOEtSOEJqRkY0RmZKZlZIajFzZ9IBX0FVX3lxTE1zUWxZTGtDUzRGN2R0b05SRlVySWphcHpWY0FHMGI1TFFjdF9Da2Vtc09YaWF1cUphMTkySzdLNEpwUzkzNEc5VXFiSFN0dV9XSGh1WjVDb2p5NmFDRDg0?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yQ0NYMUhKNV9maGI2TC0xS0FKQ0JldlBoZkhiM3M4Q2ZFd0dDbE9ickduVTFkRE4zUkt2OGxmeXJWc0NVOVhTOEtSOEJqRkY0RmZKZlZIajFzZ9IBX0FVX3lxTE1zUWxZTGtDUzRGN2R0b05SRlVySWphcHpWY0FHMGI1TFFjdF9Da2Vtc09YaWF1cUphMTkySzdLNEpwUzkzNEc5VXFiSFN0dV9XSGh1WjVDb2p5NmFDRDg0?oc=5\" target=\"_blank\">富邦台50將分割 估一拆六</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
-   "published": "2026-12-18T15:26:58+00:00"
   },
   {
    "source": "经济日报台",
@@ -27041,6 +26863,24 @@
    "published": "2026-12-17T08:00:00+00:00"
   },
   {
+   "source": "经济日报台",
+   "side": "B",
+   "tier": "P2",
+   "title": "12月18日盤前／輝達回神、費半重回萬點 台股反彈伺機挑戰4萬 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LMTJSemxCSGxvcDY0dTR0QkxhMTlwdVR5QmJ2MXFGQWdWZnFpdDVSSDZzZTlsVktnaVV2cjBRTTlLVDJoS2dETVBmeFg3V3B1N3lEbkxBVzRpQdIBX0FVX3lxTFAwVHpWRXN3ZU8zWGJ1dlpoS2xBMEpEYzhLN1dJN0puUzJVdS0ya2FZMVpOT0ZpaER2YzJiQlZwRmNiMC16VVBhTU9zN3J4ckM1cVlHaGpadzJSSHVZdFJj?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LMTJSemxCSGxvcDY0dTR0QkxhMTlwdVR5QmJ2MXFGQWdWZnFpdDVSSDZzZTlsVktnaVV2cjBRTTlLVDJoS2dETVBmeFg3V3B1N3lEbkxBVzRpQdIBX0FVX3lxTFAwVHpWRXN3ZU8zWGJ1dlpoS2xBMEpEYzhLN1dJN0puUzJVdS0ya2FZMVpOT0ZpaER2YzJiQlZwRmNiMC16VVBhTU9zN3J4ckM1cVlHaGpadzJSSHVZdFJj?oc=5\" target=\"_blank\">12月18日盤前／輝達回神、費半重回萬點 台股反彈伺機挑戰4萬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</",
+   "published": "2026-12-18T00:39:17+00:00"
+  },
+  {
+   "source": "经济日报台",
+   "side": "B",
+   "tier": "P2",
+   "title": "到底是誰害的？台股狂飆逾千點 午盤竟一度翻黑 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JWlRoY0pUdGEwTWZ2bEtpWjNQQmZfT1drOFBldHRHZ2wxNG40TUlDajFvU0Qtc2Y3eXctNEJWbVpnTXRNdkNmWkJ0MlNOU3JKd01HZkhnUW1rUdIBX0FVX3lxTE44cTJPM1BPZ1EyRVJSRkd3b1NMVktKMVBkNG9XcHd6N2VKLXVXdzZXemNCY2hyZTJLbjd0NHMtS3hHRDBLVkR5dHJFaWplMnhyWl9Objl6VnBnandhWERF?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JWlRoY0pUdGEwTWZ2bEtpWjNQQmZfT1drOFBldHRHZ2wxNG40TUlDajFvU0Qtc2Y3eXctNEJWbVpnTXRNdkNmWkJ0MlNOU3JKd01HZkhnUW1rUdIBX0FVX3lxTE44cTJPM1BPZ1EyRVJSRkd3b1NMVktKMVBkNG9XcHd6N2VKLXVXdzZXemNCY2hyZTJLbjd0NHMtS3hHRDBLVkR5dHJFaWplMnhyWl9Objl6VnBnandhWERF?oc=5\" target=\"_blank\">到底是誰害的？台股狂飆逾千點 午盤竟一度翻黑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
+   "published": "2026-12-17T08:00:00+00:00"
+  },
+  {
    "source": "文汇报",
    "side": "C",
    "tier": "P2",
@@ -27111,6 +26951,15 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdGhnSHRhWk5oWHNyRFpTWWFPbnBvSHczOHNLOUFJRzZibG16b0haWGlnU1JVRGxZamswd1A4Mk9yM2hkRU0yVm9sU3lUbHY5UUpvTjhXOFc3YWdoc2hQZ0kzTDJXZGNjU3BOSU1IeU91S21aajhF?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdGhnSHRhWk5oWHNyRFpTWWFPbnBvSHczOHNLOUFJRzZibG16b0haWGlnU1JVRGxZamswd1A4Mk9yM2hkRU0yVm9sU3lUbHY5UUpvTjhXOFc3YWdoc2hQZ0kzTDJXZGNjU3BOSU1IeU91S21aajhF?oc=5\" target=\"_blank\">霍震霆掌舵28年卸任 榮任永遠名譽會長 霍啟剛接棒掌港協暨奧委會</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港文匯報</font>",
    "published": "2026-12-17T20:01:42+00:00"
+  },
+  {
+   "source": "文汇报",
+   "side": "C",
+   "tier": "P2",
+   "title": "2027羊年春晚官宣：綿綿吉祥喜氣洋洋- 神州 - 香港文匯報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoS3I1d29aVTY5alVYX2JSVmZNMHJDQjl6Nmo4SnJ2eEIwZkNOQl9mT3JPOG1TdG9sTW05ZjhWTjdwQXc5NDM3VmpfaFpoaS14UGdNYW92aEpXQjhiRGFIZE1XcW9pVk1XS3IyLUszc0Y1TVJPYkFR?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBoS3I1d29aVTY5alVYX2JSVmZNMHJDQjl6Nmo4SnJ2eEIwZkNOQl9mT3JPOG1TdG9sTW05ZjhWTjdwQXc5NDM3VmpfaFpoaS14UGdNYW92aEpXQjhiRGFIZE1XcW9pVk1XS3IyLUszc0Y1TVJPYkFR?oc=5\" target=\"_blank\">2027羊年春晚官宣：綿綿吉祥喜氣洋洋- 神州</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港文匯報</font>",
+   "published": "2026-12-17T02:55:29+00:00"
   },
   {
    "source": "文汇报",
@@ -27212,15 +27061,6 @@
    "published": "2026-12-17T10:00:00+00:00"
   },
   {
-   "source": "文汇报",
-   "side": "C",
-   "tier": "P2",
-   "title": "MOS Burger限時X'mas Set優惠登場 午市滋味供應 - 香港文匯報",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMmpIT0otQWt1S1doTlBUVEx1bVZQSnc4cXhPZjB3eU9xZmI4SDJmUzhiLVVmZWJSRzFxMXZtS0dvd3hTSFMzdG5TSEppUktCcGZZcGZPU0txeE4yNWFySlpRTWlBbXFuMDZtbW1BUm9zZlRYSVNz?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMmpIT0otQWt1S1doTlBUVEx1bVZQSnc4cXhPZjB3eU9xZmI4SDJmUzhiLVVmZWJSRzFxMXZtS0dvd3hTSFMzdG5TSEppUktCcGZZcGZPU0txeE4yNWFySlpRTWlBbXFuMDZtbW1BUm9zZlRYSVNz?oc=5\" target=\"_blank\">MOS Burger限時X'mas Set優惠登場 午市滋味供應</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港文匯報</font>",
-   "published": "2026-12-17T04:28:32+00:00"
-  },
-  {
    "source": "星岛日报",
    "side": "B",
    "tier": "P3",
@@ -27237,6 +27077,15 @@
    "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOVFhtQ3N0aU1JQ0tYenVTYmlFX1lEZHhmWThNQndQQWRGY1NKY2hyZDQ3enN3cTY2dWlsMnRLZml3QzBjd3RIZnh3X3VtUkRsb3Y5dURsT1NCR0VyTnRUTFdMR0p2Z0dla2UzVnlyOTJSckdwY1FiU2V1UFpFMDFMajYyTDJMVS1fVDcxQ2JzWlNMMHU3Q1NXcXpHRk1zTGxSZ1AtMjB2a2NyRjU1TTB4VGI4LVpxeGhqczhCU29zUzNEZUlvdFF4by1zX2xHcDBEY1Flbkw1UGVZLXVWVEM2VW9Wb21vaVY3amktUno0aHF3RTJkai1WNF9SMXhLUGs0aUVwYTRHd2FNN0ZWSFVnam5NeDdMU01vWjU3dW1jOEoteHJQY2paUVdyLVZrWGR4cTdQN2hCTW1BRU4zc2dsaFpaRjd1cE9peERBLXFldG5oMU5kRUI3QzZBWkFfSFBFQjRtUHFaT1h4Y2Q5ZjhZRFowc01kYXJTc01RVHVlT1BVNVJfSG92aEg2aw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwNBVV95cUxOVFhtQ3N0aU1JQ0tYenVTYmlFX1lEZHhmWThNQndQQWRGY1NKY2hyZDQ3enN3cTY2dWlsMnRLZml3QzBjd3RIZnh3X3VtUkRsb3Y5dURsT1NCR0VyTnRUTFdMR0p2Z0dla2UzVnlyOTJSckdwY1FiU2V1UFpFMDFMajYyTDJMVS1fVDcxQ2JzWlNMMHU3Q1NXcXpHRk1zTGxSZ1AtMjB2a2NyRjU1TTB4VGI4LVpxeGhqczhCU29zUzNEZUlvdFF4by1zX2xHcDBEY1Flbkw1UGVZLXVWVEM2VW9Wb21vaVY3amktUno0aHF3RTJkai1WNF9SMXhLUGs0aUVwYT",
    "published": "2026-12-17T22:11:41+00:00"
+  },
+  {
+   "source": "星岛日报",
+   "side": "B",
+   "tier": "P3",
+   "title": "星島頭條｜最新最全面即時新聞平台，港聞突發，政情及專題報道 - 星島頭條",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBiRkM4UEpSVWJYSUpjZkNYTk9SRF9GeHFhZEhnbjFkNUhJanE0R25RUWt5dWNBbVpLTFVfQ0MteWg?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTFBiRkM4UEpSVWJYSUpjZkNYTk9SRF9GeHFhZEhnbjFkNUhJanE0R25RUWt5dWNBbVpLTFVfQ0MteWg?oc=5\" target=\"_blank\">星島頭條｜最新最全面即時新聞平台，港聞突發，政情及專題報道</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">星島頭條</font>",
+   "published": "2026-12-19T00:01:37+00:00"
   },
   {
    "source": "星岛日报",
@@ -27359,7 +27208,7 @@
    "source": "星岛日报",
    "side": "B",
    "tier": "P3",
-   "title": "梁傑財案 | 今舉行葬禮 開放民眾弔唁 紐約市長將到場 - 星島頭條",
+   "title": "梁傑財紐約遇害 | 今舉行葬禮 開放民眾弔唁 紐約市長將到場 - 星島頭條",
    "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNZHpfZTBnS2kyOVR2dUl6eW05MGdMUzFndEg2dHJFQ0czeEJVT2kwTTdlRmk3V0ZueWN1U2wxSVdFYVJxNTFTZi01R2VpNFNFWjZxZGdzWXZYSDNnb2dfZjR1aWRUYnRsUk5mci1sbVFRMGJvZ2tTbVFQWTNUQU13QWZCNTdPVVZjRUdzMWQxYWJzeGNUd0VkeWtkTmpCWXpyUzV5cTJOSzc2OVpRSDNVWXBENnd3OERIamJKNUoyei00c1VaZFZKWXBuQlE3TzQzMzVuOVRkRDBORE9nQjktMEhfemdqNmRoZnlkRkhTYVBkSWFvcjkyeXdocU8tZTgyM1hQbmw3Vk9lVXFLd2VyQzcybUtzamd3R2NMQ05KQldYRDVVTTJUeTlHRWVoVjVvdm5sQ3pXUnRET2JBdGZtZ0JtNGIxZDEtUk1yaGttTmRZU0RwbnBYOGMzc0hEY1FhV3FZYUNuQ2xmT0E?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMi6wJBVV95cUxNZHpfZTBnS2kyOVR2dUl6eW05MGdMUzFndEg2dHJFQ0czeEJVT2kwTTdlRmk3V0ZueWN1U2wxSVdFYVJxNTFTZi01R2VpNFNFWjZxZGdzWXZYSDNnb2dfZjR1aWRUYnRsUk5mci1sbVFRMGJvZ2tTbVFQWTNUQU13QWZCNTdPVVZjRUdzMWQxYWJzeGNUd0VkeWtkTmpCWXpyUzV5cTJOSzc2OVpRSDNVWXBENnd3OERIamJKNUoyei00c1VaZFZKWXBuQlE3TzQzMzVuOVRkRDBORE9nQjktMEhfemdqNmRoZnlkRkhTYVBkSWFvcjkyeXdocU8tZTgyM1hQbm",
    "published": "2026-12-18T02:28:32+00:00"
@@ -27392,13 +27241,13 @@
    "published": "2026-12-18T06:07:02+00:00"
   },
   {
-   "source": "星岛日报",
-   "side": "B",
-   "tier": "P3",
-   "title": "地建會梁志堅指舊機場蛻變成新商住社區 發展商積極投資參與建設 - 星島頭條",
-   "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOXzU3LUtTYnFSMllQRjcwU0hYc3ZmZi1sVlhMU3RhRnJBYTVoTmo5ejhPSFA5TWx0SzNxZkVkaWpFQ19MWEJpZ0pyWEd6RnVSYl9PdzJDRkRKazJ4RkZBN3BHUUpiSHRJRFI4dk5nREdjenFXNEE0bi1QbGhJcy1CMXp1dzNUSXljcV9oNHdOT05Dd3YwQUZ2ZnZHRHZ2S21EbnZFcFhFbmRicFRDZ21NXzBwa0hNWlE2OHBtLW4xb2NCck1vVjJSSjF5WVJFSGF1ckpPc0RFSDNGM19Wb3FnMkgwQTZ3UUh1cllyVG9MUGxLWldpWFp1clBuejgydWdxUUN4RmhFdGtWczFfYkljTldmNlpxalY3Uld4a0lJUzd5OXNtbkNWblBUc0htQnppLTBaMURLejR6YjAtZFp3OEtLOExfS1BWVVVMN2dVYmM3NTB2UjNsRGxuOXhhYm02OG1uOTJQc1VMZFl4dlFnRFYyVC1vcGdGVllydUNnQmJBQV9HNWxfZXktYWJ6WmNqZUVkQmVQa2YtdHF0eFFaUi1YQUw4Qy16TDExaElaMnVWYi0xRXlsQ2JhSUxsQTJi?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwANBVV95cUxOXzU3LUtTYnFSMllQRjcwU0hYc3ZmZi1sVlhMU3RhRnJBYTVoTmo5ejhPSFA5TWx0SzNxZkVkaWpFQ19MWEJpZ0pyWEd6RnVSYl9PdzJDRkRKazJ4RkZBN3BHUUpiSHRJRFI4dk5nREdjenFXNEE0bi1QbGhJcy1CMXp1dzNUSXljcV9oNHdOT05Dd3YwQUZ2ZnZHRHZ2S21EbnZFcFhFbmRicFRDZ21NXzBwa0hNWlE2OHBtLW4xb2NCck1vVjJSSjF5WVJFSGF1ckpPc0RFSDNGM19Wb3FnMkgwQTZ3UUh1cllyVG9MUGxLWldpWFp1clBuejgydWdxUUN4Rm",
-   "published": "2026-12-17T11:53:14+00:00"
+   "source": "8world",
+   "side": "C",
+   "tier": "P2",
+   "title": "News Vertical Video Listing Landing Page | 8world - 8world",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56dUpONllsOS1YelZtVC13OGxjVmdQUGx4eVppSlI2LWZHNEpaN1gyQUtOMXViSkt3NE1tRHlaaXlGTFNNZXFGVmZtZ0NaaGlLMkRB?oc=5",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE56dUpONllsOS1YelZtVC13OGxjVmdQUGx4eVppSlI2LWZHNEpaN1gyQUtOMXViSkt3NE1tRHlaaXlGTFNNZXFGVmZtZ0NaaGlLMkRB?oc=5\" target=\"_blank\">News Vertical Video Listing Landing Page | 8world</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">8world</font>",
+   "published": "2026-12-18T10:27:54+00:00"
   },
   {
    "source": "8world",
@@ -27408,15 +27257,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93Xy1Ja2F4N0lGdzlET0ZCLUdfci1rZmZ2X3RBS1pDeEc2UWZFdXUtOWNaQUNqYXp3UkxsZWhqZjNRaWJxMERiQkN4ZkVvRnM5X0sw?oc=5",
    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE93Xy1Ja2F4N0lGdzlET0ZCLUdfci1rZmZ2X3RBS1pDeEc2UWZFdXUtOWNaQUNqYXp3UkxsZWhqZjNRaWJxMERiQkN4ZkVvRnM5X0sw?oc=5\" target=\"_blank\">下载 8world 应用程序</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">8world</font>",
    "published": "2026-12-18T12:34:08+00:00"
-  },
-  {
-   "source": "8world",
-   "side": "C",
-   "tier": "P2",
-   "title": "News Vertical Video Listing Landing Page | 8world - 8world",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05RUFYcklnbWhFWXV1NHRGWFBma2ZwNTI4ZmpoOVBxZllKcmRmdGNYaExtc0RrU21XVjhNZVNIMlM4UFQ3Mmt4dXdTQlEySXp0SmNz?oc=5",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE05RUFYcklnbWhFWXV1NHRGWFBma2ZwNTI4ZmpoOVBxZllKcmRmdGNYaExtc0RrU21XVjhNZVNIMlM4UFQ3Mmt4dXdTQlEySXp0SmNz?oc=5\" target=\"_blank\">News Vertical Video Listing Landing Page | 8world</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">8world</font>",
-   "published": "2026-12-17T22:12:20+00:00"
   },
   {
    "source": "8world",
