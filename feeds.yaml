@@ -82,7 +82,7 @@ feeds:
   - {name: CNBC-Markets, url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", side: C, tier: P2, nofilter: true}
   - {name: MarketWatch, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", side: C, tier: P2, nofilter: true}
   - {name: SeekingAlpha, url: "https://seekingalpha.com/market_currents.xml", side: C, tier: P3, nofilter: true}
-  - {name: Nasdaq, url: "https://www.nasdaq.com/feed/rssoutbound?category=Markets", side: C, tier: P2, nofilter: true}
+  - {name: Nasdaq, url: "https://www.nasdaq.com/feed/rssoutbound?category=Markets", side: C, tier: P2, nofilter: true, enabled: false, note: "2026-12-19 连续17次读取超时（沙箱直测亦超时），改用CNBC-Markets/MarketWatch/YahooFinance覆盖；保留行待复检"}
   - {name: Benzinga, url: "https://www.benzinga.com/feed", side: C, tier: P3, nofilter: true}
   - {name: Barrons, url: "https://news.google.com/rss/search?q=site:barrons.com+when:3d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 96, nofilter: true}
   # ===== 联合国（直连实测）=====
@@ -111,7 +111,7 @@ feeds:
   - {name: SCMP-Business,   url: "https://www.scmp.com/rss/92/feed",                               side: C, tier: P2}
   - {name: SCMP-Tech,       url: "https://www.scmp.com/rss/36/feed",                               side: C, tier: P2}
   - {name: 联合早报-中国,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",                   side: C, tier: P2}
-  - {name: 联合早报-财经,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E8%B4%A2%E7%BB%8F+OR+%E8%82%A1%E5%B8%82+OR+%E6%B1%87%E6%94%B9)+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",               side: C, tier: P2, hours: 168, nofilter: true}
+  - {name: 联合早报-财经,    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+(%E8%B4%A2%E7%BB%8F+OR+%E8%82%A1%E5%B8%82+OR+%E6%B1%87%E6%94%B9)+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",               side: C, tier: P2, hours: 168, nofilter: true, enabled: false, note: "2026-12-19 连续3轮零产出，gnews财经query低产；联合早报-中国正常，保留行待复检"}
   - {name: StraitsTimes-Biz,url: "https://www.straitstimes.com/news/business/rss.xml",             side: C, tier: P2}
   - {name: CNA-Asia,        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", side: C, tier: P2}
   - {name: JapanTimes,      url: "https://www.japantimes.co.jp/feed/",                             side: C, tier: P2}
