@@ -74,7 +74,7 @@ feeds:
   - {name: WarOnTheRocks, url: "https://news.google.com/rss/search?q=site:warontherocks.com+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
   - {name: USNINews, url: "https://news.google.com/rss/search?q=site:news.usni.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
   - {name: RUSI, url: "https://news.google.com/rss/search?q=site:rusi.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true}
-  - {name: IISS, url: "https://news.google.com/rss/search?q=site:iiss.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true}
+  - {name: IISS, url: "https://news.google.com/rss/search?q=IISS+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P1, hours: 168, nofilter: true, note: "2026-12-27 site查询连续6轮零收录，改keyword查询验证"}
   - {name: CSBA, url: "https://news.google.com/rss/search?q=site:csbaonline.org+when:7d&hl=en-US&gl=US&ceid=US:en", side: C, tier: P2, hours: 168, nofilter: true, enabled: false, note: "2026-12-19 连续127轮零产出，gnews site查询零收录；保留行待复检"}
   # ===== 欧美经济数据/欧美股（2026-11-29 新增·直连 RSS 实测）=====
   - {name: SEC-Press, url: "https://www.sec.gov/news/pressreleases.rss", side: C, tier: P0, nofilter: true}
@@ -251,7 +251,7 @@ feeds:
   # Google News 代理兜底（直连 RSS 失效时用）
   - {name: BBC中文-gnews,     url: "https://news.google.com/rss/search?q=site:bbc.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
   - {name: 德国之声中文-gnews, url: "https://news.google.com/rss/search?q=site:dw.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
-  - {name: 纽约时报中文-gnews, url: "https://news.google.com/rss/search?q=site:cn.nytimes.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P1, nofilter: true}
+  - {name: 纽约时报中文-gnews, url: "https://news.google.com/rss/search?q=site:cn.nytimes.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P1, nofilter: true, enabled: false, note: "2026-12-27 连续9轮零收录；直连源纽约时报中文正常，冗余禁用"}
   - {name: 端传媒-gnews,       url: "https://news.google.com/rss/search?q=site:theinitium.com+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans", side: B, tier: P2, nofilter: true, enabled: false, note: "2026-12-06 连续零产出,同直连源一并标记"}
   - {name: 自由亚洲-gnews,     url: "https://news.google.com/rss/search?q=site:rfa.org+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",       side: B, tier: P2, nofilter: true}
   - {name: 法广中文-gnews,     url: "https://news.google.com/rss/search?q=site:rfi.fr+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans",        side: B, tier: P1, nofilter: true}
