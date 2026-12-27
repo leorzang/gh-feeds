@@ -268,7 +268,7 @@
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-27T00:59:08.871735+00:00",
   "first_seen": "2026-12-04T10:46:20.000129+00:00",
-  "last_got": 76,
+  "last_got": 72,
   "last_kept": 0,
   "last_err": "",
   "checked_at": "2026-12-27T00:59:08.871735+00:00",
@@ -455,7 +455,7 @@
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-27T00:59:08.871735+00:00",
   "first_seen": "2026-12-04T10:46:20.000129+00:00",
-  "last_got": 42,
+  "last_got": 43,
   "last_kept": 20,
   "last_err": "",
   "checked_at": "2026-12-27T00:59:08.871735+00:00",
@@ -587,8 +587,8 @@
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-27T00:59:08.871735+00:00",
   "first_seen": "2026-12-04T10:46:20.000129+00:00",
-  "last_got": 9,
-  "last_kept": 9,
+  "last_got": 10,
+  "last_kept": 10,
   "last_err": "",
   "checked_at": "2026-12-27T00:59:08.871735+00:00",
   "status": "ok"
@@ -1925,7 +1925,7 @@
   "status": "ok"
  },
  "纽约时报中文-gnews": {
-  "consecutive_zero": 10,
+  "consecutive_zero": 11,
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-26T04:42:55.775449+00:00",
   "first_seen": "2026-12-04T10:46:20.000129+00:00",
@@ -2292,8 +2292,8 @@
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-27T00:59:08.871735+00:00",
   "first_seen": "2026-12-10T01:56:41.254773+00:00",
-  "last_got": 2,
-  "last_kept": 1,
+  "last_got": 3,
+  "last_kept": 2,
   "last_err": "",
   "checked_at": "2026-12-27T00:59:08.871735+00:00",
   "status": "ok"
