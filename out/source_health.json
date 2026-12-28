@@ -202,7 +202,7 @@
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-28T00:49:46.807413+00:00",
   "first_seen": "2026-12-04T10:46:20.000129+00:00",
-  "last_got": 84,
+  "last_got": 85,
   "last_kept": 20,
   "last_err": "",
   "checked_at": "2026-12-28T00:49:46.807413+00:00",
@@ -2200,7 +2200,7 @@
   "status": "ok"
  },
  "证券时报": {
-  "consecutive_zero": 3,
+  "consecutive_zero": 4,
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-27T18:36:46.553361+00:00",
   "first_seen": "2026-12-05T01:12:14.124296+00:00",
@@ -2398,7 +2398,7 @@
   "status": "disabled"
  },
  "证券日报-gnews": {
-  "consecutive_zero": 3,
+  "consecutive_zero": 4,
   "consecutive_fail": 0,
   "last_ok_at": "2026-12-27T18:36:46.553361+00:00",
   "first_seen": "2026-12-10T02:04:00.854382+00:00",
