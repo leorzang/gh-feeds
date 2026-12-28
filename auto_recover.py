@@ -11,7 +11,17 @@ def main():
         print("[auto-recover] 无 retry_disabled.json，跳过")
         return 0
     rep = json.load(open(rp, encoding="utf-8"))
-    recovered = [n for n, v in rep.items() if v.get("got", 0) >= 3 and v.get("kept", 0) >= 1]
+    # 2026-12-28: 跳过 noauto 源（反复误恢复的源改人工复检）
+    try:
+        import re as _re
+        _noauto = set()
+        for _l in open("feeds.yaml", encoding="utf-8"):
+            if "noauto" in _l:
+                _m = _re.search(r"name:\s*([^,]+),", _l)
+                if _m: _noauto.add(_m.group(1).strip())
+    except Exception:
+        _noauto = set()
+    recovered = [n for n, v in rep.items() if v.get("got", 0) >= 3 and v.get("kept", 0) >= 1 and n not in _noauto]
     if not recovered:
         print(f"[auto-recover] 复检 {len(rep)} 个 disabled 源，无恢复")
         return 0
